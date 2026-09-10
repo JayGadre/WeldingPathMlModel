@@ -1,0 +1,1814 @@
+{
+  "metadata": {
+    "num_collocation": 100,
+    "num_ic": 20,
+    "num_bc": 20,
+    "num_obs": 40,
+    "total_records": 180,
+    "scenario": "THERMAL_WARPING",
+    "heat_input": 2500.0,
+    "speed": 0.005
+  },
+  "records": [
+    {
+      "point_type": "collocation",
+      "x_m": 0.18727006018161774,
+      "t_s": 3.142918586730957,
+      "heat_input_w": 2784.063232421875,
+      "speed_mps": 0.0032584085129201412,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.47535714507102966,
+      "t_s": 63.64104080200195,
+      "heat_input_w": 1668.2799072265625,
+      "speed_mps": 0.005656773224473,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.36599695682525635,
+      "t_s": 31.435598373413086,
+      "heat_input_w": 1823.2574462890625,
+      "speed_mps": 0.005703175440430641,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.2993292510509491,
+      "t_s": 50.85707092285156,
+      "heat_input_w": 3297.1083984375,
+      "speed_mps": 0.006187149323523045,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.07800932228565216,
+      "t_s": 90.75664520263672,
+      "heat_input_w": 2712.858154296875,
+      "speed_mps": 0.006630456540733576,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.07799725979566574,
+      "t_s": 24.929222106933594,
+      "heat_input_w": 1518.39404296875,
+      "speed_mps": 0.007879259996116161,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.029041806235909462,
+      "t_s": 41.038291931152344,
+      "heat_input_w": 1702.943115234375,
+      "speed_mps": 0.005581501871347427,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.4330880641937256,
+      "t_s": 75.55511474609375,
+      "heat_input_w": 2827.00341796875,
+      "speed_mps": 0.004614782519638538,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.3005574941635132,
+      "t_s": 22.87981605529785,
+      "heat_input_w": 1510.1231689453125,
+      "speed_mps": 0.006975931115448475,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.3540363013744354,
+      "t_s": 7.697990894317627,
+      "heat_input_w": 1821.6160888671875,
+      "speed_mps": 0.004354161210358143,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.01029224693775177,
+      "t_s": 28.97514533996582,
+      "heat_input_w": 2597.467529296875,
+      "speed_mps": 0.0051948572508990765,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.48495492339134216,
+      "t_s": 16.122129440307617,
+      "heat_input_w": 2883.790283203125,
+      "speed_mps": 0.0033922819420695305,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.4162213206291199,
+      "t_s": 92.96976470947266,
+      "heat_input_w": 2803.922607421875,
+      "speed_mps": 0.0031267537269741297,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.10616955906152725,
+      "t_s": 80.8120346069336,
+      "heat_input_w": 1948.53857421875,
+      "speed_mps": 0.007813242264091969,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.09091248363256454,
+      "t_s": 63.34037399291992,
+      "heat_input_w": 2924.3583984375,
+      "speed_mps": 0.007179900538176298,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.09170225262641907,
+      "t_s": 87.14605712890625,
+      "heat_input_w": 1974.4981689453125,
+      "speed_mps": 0.006479870993643999,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.15212112665176392,
+      "t_s": 80.3672103881836,
+      "heat_input_w": 2150.79931640625,
+      "speed_mps": 0.005044764839112759,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.2623782157897949,
+      "t_s": 18.657005310058594,
+      "heat_input_w": 2992.98291015625,
+      "speed_mps": 0.0038664715830236673,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.21597251296043396,
+      "t_s": 89.25589752197266,
+      "heat_input_w": 2799.265869140625,
+      "speed_mps": 0.003782185260206461,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.14561456441879272,
+      "t_s": 53.93422317504883,
+      "heat_input_w": 3198.44677734375,
+      "speed_mps": 0.004251214675605297,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.30592644214630127,
+      "t_s": 80.7440185546875,
+      "heat_input_w": 2815.225830078125,
+      "speed_mps": 0.005746133159846067,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.06974693387746811,
+      "t_s": 89.609130859375,
+      "heat_input_w": 2636.6171875,
+      "speed_mps": 0.006572979502379894,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.14607232809066772,
+      "t_s": 31.80034828186035,
+      "heat_input_w": 1687.3494873046875,
+      "speed_mps": 0.006300986744463444,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.18318092823028564,
+      "t_s": 11.005192756652832,
+      "heat_input_w": 2235.431640625,
+      "speed_mps": 0.004399669356644154,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.22803498804569244,
+      "t_s": 22.793516159057617,
+      "heat_input_w": 2030.40478515625,
+      "speed_mps": 0.0077743264846503735,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.3925879895687103,
+      "t_s": 42.710777282714844,
+      "heat_input_w": 1987.979248046875,
+      "speed_mps": 0.0066894846968352795,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.09983689337968826,
+      "t_s": 81.80147552490234,
+      "heat_input_w": 3446.02099609375,
+      "speed_mps": 0.005771770142018795,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.25711721181869507,
+      "t_s": 86.07305908203125,
+      "heat_input_w": 2286.195556640625,
+      "speed_mps": 0.006058603525161743,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.2962072789669037,
+      "t_s": 0.6952130794525146,
+      "heat_input_w": 3284.093017578125,
+      "speed_mps": 0.005098000168800354,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.02322520688176155,
+      "t_s": 51.074729919433594,
+      "heat_input_w": 2762.27734375,
+      "speed_mps": 0.004238654859364033,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.3037724196910858,
+      "t_s": 41.7411003112793,
+      "heat_input_w": 3089.62255859375,
+      "speed_mps": 0.00477986317127943,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.08526206016540527,
+      "t_s": 22.21078109741211,
+      "heat_input_w": 2505.274169921875,
+      "speed_mps": 0.006789230741560459,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.03252579644322395,
+      "t_s": 11.986536979675293,
+      "heat_input_w": 2653.807861328125,
+      "speed_mps": 0.003071967512369156,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.4744427800178528,
+      "t_s": 33.76151657104492,
+      "heat_input_w": 2485.035400390625,
+      "speed_mps": 0.0035803632345050573,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.48281601071357727,
+      "t_s": 94.29096984863281,
+      "heat_input_w": 1890.4859619140625,
+      "speed_mps": 0.0032300131861120462,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.40419867634773254,
+      "t_s": 32.32029342651367,
+      "heat_input_w": 2944.904296875,
+      "speed_mps": 0.0032036439515650272,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.15230688452720642,
+      "t_s": 51.87906265258789,
+      "heat_input_w": 2061.544677734375,
+      "speed_mps": 0.007277302909642458,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.048836056143045425,
+      "t_s": 70.30189514160156,
+      "heat_input_w": 1548.6319580078125,
+      "speed_mps": 0.0065182894468307495,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.34211650490760803,
+      "t_s": 36.36296081542969,
+      "heat_input_w": 2790.944580078125,
+      "speed_mps": 0.005370869301259518,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.22007624804973602,
+      "t_s": 97.17820739746094,
+      "heat_input_w": 1854.2213134765625,
+      "speed_mps": 0.00348917068913579,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.06101911887526512,
+      "t_s": 96.2447280883789,
+      "heat_input_w": 3380.917236328125,
+      "speed_mps": 0.005458079278469086,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.24758845567703247,
+      "t_s": 25.17823028564453,
+      "heat_input_w": 3407.857177734375,
+      "speed_mps": 0.005367358680814505,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.01719425991177559,
+      "t_s": 49.724849700927734,
+      "heat_input_w": 3329.728759765625,
+      "speed_mps": 0.0038660094141960144,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.45466020703315735,
+      "t_s": 30.087831497192383,
+      "heat_input_w": 2240.3173828125,
+      "speed_mps": 0.005169258452951908,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.12938998639583588,
+      "t_s": 28.48404884338379,
+      "heat_input_w": 1530.9132080078125,
+      "speed_mps": 0.004992523696273565,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.33126112818717957,
+      "t_s": 3.688694715499878,
+      "heat_input_w": 3356.63720703125,
+      "speed_mps": 0.006079250480979681,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.15585553646087646,
+      "t_s": 60.9564323425293,
+      "heat_input_w": 2356.368408203125,
+      "speed_mps": 0.00617546821013093,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.2600340247154236,
+      "t_s": 50.26790237426758,
+      "heat_input_w": 3433.3095703125,
+      "speed_mps": 0.0032265200279653072,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.2733551263809204,
+      "t_s": 5.1478753089904785,
+      "heat_input_w": 3427.239990234375,
+      "speed_mps": 0.004873062949627638,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.09242723137140274,
+      "t_s": 27.864646911621094,
+      "heat_input_w": 3206.018798828125,
+      "speed_mps": 0.006129299756139517,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.4847923219203949,
+      "t_s": 90.82659149169922,
+      "heat_input_w": 2088.897705078125,
+      "speed_mps": 0.005515681114047766,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.3875664174556732,
+      "t_s": 23.956188201904297,
+      "heat_input_w": 2270.195556640625,
+      "speed_mps": 0.007282449398189783,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.46974948048591614,
+      "t_s": 14.489487648010254,
+      "heat_input_w": 3202.2734375,
+      "speed_mps": 0.006293468177318573,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.44741368293762207,
+      "t_s": 48.945274353027344,
+      "heat_input_w": 2133.843994140625,
+      "speed_mps": 0.0038146721199154854,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.2989499866962433,
+      "t_s": 98.56504821777344,
+      "heat_input_w": 1838.9854736328125,
+      "speed_mps": 0.003352843690663576,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.46093711256980896,
+      "t_s": 24.20552635192871,
+      "heat_input_w": 2613.6025390625,
+      "speed_mps": 0.006212096195667982,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.04424625262618065,
+      "t_s": 67.21355438232422,
+      "heat_input_w": 3372.3095703125,
+      "speed_mps": 0.003132556565105915,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.09799142926931381,
+      "t_s": 76.1619644165039,
+      "heat_input_w": 2892.0595703125,
+      "speed_mps": 0.005928877741098404,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.02261364459991455,
+      "t_s": 23.76375389099121,
+      "heat_input_w": 2640.122314453125,
+      "speed_mps": 0.007701151072978973,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.16266515851020813,
+      "t_s": 72.8216323852539,
+      "heat_input_w": 1694.35302734375,
+      "speed_mps": 0.005877370946109295,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.19433864951133728,
+      "t_s": 36.77831268310547,
+      "heat_input_w": 2730.014404296875,
+      "speed_mps": 0.004940849728882313,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.13567452132701874,
+      "t_s": 63.23058319091797,
+      "heat_input_w": 3480.107666015625,
+      "speed_mps": 0.006216441281139851,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.41436874866485596,
+      "t_s": 63.352970123291016,
+      "heat_input_w": 1780.1680908203125,
+      "speed_mps": 0.00529126450419426,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.17837665975093842,
+      "t_s": 53.57746887207031,
+      "heat_input_w": 2536.659423828125,
+      "speed_mps": 0.0057280841283500195,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.14046725630760193,
+      "t_s": 9.028977394104004,
+      "heat_input_w": 3254.74609375,
+      "speed_mps": 0.007707323879003525,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.2713480293750763,
+      "t_s": 83.5302505493164,
+      "heat_input_w": 2981.537353515625,
+      "speed_mps": 0.004930512979626656,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.07046211510896683,
+      "t_s": 32.078006744384766,
+      "heat_input_w": 2894.031494140625,
+      "speed_mps": 0.007805952802300453,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.40109848976135254,
+      "t_s": 18.651851654052734,
+      "heat_input_w": 2904.96826171875,
+      "speed_mps": 0.007526753004640341,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.037275321781635284,
+      "t_s": 4.077514171600342,
+      "heat_input_w": 2218.982421875,
+      "speed_mps": 0.0039789555594325066,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.49344345927238464,
+      "t_s": 59.08929443359375,
+      "heat_input_w": 2087.18359375,
+      "speed_mps": 0.0033468063920736313,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.38612237572669983,
+      "t_s": 67.75643920898438,
+      "heat_input_w": 3118.722412109375,
+      "speed_mps": 0.003503890009596944,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.09935784339904785,
+      "t_s": 1.6587828397750854,
+      "heat_input_w": 3120.226806640625,
+      "speed_mps": 0.0030911092180758715,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.002761058509349823,
+      "t_s": 51.20930480957031,
+      "heat_input_w": 3234.14453125,
+      "speed_mps": 0.003472214797511697,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.40773072838783264,
+      "t_s": 22.649578094482422,
+      "heat_input_w": 3326.481201171875,
+      "speed_mps": 0.006415033712983131,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.3534286618232727,
+      "t_s": 64.51728057861328,
+      "heat_input_w": 2522.684814453125,
+      "speed_mps": 0.0033559431321918964,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.3645035922527313,
+      "t_s": 17.436643600463867,
+      "heat_input_w": 2503.032470703125,
+      "speed_mps": 0.004594878293573856,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.3856351673603058,
+      "t_s": 69.0937728881836,
+      "heat_input_w": 3096.59033203125,
+      "speed_mps": 0.007224376779049635,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.03702232614159584,
+      "t_s": 38.67353439331055,
+      "heat_input_w": 2799.927978515625,
+      "speed_mps": 0.0031163597013801336,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.1792328655719757,
+      "t_s": 93.6729965209961,
+      "heat_input_w": 2903.933837890625,
+      "speed_mps": 0.007072342559695244,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.05793453007936478,
+      "t_s": 13.752094268798828,
+      "heat_input_w": 3091.58544921875,
+      "speed_mps": 0.004409274086356163,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.4315517246723175,
+      "t_s": 34.10663604736328,
+      "heat_input_w": 3280.0107421875,
+      "speed_mps": 0.003590824082493782,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.31164905428886414,
+      "t_s": 11.347352027893066,
+      "heat_input_w": 2175.990234375,
+      "speed_mps": 0.006483685690909624,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.16544900834560394,
+      "t_s": 92.4693603515625,
+      "heat_input_w": 2251.166015625,
+      "speed_mps": 0.006144714076071978,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.031779173761606216,
+      "t_s": 87.73393249511719,
+      "heat_input_w": 1687.9638671875,
+      "speed_mps": 0.007387360092252493,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.1554911583662033,
+      "t_s": 25.79416275024414,
+      "heat_input_w": 2656.560302734375,
+      "speed_mps": 0.006675355136394501,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.16259166598320007,
+      "t_s": 65.99840545654297,
+      "heat_input_w": 1571.884521484375,
+      "speed_mps": 0.007017404772341251,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.3648030757904053,
+      "t_s": 81.72222137451172,
+      "heat_input_w": 2431.196044921875,
+      "speed_mps": 0.004410172812640667,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.31877872347831726,
+      "t_s": 55.52008056640625,
+      "heat_input_w": 2585.289306640625,
+      "speed_mps": 0.0038871977012604475,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.4436063766479492,
+      "t_s": 52.965057373046875,
+      "heat_input_w": 2073.08251953125,
+      "speed_mps": 0.006753073539584875,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.2361074686050415,
+      "t_s": 24.18522834777832,
+      "heat_input_w": 2681.66650390625,
+      "speed_mps": 0.00703417370095849,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.059797123074531555,
+      "t_s": 9.310276985168457,
+      "heat_input_w": 1561.00048828125,
+      "speed_mps": 0.007952525280416012,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.3566223978996277,
+      "t_s": 89.72157287597656,
+      "heat_input_w": 1574.6964111328125,
+      "speed_mps": 0.005063088610768318,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.38039252161979675,
+      "t_s": 90.04180908203125,
+      "heat_input_w": 3145.201171875,
+      "speed_mps": 0.004860090557485819,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.28063860535621643,
+      "t_s": 63.31014633178711,
+      "heat_input_w": 2220.38134765625,
+      "speed_mps": 0.00688206497579813,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.38548359274864197,
+      "t_s": 33.90298080444336,
+      "heat_input_w": 1754.1209716796875,
+      "speed_mps": 0.004704017657786608,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.24689780175685883,
+      "t_s": 34.920955657958984,
+      "heat_input_w": 2544.486572265625,
+      "speed_mps": 0.007653786800801754,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.26136642694473267,
+      "t_s": 72.59556579589844,
+      "heat_input_w": 3039.987060546875,
+      "speed_mps": 0.007292063906788826,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.21377050876617432,
+      "t_s": 89.71102905273438,
+      "heat_input_w": 1931.64208984375,
+      "speed_mps": 0.005144970025867224,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.012709563598036766,
+      "t_s": 88.7086410522461,
+      "heat_input_w": 2745.781005859375,
+      "speed_mps": 0.006754355505108833,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "collocation",
+      "x_m": 0.05394571274518967,
+      "t_s": 77.98755645751953,
+      "heat_input_w": 1670.6949462890625,
+      "speed_mps": 0.006772714201360941,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.051561933010816574,
+      "t_s": 0.0,
+      "heat_input_w": 3083.158203125,
+      "speed_mps": 0.0034241885878145695,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.4512764513492584,
+      "t_s": 0.0,
+      "heat_input_w": 3079.236328125,
+      "speed_mps": 0.007933197543025017,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.2526261806488037,
+      "t_s": 0.0,
+      "heat_input_w": 1682.4122314453125,
+      "speed_mps": 0.0048713539727032185,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.41322872042655945,
+      "t_s": 0.0,
+      "heat_input_w": 2488.840576171875,
+      "speed_mps": 0.004853210877627134,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.16002480685710907,
+      "t_s": 0.0,
+      "heat_input_w": 1615.1175537109375,
+      "speed_mps": 0.007063997909426689,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.4477616250514984,
+      "t_s": 0.0,
+      "heat_input_w": 2599.057861328125,
+      "speed_mps": 0.007736242841929197,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.19460083544254303,
+      "t_s": 0.0,
+      "heat_input_w": 2383.06103515625,
+      "speed_mps": 0.007930004969239235,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.0054188258945941925,
+      "t_s": 0.0,
+      "heat_input_w": 3275.408447265625,
+      "speed_mps": 0.006766891106963158,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.452690988779068,
+      "t_s": 0.0,
+      "heat_input_w": 2201.830078125,
+      "speed_mps": 0.004881297703832388,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.045643337070941925,
+      "t_s": 0.0,
+      "heat_input_w": 1734.134033203125,
+      "speed_mps": 0.0034175035543739796,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.159656822681427,
+      "t_s": 0.0,
+      "heat_input_w": 1785.9833984375,
+      "speed_mps": 0.006885734386742115,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.4750309884548187,
+      "t_s": 0.0,
+      "heat_input_w": 3023.021240234375,
+      "speed_mps": 0.005792021285742521,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.4753035604953766,
+      "t_s": 0.0,
+      "heat_input_w": 2736.43603515625,
+      "speed_mps": 0.0051211100071668625,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.2867189347743988,
+      "t_s": 0.0,
+      "heat_input_w": 1702.245361328125,
+      "speed_mps": 0.007531771901994944,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.31591859459877014,
+      "t_s": 0.0,
+      "heat_input_w": 1668.213623046875,
+      "speed_mps": 0.0035559874959290028,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.22422276437282562,
+      "t_s": 0.0,
+      "heat_input_w": 2901.938232421875,
+      "speed_mps": 0.00546312564983964,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.14660538733005524,
+      "t_s": 0.0,
+      "heat_input_w": 1645.5260009765625,
+      "speed_mps": 0.0030567683279514313,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.16433227062225342,
+      "t_s": 0.0,
+      "heat_input_w": 3143.72021484375,
+      "speed_mps": 0.005343303084373474,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.33625921607017517,
+      "t_s": 0.0,
+      "heat_input_w": 2912.484375,
+      "speed_mps": 0.0032815164886415005,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "ic",
+      "x_m": 0.376187264919281,
+      "t_s": 0.0,
+      "heat_input_w": 1662.697509765625,
+      "speed_mps": 0.0035940895322710276,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.0,
+      "t_s": 1.2154474258422852,
+      "heat_input_w": 2411.3134765625,
+      "speed_mps": 0.00606707576662302,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.0,
+      "t_s": 96.98788452148438,
+      "heat_input_w": 2740.26513671875,
+      "speed_mps": 0.005091215018182993,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.0,
+      "t_s": 4.315991401672363,
+      "heat_input_w": 2054.762451171875,
+      "speed_mps": 0.007663642521947622,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.0,
+      "t_s": 89.11431121826172,
+      "heat_input_w": 1876.2423095703125,
+      "speed_mps": 0.007330319378525019,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.0,
+      "t_s": 52.770111083984375,
+      "heat_input_w": 2427.396728515625,
+      "speed_mps": 0.0032260932493954897,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.0,
+      "t_s": 99.29647827148438,
+      "heat_input_w": 2206.704345703125,
+      "speed_mps": 0.003131834790110588,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.0,
+      "t_s": 7.3796563148498535,
+      "heat_input_w": 2667.312255859375,
+      "speed_mps": 0.0048823170363903046,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.5,
+      "t_s": 55.38542938232422,
+      "heat_input_w": 1655.46923828125,
+      "speed_mps": 0.007052766624838114,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.5,
+      "t_s": 96.93025207519531,
+      "heat_input_w": 3448.78955078125,
+      "speed_mps": 0.007936380803585052,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.0,
+      "t_s": 52.309783935546875,
+      "heat_input_w": 3472.42138671875,
+      "speed_mps": 0.0037520844489336014,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.0,
+      "t_s": 62.93986511230469,
+      "heat_input_w": 2896.323486328125,
+      "speed_mps": 0.005970653612166643,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.5,
+      "t_s": 69.57486724853516,
+      "heat_input_w": 2572.192626953125,
+      "speed_mps": 0.004904454108327627,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.0,
+      "t_s": 45.454105377197266,
+      "heat_input_w": 2119.05517578125,
+      "speed_mps": 0.007849572226405144,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.0,
+      "t_s": 62.75580978393555,
+      "heat_input_w": 3127.590087890625,
+      "speed_mps": 0.007210594601929188,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.5,
+      "t_s": 58.43143081665039,
+      "heat_input_w": 2869.46240234375,
+      "speed_mps": 0.007191643584519625,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.0,
+      "t_s": 90.11579895019531,
+      "heat_input_w": 1825.23388671875,
+      "speed_mps": 0.0053434656001627445,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.5,
+      "t_s": 4.544638156890869,
+      "heat_input_w": 3321.854248046875,
+      "speed_mps": 0.0050740973092615604,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.0,
+      "t_s": 28.0963191986084,
+      "heat_input_w": 3145.074462890625,
+      "speed_mps": 0.00436703534796834,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.5,
+      "t_s": 95.04114532470703,
+      "heat_input_w": 3399.599853515625,
+      "speed_mps": 0.003281877376139164,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "bc",
+      "x_m": 0.5,
+      "t_s": 89.02637481689453,
+      "heat_input_w": 2951.43896484375,
+      "speed_mps": 0.007323611993342638,
+      "temperature_c": null,
+      "lateral_def_m": null,
+      "vertical_def_m": null
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.4040403962135315,
+      "t_s": 68.6868667602539,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000089645385742,
+      "lateral_def_m": 0.002835053252056241,
+      "vertical_def_m": 0.0014991406351327896
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.4747474789619446,
+      "t_s": 4.040403842926025,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0009539537131786346,
+      "vertical_def_m": 0.002004055306315422
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.010101010091602802,
+      "t_s": 52.52525329589844,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000102996826172,
+      "lateral_def_m": 0.0003875785623677075,
+      "vertical_def_m": 1.9594460809457814e-06
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.1111111119389534,
+      "t_s": 52.52525329589844,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.00071907043457,
+      "lateral_def_m": 0.0030075295362621546,
+      "vertical_def_m": 0.000146770995343104
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.1818181872367859,
+      "t_s": 73.73737335205078,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000408172607422,
+      "lateral_def_m": 0.002937196521088481,
+      "vertical_def_m": 0.00035614255466498435
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.36868685483932495,
+      "t_s": 82.82828521728516,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.003732681274414,
+      "lateral_def_m": 0.003111964790150523,
+      "vertical_def_m": 0.0012713379692286253
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.08080808073282242,
+      "t_s": 84.8484878540039,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000032424926758,
+      "lateral_def_m": 0.002575697610154748,
+      "vertical_def_m": 8.273615094367415e-05
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.3888888955116272,
+      "t_s": 72.7272720336914,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.001373291015625,
+      "lateral_def_m": 0.0030075376853346825,
+      "vertical_def_m": 0.0013994702603667974
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.0,
+      "t_s": 50.50505065917969,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000083923339844,
+      "lateral_def_m": 0.0,
+      "vertical_def_m": 0.0
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.2222222238779068,
+      "t_s": 76.7676773071289,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000612258911133,
+      "lateral_def_m": 0.002689055632799864,
+      "vertical_def_m": 0.0005110863130539656
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.01515151560306549,
+      "t_s": 61.61616134643555,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000057220458984,
+      "lateral_def_m": 0.0005792121519334614,
+      "vertical_def_m": 4.065346729476005e-06
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.3232323229312897,
+      "t_s": 31.31313133239746,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0029703916516155005,
+      "vertical_def_m": 0.0010032386053353548
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.1666666716337204,
+      "t_s": 91.919189453125,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.00007438659668,
+      "lateral_def_m": 0.0030310889706015587,
+      "vertical_def_m": 0.0003045120101887733
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.4747474789619446,
+      "t_s": 71.71717071533203,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0009539559832774103,
+      "vertical_def_m": 0.0020040590316057205
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.19191919267177582,
+      "t_s": 25.252525329589844,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.00005340576172,
+      "lateral_def_m": 0.0028685766737908125,
+      "vertical_def_m": 0.0003925461205653846
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.1666666716337204,
+      "t_s": 53.53535461425781,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.001615524291992,
+      "lateral_def_m": 0.0030310906004160643,
+      "vertical_def_m": 0.00030451215570792556
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.010101010091602802,
+      "t_s": 49.49494934082031,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.00012969970703,
+      "lateral_def_m": 0.0003875785623677075,
+      "vertical_def_m": 1.9594460809457814e-06
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.0555555559694767,
+      "t_s": 64.6464614868164,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000106811523438,
+      "lateral_def_m": 0.0019548428244888783,
+      "vertical_def_m": 4.214889122522436e-05
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.26767677068710327,
+      "t_s": 4.040403842926025,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0026515605859458447,
+      "vertical_def_m": 0.0007144570117816329
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.469696968793869,
+      "t_s": 93.93939208984375,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.00343894958496,
+      "lateral_def_m": 0.0011354431044310331,
+      "vertical_def_m": 0.0019658461678773165
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.28282827138900757,
+      "t_s": 16.1616153717041,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.002713060239329934,
+      "vertical_def_m": 0.0007888937252573669
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.23232322931289673,
+      "t_s": 22.22222137451172,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0026515654753893614,
+      "vertical_def_m": 0.0005536614335142076
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.39393940567970276,
+      "t_s": 84.8484878540039,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.004247665405273,
+      "lateral_def_m": 0.002959490055218339,
+      "vertical_def_m": 0.0014323537470772862
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.06565656512975693,
+      "t_s": 65.65656280517578,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000118255615234,
+      "lateral_def_m": 0.002230132697150111,
+      "vertical_def_m": 5.693474304280244e-05
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.3737373650074005,
+      "t_s": 50.50505065917969,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.00309825805015862,
+      "vertical_def_m": 0.0013028591638430953
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.18686868250370026,
+      "t_s": 63.6363639831543,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000993728637695,
+      "lateral_def_m": 0.00290303654037416,
+      "vertical_def_m": 0.0003741472610272467
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.4898989796638489,
+      "t_s": 37.37373733520508,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.00038757966831326485,
+      "vertical_def_m": 0.002120652236044407
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.24747474491596222,
+      "t_s": 97.97979736328125,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000167846679688,
+      "lateral_def_m": 0.0026255506090819836,
+      "vertical_def_m": 0.0006203436059877276
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.40909090638160706,
+      "t_s": 29.29292869567871,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.002758344169706106,
+      "vertical_def_m": 0.001533039379864931
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.39393940567970276,
+      "t_s": 90.90908813476562,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.003047943115234,
+      "lateral_def_m": 0.002959487959742546,
+      "vertical_def_m": 0.0014323529321700335
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.2525252401828766,
+      "t_s": 62.62626266479492,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.003047943115234,
+      "lateral_def_m": 0.002625553635880351,
+      "vertical_def_m": 0.0006433180533349514
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.4898989796638489,
+      "t_s": 51.51515197753906,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.00038757972652092576,
+      "vertical_def_m": 0.0021206524688750505
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.18686868250370026,
+      "t_s": 96.96969604492188,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.00006866455078,
+      "lateral_def_m": 0.0029030353762209415,
+      "vertical_def_m": 0.0003741471446119249
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.43939393758773804,
+      "t_s": 78.78787994384766,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.0003604888916,
+      "lateral_def_m": 0.002096752868965268,
+      "vertical_def_m": 0.0017434722976759076
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.14646464586257935,
+      "t_s": 50.50505065917969,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.001489639282227,
+      "lateral_def_m": 0.003110372694209218,
+      "vertical_def_m": 0.0002413214388070628
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.4040403962135315,
+      "t_s": 4.040403842926025,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.002835046499967575,
+      "vertical_def_m": 0.001499137724749744
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.14141413569450378,
+      "t_s": 3.0303030014038086,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.0,
+      "lateral_def_m": 0.0031174623873084784,
+      "vertical_def_m": 0.0002265499351778999
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.04545454680919647,
+      "t_s": 55.55555725097656,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000185012817383,
+      "lateral_def_m": 0.0016473449068143964,
+      "vertical_def_m": 2.9370805350481533e-05
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.08080808073282242,
+      "t_s": 73.73737335205078,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000080108642578,
+      "lateral_def_m": 0.002575697610154748,
+      "vertical_def_m": 8.273615094367415e-05
+    },
+    {
+      "point_type": "observation",
+      "x_m": 0.08080808073282242,
+      "t_s": 83.83838653564453,
+      "heat_input_w": 2500.0,
+      "speed_mps": 0.004999999888241291,
+      "temperature_c": 20.000036239624023,
+      "lateral_def_m": 0.002575697610154748,
+      "vertical_def_m": 8.273615094367415e-05
+    }
+  ]
+}
