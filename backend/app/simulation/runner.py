@@ -43,6 +43,8 @@ class DigitalTwinRunner:
         - STRONG_WARPING: Enhanced deformation factor
         - PARAMETER_VARIATION: Custom physical parameter set
         """
+        speed = max(0.0001, float(speed))
+        
         # 1. Instantiate Reduced-Order Physics Model
         thermo = ThermoMechanicalModel(
             seam_length=seam_length,

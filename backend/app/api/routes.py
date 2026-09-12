@@ -1,46 +1,50 @@
 """
 FastAPI REST API Routes
 =======================
-Endpoints for digital twin simulation execution, custom PINN training with live loss tracking,
-synthetic dataset generation (CSV/JSON), synchronized second-by-second telemetry, and model evaluation metrics.
+Endpoints for health, configuration, simulation execution, custom PINN training,
+dataset generation, telemetry streaming, experiment history, and PINN validation metrics.
 """
 
 import os
 import json
+import csv
 import threading
-from typing import Optional, List, Dict, Any
+import numpy as np
+from typing import Optional
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel, Field
 
 from backend.app.simulation.runner import DigitalTwinRunner
 from backend.app.pinn.evaluate import evaluate_pinn
-from backend.app.pinn.train import train_pinn_model, generate_and_export_dataset
+from ml.pinn_studio import train_custom_pinn
 
 router = APIRouter()
 runner = DigitalTwinRunner()
 
-# In-memory storage for latest simulation run
 LATEST_SIMULATION_RESULT = None
+IS_TRAINING = False
+TRAINING_STATUS = {"status": "IDLE", "message": "No training in progress"}
 
-# Global Training Progress State
-TRAINING_STATE: Dict[str, Any] = {
-    "status": "IDLE",            # "IDLE", "TRAINING", "COMPLETED", "FAILED"
-    "current_epoch": 0,
-    "total_epochs": 600,
-    "progress_percent": 0.0,
-    "loss_weights": {
-        "lambda_pde": 1.0,
-        "lambda_ic": 10.0,
-        "lambda_bc": 5.0,
-        "lambda_data": 5.0,
-        "lambda_mech": 2.0
-    },
-    "latest_loss": None,
-    "history": [],
-    "message": "No active PINN training task."
-}
+def _run_training_background(req: 'TrainPINNRequest'):
+    global IS_TRAINING, TRAINING_STATUS
+    IS_TRAINING = True
+    TRAINING_STATUS = {"status": "IN_PROGRESS", "message": "PINN model training in progress..."}
+    try:
+        res = train_custom_pinn(
+            w_pde=req.w_pde,
+            w_ic=req.w_ic,
+            w_bc=req.w_bc,
+            w_data=req.w_data,
+            w_mech=req.w_mech,
+            epochs=req.epochs
+        )
+        runner.predictor.__init__(model_path=runner.model_path)
+        TRAINING_STATUS = {"status": "COMPLETED", "message": "PINN model training completed successfully.", "result": res}
+    except Exception as e:
+        TRAINING_STATUS = {"status": "FAILED", "message": f"Training failed: {str(e)}"}
+    finally:
+        IS_TRAINING = False
 
-# Request Models
 class SimulationRequest(BaseModel):
     scenario: str = Field("THERMAL_WARPING", description="Experiment scenario mode")
     heat_input: float = Field(2500.0, description="Effective heat input Q in Watts")
@@ -50,58 +54,49 @@ class SimulationRequest(BaseModel):
     seam_length: float = Field(0.5, description="Weld seam length in meters")
     num_points: int = Field(100, description="Trajectory sampling points")
 
-
-class PINNTrainRequest(BaseModel):
-    lambda_pde: Optional[float] = Field(None, description="PDE physics residual loss weight")
-    lambda_ic: Optional[float] = Field(None, description="Initial condition loss weight")
-    lambda_bc: Optional[float] = Field(None, description="Boundary condition loss weight")
-    lambda_data: Optional[float] = Field(None, description="Data observation loss weight")
-    lambda_mech: Optional[float] = Field(None, description="Mechanical strain loss weight")
-    # Backwards compatibility fields with frontend
-    w_pde: Optional[float] = Field(None, description="Alias for lambda_pde")
-    w_ic: Optional[float] = Field(None, description="Alias for lambda_ic")
-    w_bc: Optional[float] = Field(None, description="Alias for lambda_bc")
-    w_data: Optional[float] = Field(None, description="Alias for lambda_data")
-    w_mech: Optional[float] = Field(None, description="Alias for lambda_mech")
+class TrainPINNRequest(BaseModel):
+    w_pde: float = Field(1.0, description="PDE physics residual loss weight")
+    w_ic: float = Field(10.0, description="Initial condition loss weight")
+    w_bc: float = Field(5.0, description="Boundary condition loss weight")
+    w_data: float = Field(5.0, description="Data observation loss weight")
+    w_mech: float = Field(2.0, description="Mechanical strain loss weight")
     epochs: int = Field(600, description="Number of training epochs")
-    lr: float = Field(1e-3, description="Learning rate for Adam optimizer")
-
-
-class PINNPredictRequest(BaseModel):
-    x_coords: List[float] = Field(..., description="Array of X coordinates along seam")
-    t_coords: List[float] = Field(..., description="Array of timestamps")
-    heat_input: float = Field(2500.0, description="Heat input Q in Watts")
-    speed: float = Field(0.005, description="Robot welding speed in m/s")
-
 
 class DatasetGenerateRequest(BaseModel):
-    num_collocation: int = Field(2000, description="Number of collocation points")
-    num_ic: int = Field(200, description="Number of initial condition points")
-    num_bc: int = Field(200, description="Number of boundary condition points")
-    num_obs: int = Field(400, description="Number of ground truth observation points")
-    scenario: str = Field("THERMAL_WARPING", description="Physics scenario mode")
-    heat_input: float = Field(2500.0, description="Heat input Q in Watts")
-    speed: float = Field(0.005, description="Robot speed in m/s")
-    export_format: str = Field("both", description="Export file format: json, csv, or both")
-    # Backwards compatibility fields
-    scenarios: Optional[List[str]] = None
-    num_samples_per_scenario: Optional[int] = None
+    scenarios: list[str] = Field(["NOMINAL", "THERMAL_WARPING", "STRONG_WARPING"])
+    num_samples_per_scenario: int = Field(100)
 
+class PINNPredictRequest(BaseModel):
+    x_coords: Optional[list[float]] = Field(None, description="Array of X coordinates along seam in meters")
+    t_coords: Optional[list[float]] = Field(None, description="Array of timestamps in seconds")
+    heat_input: float = Field(2500.0, description="Effective heat input Q in Watts")
+    speed: float = Field(0.005, description="Robot welding speed in m/s")
+    seam_length: float = Field(0.5, description="Weld seam length in meters")
+    num_points: int = Field(50, description="Number of sample points if coords not provided")
+
+class AdaptiveRunRequest(BaseModel):
+    planned_y: Optional[list[float]] = Field(None, description="Nominal planned Y coordinates")
+    planned_z: Optional[list[float]] = Field(None, description="Nominal planned Z coordinates")
+    u_y_pred: Optional[list[float]] = Field(None, description="PINN predicted Y deformation")
+    u_z_pred: Optional[list[float]] = Field(None, description="PINN predicted Z deformation")
+    scenario: str = Field("THERMAL_WARPING", description="Experiment scenario mode")
+    heat_input: float = Field(2500.0, description="Effective heat input Q in Watts")
+    speed: float = Field(0.005, description="Robot welding speed in m/s")
+    thermal_diffusivity: float = Field(1.2e-5, description="Thermal diffusivity m^2/s")
+    thermal_expansion: float = Field(1.2e-5, description="Thermal expansion coefficient 1/K")
+    seam_length: float = Field(0.5, description="Weld seam length in meters")
+    num_points: int = Field(100, description="Trajectory sampling points")
 
 @router.get("/health")
 def get_health():
-    """Returns backend API server status, PINN model load state, and training status."""
     return {
         "status": "ONLINE",
         "system": "Physics-Informed AI Digital Twin for Adaptive Robotic Welding",
-        "pinn_loaded": runner.predictor.is_loaded,
-        "training_status": TRAINING_STATE["status"]
+        "pinn_loaded": runner.predictor.is_loaded
     }
-
 
 @router.get("/config")
 def get_default_config():
-    """Returns available simulation scenarios, default physical parameters, and HUD color legend."""
     return {
         "available_scenarios": [
             "NOMINAL",
@@ -126,10 +121,8 @@ def get_default_config():
         }
     }
 
-
 @router.post("/simulation/run")
 def run_simulation(req: SimulationRequest):
-    """Executes digital twin simulation pass and returns second-by-second telemetry."""
     global LATEST_SIMULATION_RESULT
     try:
         result = runner.run_digital_twin_simulation(
@@ -146,32 +139,137 @@ def run_simulation(req: SimulationRequest):
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
+@router.post("/simulation/reset")
+def reset_simulation():
+    global LATEST_SIMULATION_RESULT
+    LATEST_SIMULATION_RESULT = None
+    return {
+        "success": True,
+        "message": "Simulation cache reset"
+    }
 
 @router.post("/pinn/predict")
 def predict_pinn(req: PINNPredictRequest):
-    """Generates PINN predictions for temperature and structural displacements along a trajectory."""
     try:
+        speed = max(0.0001, float(req.speed))
+        num_pts = max(2, int(req.num_points))
+        
+        if req.x_coords is not None and req.t_coords is not None and len(req.x_coords) > 0 and len(req.t_coords) > 0:
+            x_coords = np.array(req.x_coords, dtype=float)
+            t_coords = np.array(req.t_coords, dtype=float)
+        else:
+            x_coords = np.linspace(0, req.seam_length, num_pts)
+            total_time = req.seam_length / speed
+            t_coords = np.full(num_pts, total_time)
+            
         T_pred, uy_pred, uz_pred = runner.predictor.predict_trajectory(
-            req.x_coords, req.t_coords, heat_input=req.heat_input, speed=req.speed
+            x_coords, t_coords, heat_input=req.heat_input, speed=speed
         )
         return {
-            "temperature_pred_c": T_pred.tolist(),
-            "lateral_def_pred_m": uy_pred.tolist(),
-            "vertical_def_pred_m": uz_pred.tolist()
+            "status": "SUCCESS",
+            "x_coords": x_coords.tolist(),
+            "t_coords": t_coords.tolist(),
+            "temperature_pred": T_pred.tolist(),
+            "u_y_pred": uy_pred.tolist(),
+            "u_z_pred": uz_pred.tolist()
         }
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
-
 @router.post("/adaptive/run")
-def run_adaptive_correction(req: SimulationRequest):
-    """Executes digital twin simulation pass with adaptive trajectory correction enabled."""
-    return run_simulation(req)
+def run_adaptive_controller(req: AdaptiveRunRequest):
+    try:
+        speed = max(0.0001, float(req.speed))
+        num_pts = max(2, int(req.num_points))
+        
+        if (req.planned_y is not None and req.planned_z is not None and
+            req.u_y_pred is not None and req.u_z_pred is not None):
+            
+            planned_y = np.array(req.planned_y, dtype=float)
+            planned_z = np.array(req.planned_z, dtype=float)
+            u_y_pred = np.array(req.u_y_pred, dtype=float)
+            u_z_pred = np.array(req.u_z_pred, dtype=float)
+            
+            corr_y, corr_z, u_y_corr, u_z_corr = runner.controller.compute_corrected_trajectory(
+                planned_y, planned_z, u_y_pred, u_z_pred
+            )
+            return {
+                "status": "SUCCESS",
+                "corrected_y": corr_y.tolist(),
+                "corrected_z": corr_z.tolist(),
+                "u_y_corr": u_y_corr.tolist(),
+                "u_z_corr": u_z_corr.tolist()
+            }
+        else:
+            sim_res = runner.run_digital_twin_simulation(
+                scenario=req.scenario,
+                heat_input=req.heat_input,
+                speed=speed,
+                thermal_diffusivity=req.thermal_diffusivity,
+                thermal_expansion=req.thermal_expansion,
+                seam_length=req.seam_length,
+                num_points=num_pts
+            )
+            return {
+                "status": "SUCCESS",
+                "simulation": sim_res
+            }
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
 
+@router.post("/pinn/train")
+def train_pinn_custom(req: TrainPINNRequest):
+    global IS_TRAINING
+    if IS_TRAINING:
+        return {
+            "success": True,
+            "message": "PINN model training is already running in background",
+            "status": "IN_PROGRESS"
+        }
+    
+    thread = threading.Thread(target=_run_training_background, args=(req,), daemon=True)
+    thread.start()
+    
+    return {
+        "success": True,
+        "message": "PINN model training started in background thread",
+        "status": "STARTED"
+    }
+
+@router.get("/pinn/training-progress")
+def get_training_progress():
+    return TRAINING_STATUS
+
+@router.post("/dataset/generate")
+def generate_dataset(req: DatasetGenerateRequest):
+    try:
+        records = []
+        for sc in req.scenarios:
+            sim_res = runner.run_digital_twin_simulation(
+                scenario=sc, num_points=req.num_samples_per_scenario
+            )
+            for pt in sim_res["telemetry"]:
+                pt["scenario"] = sc
+                records.append(pt)
+                
+        output_csv = "digital_twin_dataset.csv"
+        if records:
+            with open(output_csv, "w", newline="") as f:
+                writer = csv.DictWriter(f, fieldnames=records[0].keys())
+                writer.writeheader()
+                writer.writerows(records)
+        
+        return {
+            "status": "SUCCESS",
+            "total_samples": len(records),
+            "csv_path": os.path.abspath(output_csv),
+            "scenarios_generated": req.scenarios
+        }
+    except Exception as e:
+        raise HTTPException(status_code=500, detail=str(e))
 
 @router.get("/results/latest")
 def get_latest_results():
-    """Returns the latest digital twin simulation result with full second-by-second telemetry."""
     global LATEST_SIMULATION_RESULT
     if LATEST_SIMULATION_RESULT is None:
         default_req = SimulationRequest()
@@ -182,23 +280,19 @@ def get_latest_results():
         )
     return LATEST_SIMULATION_RESULT
 
-
 @router.get("/results/telemetry")
 def get_telemetry_dataset():
-    """Returns second-by-second telemetry data points for the latest simulation run."""
     latest = get_latest_results()
     return {
         "num_points": len(latest["telemetry"]),
         "telemetry": latest["telemetry"]
     }
 
-
 @router.get("/pinn/metrics")
 def get_pinn_evaluation_metrics():
-    """Returns PINN model evaluation metrics (MAE, RMSE, R^2) and training history."""
     try:
         eval_metrics = evaluate_pinn(model_path=runner.model_path)
-        history_path = os.path.join("models", "training_history.json")
+        history_path = "models/training_history.json"
         history = []
         if os.path.exists(history_path):
             with open(history_path, "r") as f:
@@ -211,145 +305,65 @@ def get_pinn_evaluation_metrics():
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
-
-@router.get("/pinn/training-progress")
-def get_pinn_training_progress():
-    """
-    GET /api/pinn/training-progress
-    Returns real-time PINN training progress state, loss breakdown, and convergence history.
-    """
-    history_path = os.path.join("models", "training_history.json")
-    if TRAINING_STATE["status"] == "IDLE" and os.path.exists(history_path):
-        try:
-            with open(history_path, "r") as f:
-                h_data = json.load(f)
-                if h_data:
-                    TRAINING_STATE["history"] = h_data
-                    TRAINING_STATE["latest_loss"] = h_data[-1]
-                    TRAINING_STATE["current_epoch"] = h_data[-1].get("epoch", len(h_data))
-                    TRAINING_STATE["total_epochs"] = h_data[-1].get("epoch", len(h_data))
-                    TRAINING_STATE["progress_percent"] = 100.0
-                    TRAINING_STATE["status"] = "COMPLETED"
-                    TRAINING_STATE["message"] = "Loaded training history from checkpoint."
-        except Exception:
-            pass
-
-    return TRAINING_STATE
-
-
-@router.post("/pinn/train")
-def train_pinn_endpoint(req: PINNTrainRequest):
-    """
-    POST /api/pinn/train
-    Trains PINN model accepting custom loss weights (lambda_ic, lambda_bc, lambda_pde, lambda_data, lambda_mech).
-    Updates training progress state live and reloads model predictor upon completion.
-    """
-    global TRAINING_STATE
-
-    # Resolve loss weights (supporting both lambda_* and w_* fields)
-    l_pde = req.lambda_pde if req.lambda_pde is not None else (req.w_pde if req.w_pde is not None else 1.0)
-    l_ic = req.lambda_ic if req.lambda_ic is not None else (req.w_ic if req.w_ic is not None else 10.0)
-    l_bc = req.lambda_bc if req.lambda_bc is not None else (req.w_bc if req.w_bc is not None else 5.0)
-    l_data = req.lambda_data if req.lambda_data is not None else (req.w_data if req.w_data is not None else 5.0)
-    l_mech = req.lambda_mech if req.lambda_mech is not None else (req.w_mech if req.w_mech is not None else 2.0)
-
-    epochs = req.epochs if req.epochs > 0 else 600
-    lr = req.lr if req.lr > 0 else 1e-3
-
-    # Reset Training State
-    TRAINING_STATE["status"] = "TRAINING"
-    TRAINING_STATE["current_epoch"] = 0
-    TRAINING_STATE["total_epochs"] = epochs
-    TRAINING_STATE["progress_percent"] = 0.0
-    TRAINING_STATE["loss_weights"] = {
-        "lambda_pde": l_pde,
-        "lambda_ic": l_ic,
-        "lambda_bc": l_bc,
-        "lambda_data": l_data,
-        "lambda_mech": l_mech
-    }
-    TRAINING_STATE["latest_loss"] = None
-    TRAINING_STATE["history"] = []
-    TRAINING_STATE["message"] = f"Training PINN model for {epochs} epochs..."
-
-    def progress_cb(current_ep, total_eps, loss_dict):
-        TRAINING_STATE["current_epoch"] = current_ep
-        TRAINING_STATE["total_epochs"] = total_eps
-        TRAINING_STATE["progress_percent"] = round((current_ep / total_eps) * 100.0, 2)
-        TRAINING_STATE["latest_loss"] = loss_dict
-        TRAINING_STATE["history"].append(loss_dict)
-
-    try:
-        model, save_path = train_pinn_model(
-            epochs=epochs,
-            lr=lr,
-            lambda_pde=l_pde,
-            lambda_ic=l_ic,
-            lambda_bc=l_bc,
-            lambda_data=l_data,
-            lambda_mech=l_mech,
-            progress_callback=progress_cb
-        )
-
-        # Reload trained predictor checkpoint
-        runner.predictor.reload(runner.model_path)
-
-        TRAINING_STATE["status"] = "COMPLETED"
-        TRAINING_STATE["progress_percent"] = 100.0
-        TRAINING_STATE["message"] = f"Training completed successfully! Saved checkpoint to {os.path.basename(save_path)}."
-
-        eval_metrics = evaluate_pinn(model_path=runner.model_path)
-
-        return {
-            "status": "SUCCESS",
-            "message": "PINN model trained successfully with custom loss weights.",
-            "epochs": epochs,
-            "loss_weights": TRAINING_STATE["loss_weights"],
-            "best_loss": TRAINING_STATE["latest_loss"].get("total_loss") if TRAINING_STATE["latest_loss"] else None,
-            "model_path": os.path.abspath(save_path),
-            "evaluation_metrics": eval_metrics,
-            "training_history": TRAINING_STATE["history"][-50:]
-        }
-    except Exception as e:
-        TRAINING_STATE["status"] = "FAILED"
-        TRAINING_STATE["message"] = f"PINN training failed: {str(e)}"
-        raise HTTPException(status_code=500, detail=str(e))
-
-
-@router.post("/dataset/generate")
-def generate_dataset_endpoint(req: DatasetGenerateRequest):
-    """
-    POST /api/dataset/generate
-    Generates synthetic physics training/telemetry dataset with collocation, IC, BC, and ground-truth observation points.
-    Exports CSV and/or JSON dataset files to data/ folder.
-    """
-    try:
-        result = generate_and_export_dataset(
-            num_collocation=req.num_collocation,
-            num_ic=req.num_ic,
-            num_bc=req.num_bc,
-            num_obs=req.num_obs,
-            scenario=req.scenario,
-            heat_input=req.heat_input,
-            speed=req.speed,
-            export_dir="data",
-            export_format=req.export_format
-        )
-        return {
-            "status": "SUCCESS",
-            "message": "Physics training dataset generated and exported successfully.",
-            "metadata": {
-                "num_collocation": req.num_collocation,
-                "num_ic": req.num_ic,
-                "num_bc": req.num_bc,
-                "num_obs": req.num_obs,
-                "scenario": req.scenario,
-                "heat_input": req.heat_input,
-                "speed": req.speed
+@router.get("/experiments")
+def get_experiments():
+    return {
+        "experiments": [
+            {
+                "id": "exp_nominal",
+                "scenario": "NOMINAL",
+                "heat_input_w": 0.0,
+                "speed_mps": 0.005,
+                "description": "Ideal baseline welding trajectory without thermal deformation.",
+                "config": {
+                    "scenario": "NOMINAL",
+                    "heat_input": 0.0,
+                    "speed": 0.005,
+                    "seam_length": 0.5,
+                    "num_points": 100
+                }
             },
-            "total_records": result["total_records"],
-            "exported_files": result["exported_files"],
-            "preview": result["preview"]
-        }
-    except Exception as e:
-        raise HTTPException(status_code=500, detail=str(e))
+            {
+                "id": "exp_rigid",
+                "scenario": "RIGID_DISPLACEMENT",
+                "heat_input_w": 1500.0,
+                "speed_mps": 0.005,
+                "description": "Workpiece clamped with rigid lateral (3mm) and vertical (1.5mm) offset.",
+                "config": {
+                    "scenario": "RIGID_DISPLACEMENT",
+                    "heat_input": 1500.0,
+                    "speed": 0.005,
+                    "seam_length": 0.5,
+                    "num_points": 100
+                }
+            },
+            {
+                "id": "exp_thermal_warping",
+                "scenario": "THERMAL_WARPING",
+                "heat_input_w": 2500.0,
+                "speed_mps": 0.005,
+                "description": "Standard transient thermo-mechanical S-curve lateral and vertical bowing deformation.",
+                "config": {
+                    "scenario": "THERMAL_WARPING",
+                    "heat_input": 2500.0,
+                    "speed": 0.005,
+                    "seam_length": 0.5,
+                    "num_points": 100
+                }
+            },
+            {
+                "id": "exp_strong_warping",
+                "scenario": "STRONG_WARPING",
+                "heat_input_w": 3800.0,
+                "speed_mps": 0.0035,
+                "description": "High heat input and low welding speed causing severe thermal distortion.",
+                "config": {
+                    "scenario": "STRONG_WARPING",
+                    "heat_input": 3800.0,
+                    "speed": 0.0035,
+                    "seam_length": 0.5,
+                    "num_points": 100
+                }
+            }
+        ]
+    }

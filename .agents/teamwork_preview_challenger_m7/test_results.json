@@ -1,0 +1,32 @@
+{
+  "task1": {
+    "1.1_PINN": "PASS",
+    "1.2_ThermoModel": "PASS",
+    "1.3_AdaptiveController": "PASS",
+    "1.4_PyBulletRobotArm": "PASS"
+  },
+  "task2": {
+    "GET /api/health": "PASS (200)",
+    "GET /api/config": "PASS (200)",
+    "POST /api/simulation/run": "PASS (200)",
+    "POST /api/simulation/reset": "PASS (200)",
+    "POST /api/pinn/predict": "STATUS_404",
+    "POST /api/adaptive/run": "STATUS_404",
+    "GET /api/results/latest": "PASS (200)",
+    "GET /api/results/telemetry": "PASS (200)",
+    "GET /api/pinn/metrics": "PASS (200)",
+    "GET /api/experiments": "PASS (200)",
+    "POST /api/pinn/train": "PASS (200)"
+  },
+  "task3": {
+    "exists": true,
+    "size_bytes": 75803,
+    "size_kb": 74.0263671875,
+    "valid": true,
+    "sample_inference": {
+      "T_degC": 32.878177642822266,
+      "uy_m": 0.0023750418331474066,
+      "uz_m": 0.0008232608088292181
+    }
+  }
+}

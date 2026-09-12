@@ -10,6 +10,7 @@ Outputs: [T, u_y, u_z] (3 targets)
 
 import torch
 import torch.nn as nn
+import torch.nn.functional as F
 
 class WeldingPINN(nn.Module):
     def __init__(self, input_dim=4, hidden_dim=64, num_layers=5, output_dim=3):
@@ -69,8 +70,8 @@ class WeldingPINN(nn.Module):
         inputs = self.normalize_input(x, t, Q, v)
         out = self.network(inputs)
         
-        # Physical scaling: Temperature T >= 20 deg C
-        T_pred = 20.0 + torch.relu(out[:, 0:1]) * 1500.0
+        # Smooth Softplus activation for non-zero second-order autograd derivatives
+        T_pred = 20.0 + F.softplus(out[:, 0:1]) * 800.0
         uy_pred = out[:, 1:2] * 0.010  # Scale to meters (~10 mm max)
         uz_pred = out[:, 2:3] * 0.008  # Scale to meters (~8 mm max)
         

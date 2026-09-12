@@ -29,7 +29,7 @@ class ThermoMechanicalModel:
         flexibility_z=0.0022       # mechanical vertical scale
     ):
         self.L = seam_length
-        self.N = num_points
+        self.N = max(2, int(num_points))
         self.dx = self.L / (self.N - 1)
         self.x_grid = np.linspace(0, self.L, self.N)
         
@@ -55,35 +55,48 @@ class ThermoMechanicalModel:
         - t_grid: Array of time steps (seconds)
         - T_field: 2D array of shape (num_timesteps, N) containing T(x,t)
         """
+        if num_timesteps <= 1:
+            t_grid = np.linspace(0, total_time, max(1, num_timesteps))
+            T_field = np.zeros((max(0, num_timesteps), self.N)) + self.T_amb
+            return t_grid, T_field
+
         t_grid = np.linspace(0, total_time, num_timesteps)
         dt = total_time / (num_timesteps - 1)
         
+        # Stability bound for explicit finite difference: dt_sub <= 0.45 * dx^2 / alpha
+        dt_max = 0.45 * (self.dx ** 2) / (self.alpha + 1e-12)
+        n_sub = max(1, int(math.ceil(dt / dt_max)))
+        dt_sub = dt / n_sub
+
         T_field = np.zeros((num_timesteps, self.N)) + self.T_amb
         
-        # Finite difference simulation loop
+        # Finite difference simulation loop with adaptive sub-stepping
         T_curr = np.full(self.N, self.T_amb)
+        sigma_q = 0.025  # 25 mm beam waist radius
         
         for k in range(1, num_timesteps):
-            t = t_grid[k]
-            torch_x = speed * t
+            t_start = t_grid[k - 1]
             
-            # Heat source Gaussian distribution Q(x, t)
-            sigma_q = 0.025  # 25 mm beam waist radius
-            Q_dist = (heat_input / (self.rho * self.c)) * np.exp(-((self.x_grid - torch_x)**2) / (2 * sigma_q**2))
-            
-            # Spatial 2nd derivative d^2T/dx^2
-            d2T_dx2 = np.zeros(self.N)
-            d2T_dx2[1:-1] = (T_curr[2:] - 2 * T_curr[1:-1] + T_curr[:-2]) / (self.dx**2)
-            d2T_dx2[0] = d2T_dx2[1]   # Neumann boundary condition dT/dx = 0 at ends
-            d2T_dx2[-1] = d2T_dx2[-2]
-            
-            # Time derivative dT/dt
-            dT_dt = self.alpha * d2T_dx2 + Q_dist - self.h_cool * (T_curr - self.T_amb)
-            
-            # Euler step
-            T_curr = T_curr + dt * dT_dt
-            T_curr = np.maximum(self.T_amb, T_curr)
-            
+            for sub in range(1, n_sub + 1):
+                t_sub = t_start + sub * dt_sub
+                torch_x = speed * t_sub
+                
+                # Heat source Gaussian distribution Q(x, t)
+                Q_dist = (heat_input / (self.rho * self.c)) * np.exp(-((self.x_grid - torch_x)**2) / (2 * sigma_q**2))
+                
+                # Spatial 2nd derivative d^2T/dx^2
+                d2T_dx2 = np.zeros(self.N)
+                d2T_dx2[1:-1] = (T_curr[2:] - 2 * T_curr[1:-1] + T_curr[:-2]) / (self.dx**2)
+                d2T_dx2[0] = d2T_dx2[1]   # Neumann boundary condition dT/dx = 0 at ends
+                d2T_dx2[-1] = d2T_dx2[-2]
+                
+                # Time derivative dT/dt
+                dT_dt = self.alpha * d2T_dx2 + Q_dist - self.h_cool * (T_curr - self.T_amb)
+                
+                # Euler sub-step
+                T_curr = T_curr + dt_sub * dT_dt
+                T_curr = np.maximum(self.T_amb, T_curr)
+                
             T_field[k, :] = T_curr
             
         return t_grid, T_field

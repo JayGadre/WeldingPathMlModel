@@ -8,7 +8,7 @@ import { ParameterGlossary } from './components/ParameterGlossary';
 import { TrainingStudio } from './components/TrainingStudio';
 import { TimelinePlayback } from './components/TimelinePlayback';
 import { DigitalTwinCanvas } from './simulation/DigitalTwinCanvas';
-import { fetchHealth, runSimulation, fetchLatestResults, fetchPINNMetrics } from './services/apiService';
+import { fetchHealth, runSimulation, fetchLatestResults, fetchPINNMetrics, trainPINN } from './services/apiService';
 import { SimulationConfig, SimulationResponse, PINNEvalResponse, PINNLossStep } from './types/simulation';
 import { Sliders, Cpu, Activity, Info, Database } from 'lucide-react';
 
@@ -23,6 +23,7 @@ export const App: React.FC = () => {
     thermal_expansion: 1.2e-5,
     seam_length: 0.5,
     num_points: 100,
+    thickness: 6.0,
   });
 
   const [simData, setSimData] = useState<SimulationResponse | null>(null);
@@ -81,15 +82,7 @@ export const App: React.FC = () => {
   }) => {
     setIsTraining(true);
     try {
-      const res = await fetch('/api/pinn/train', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(weights),
-      });
-
-      if (!res.ok) {
-        throw new Error('Training request failed');
-      }
+      await trainPINN(weights);
 
       const metrics = await fetchPINNMetrics();
       setPinnMetrics(metrics);
@@ -113,6 +106,7 @@ export const App: React.FC = () => {
       thermal_expansion: 1.2e-5,
       seam_length: 0.5,
       num_points: 100,
+      thickness: 6.0,
     };
     setConfig(defaultConfig);
   };

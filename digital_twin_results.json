@@ -11,27 +11,27 @@
   },
   "metrics": {
     "unadapted_fixed_path": {
-      "mean_y_mm": 2.389388129159703,
-      "mean_z_mm": 0.7888909816984911,
-      "mean_3d_mm": 2.646355000391299,
-      "max_3d_mm": 3.361636555590923,
-      "rms_3d_mm": 2.74020767340612
+      "mean_y_mm": 2.3893881591160118,
+      "mean_z_mm": 0.7888909988550404,
+      "mean_3d_mm": 2.64635503674555,
+      "max_3d_mm": 3.361636631954867,
+      "rms_3d_mm": 2.7402077116156907
     },
     "adaptive_corrected_path": {
-      "mean_y_mm": 2.3441259031765513,
-      "mean_z_mm": 0.5465256600120226,
-      "mean_3d_mm": 2.4979536917457272,
-      "max_3d_mm": 3.1302974210423837,
-      "rms_3d_mm": 2.582918543198601
+      "mean_y_mm": 0.647989647884906,
+      "mean_z_mm": 0.5855061234955342,
+      "mean_3d_mm": 0.918843944442205,
+      "max_3d_mm": 2.790742515350089,
+      "rms_3d_mm": 1.088901767165779
     },
     "pinn_prediction_error": {
-      "mean_y_mm": 2.3432863791701135,
-      "mean_z_mm": 0.5503585931557352,
-      "mean_3d_mm": 2.5006678505699296,
-      "max_3d_mm": 3.129385823976212,
-      "rms_3d_mm": 2.5826957983415895
+      "mean_y_mm": 0.6480190963047153,
+      "mean_z_mm": 0.5855039552601652,
+      "mean_3d_mm": 0.9188720690595654,
+      "max_3d_mm": 2.7907867312178323,
+      "rms_3d_mm": 1.0889073859614868
     },
-    "percentage_improvement": 5.607762700908547
+    "percentage_improvement": 65.2788861780169
   },
   "telemetry": [
     {
@@ -50,13 +50,13 @@
       ],
       "pinn_predicted": [
         0.0,
-        -2.4433547878288664e-05,
-        0.01558111478574574
+        0.002474726876243949,
+        0.015873970158863812
       ],
       "adaptive_corrected": [
         0.0,
-        -1.46601296364679e-05,
-        0.015348668894730508
+        0.0024747271090745926,
+        0.015873970158863812
       ],
       "deviation_vector": [
         0.0,
@@ -64,16 +64,16 @@
         0.0
       ],
       "deviation_3d_mm": 0.0,
-      "predicted_deviation_3d_mm": 0.5816282253074019,
-      "residual_error_3d_mm": 0.348976958485159,
+      "predicted_deviation_3d_mm": 2.624518422604149,
+      "residual_error_3d_mm": 2.6245186421462368,
       "lateral_deformation_mm": 0.0,
       "vertical_deformation_mm": 0.0,
-      "pinn_lateral_deformation_mm": -0.024433547878288664,
-      "pinn_vertical_deformation_mm": 0.5811147857457399,
-      "temperature_ground_truth_c": 20.000001794995967,
+      "pinn_lateral_deformation_mm": 2.474726876243949,
+      "pinn_vertical_deformation_mm": 0.8739701588638127,
+      "temperature_ground_truth_c": 20.000002061939817,
       "temperature_torch_c": 20.0,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.1539951603699593e-11
+      "temperature_pinn_c": 25.54814910888672,
+      "thermal_strain": 2.4743277805328034e-11
     },
     {
       "step": 1,
@@ -86,35 +86,35 @@
       ],
       "actual": [
         0.005050505050505051,
-        0.00019422180515721158,
-        0.0150005627031296
+        0.00019422180516064745,
+        0.015000562703129609
       ],
       "pinn_predicted": [
         0.005050505050505051,
-        -2.3174958187155426e-05,
-        0.015581602682359516
+        0.002474457025527954,
+        0.015874151824973523
       ],
       "adaptive_corrected": [
         0.005050505050505051,
-        -1.9769027858274058e-05,
-        0.015488429213874041
+        0.0024745650589466095,
+        0.015874079181812703
       ],
       "deviation_vector": [
         0.0,
-        0.00019422180515721158,
-        5.627031296005086e-07
+        0.00019422180516064745,
+        5.627031296091822e-07
       ],
-      "deviation_3d_mm": 0.19422262029263718,
-      "predicted_deviation_3d_mm": 0.5820642222424955,
-      "residual_error_3d_mm": 0.5327342760895133,
-      "lateral_deformation_mm": 0.19422180515721157,
-      "vertical_deformation_mm": 0.0005627031296005086,
-      "pinn_lateral_deformation_mm": -0.023174958187155426,
-      "pinn_vertical_deformation_mm": 0.5816026823595166,
-      "temperature_ground_truth_c": 20.000002081460195,
-      "temperature_torch_c": 20.000656506570973,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.497752234376094e-11
+      "deviation_3d_mm": 0.19422262029607304,
+      "predicted_deviation_3d_mm": 2.624324481516947,
+      "residual_error_3d_mm": 2.441924731358045,
+      "lateral_deformation_mm": 0.19422180516064744,
+      "vertical_deformation_mm": 0.0005627031296091822,
+      "pinn_lateral_deformation_mm": 2.474457025527954,
+      "pinn_vertical_deformation_mm": 0.8741518249735236,
+      "temperature_ground_truth_c": 20.00000239831014,
+      "temperature_torch_c": 20.000638537861352,
+      "temperature_pinn_c": 25.54441261291504,
+      "thermal_strain": 2.8779721688465542e-11
     },
     {
       "step": 2,
@@ -127,35 +127,35 @@
       ],
       "actual": [
         0.010101010101010102,
-        0.0003875785576869277,
-        0.015001959446105882
+        0.0003875785576981092,
+        0.015001959446105927
       ],
       "pinn_predicted": [
         0.010101010101010102,
-        -2.1906944311922416e-05,
-        0.015582093256525695
+        0.0024741878733038902,
+        0.01587433645967394
       ],
       "adaptive_corrected": [
         0.010101010101010102,
-        -2.1051779185654595e-05,
-        0.015544627662748098
+        0.002474338747560978,
+        0.015874233548529446
       ],
       "deviation_vector": [
         0.0,
-        0.0003875785576869277,
-        1.9594461058824314e-06
+        0.0003875785576981092,
+        1.959446105927534e-06
       ],
-      "deviation_3d_mm": 0.3875835107531292,
-      "predicted_deviation_3d_mm": 0.5825053420371135,
-      "residual_error_3d_mm": 0.67931402573938,
-      "lateral_deformation_mm": 0.38757855768692767,
-      "vertical_deformation_mm": 0.0019594461058824314,
-      "pinn_lateral_deformation_mm": -0.021906944311922416,
-      "pinn_vertical_deformation_mm": 0.5820932565256953,
-      "temperature_ground_truth_c": 20.000002389540896,
-      "temperature_torch_c": 20.001235923010423,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.867449074983597e-11
+      "deviation_3d_mm": 0.3875835107643108,
+      "predicted_deviation_3d_mm": 2.624132214107968,
+      "residual_error_3d_mm": 2.26173168164468,
+      "lateral_deformation_mm": 0.38757855769810917,
+      "vertical_deformation_mm": 0.001959446105927534,
+      "pinn_lateral_deformation_mm": 2.4741878733038902,
+      "pinn_vertical_deformation_mm": 0.8743364596739411,
+      "temperature_ground_truth_c": 20.000002757785456,
+      "temperature_torch_c": 20.00119876782355,
+      "temperature_pinn_c": 25.54069709777832,
+      "thermal_strain": 3.3093425471975026e-11
     },
     {
       "step": 3,
@@ -168,35 +168,35 @@
       ],
       "actual": [
         0.015151515151515152,
-        0.0005792121389586039,
-        0.015004065346702069
+        0.0005792121389827062,
+        0.015004065346702204
       ],
       "pinn_predicted": [
         0.015151515151515152,
-        -2.063021202047821e-05,
-        0.015582586333621293
+        0.0024739219807088375,
+        0.015874521618243306
       ],
       "adaptive_corrected": [
         0.015151515151515152,
-        -2.0798839614144526e-05,
-        0.015567402865272015
+        0.0024740886874496937,
+        0.01587440642528236
       ],
       "deviation_vector": [
         0.0,
-        0.0005792121389586039,
-        4.065346702069109e-06
+        0.0005792121389827062,
+        4.065346702204417e-06
       ],
-      "deviation_3d_mm": 0.5792264056142548,
-      "predicted_deviation_3d_mm": 0.5829514917815296,
-      "residual_error_3d_mm": 0.8230202514132758,
-      "lateral_deformation_mm": 0.5792121389586039,
-      "vertical_deformation_mm": 0.004065346702069109,
-      "pinn_lateral_deformation_mm": -0.02063021202047821,
-      "pinn_vertical_deformation_mm": 0.5825863336212933,
-      "temperature_ground_truth_c": 20.00000271956199,
-      "temperature_torch_c": 20.001729689235187,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.263474388859322e-11
+      "deviation_3d_mm": 0.5792264056383574,
+      "predicted_deviation_3d_mm": 2.62394322107191,
+      "residual_error_3d_mm": 2.085198006663691,
+      "lateral_deformation_mm": 0.5792121389827062,
+      "vertical_deformation_mm": 0.004065346702204417,
+      "pinn_lateral_deformation_mm": 2.4739219807088375,
+      "pinn_vertical_deformation_mm": 0.8745216182433069,
+      "temperature_ground_truth_c": 20.00000314072793,
+      "temperature_torch_c": 20.00167365064945,
+      "temperature_pinn_c": 25.537010192871094,
+      "thermal_strain": 3.768873516207805e-11
     },
     {
       "step": 4,
@@ -209,35 +209,35 @@
       ],
       "actual": [
         0.020202020202020204,
-        0.000768278236491627,
-        0.015006823187645853
+        0.0007682782365346715,
+        0.015006823187646158
       ],
       "pinn_predicted": [
         0.020202020202020204,
-        -1.934468855324667e-05,
-        0.015583082262892275
+        0.0024736570194363594,
+        0.015874708755873143
       ],
       "adaptive_corrected": [
         0.020202020202020204,
-        -1.9926350432797335e-05,
-        0.015576810503844171
+        0.0024738297797739506,
+        0.015874587916769087
       ],
       "deviation_vector": [
         0.0,
-        0.000768278236491627,
-        6.823187645853268e-06
+        0.0007682782365346715,
+        6.823187646158579e-06
       ],
-      "deviation_3d_mm": 0.7683085347413074,
-      "predicted_deviation_3d_mm": 0.5834030701623016,
-      "residual_error_3d_mm": 0.9727034550548612,
-      "lateral_deformation_mm": 0.768278236491627,
-      "vertical_deformation_mm": 0.006823187645853268,
-      "pinn_lateral_deformation_mm": -0.01934468855324667,
-      "pinn_vertical_deformation_mm": 0.583082262892276,
-      "temperature_ground_truth_c": 20.000003072169488,
-      "temperature_torch_c": 20.002137628109537,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.686603385233411e-11
+      "deviation_3d_mm": 0.768308534784353,
+      "predicted_deviation_3d_mm": 2.6237557922580974,
+      "residual_error_3d_mm": 1.9136148232483143,
+      "lateral_deformation_mm": 0.7682782365346714,
+      "vertical_deformation_mm": 0.006823187646158579,
+      "pinn_lateral_deformation_mm": 2.4736570194363594,
+      "pinn_vertical_deformation_mm": 0.8747087558731437,
+      "temperature_ground_truth_c": 20.000003547861695,
+      "temperature_torch_c": 20.00206401456614,
+      "temperature_pinn_c": 25.53335952758789,
+      "thermal_strain": 4.257434034116159e-11
     },
     {
       "step": 5,
@@ -250,35 +250,35 @@
       ],
       "actual": [
         0.025252525252525256,
-        0.0009539530928664531,
-        0.015010195894628427
+        0.0009539530929352773,
+        0.015010195894629015
       ],
       "pinn_predicted": [
         0.025252525252525256,
-        -1.8050597645924427e-05,
-        0.015583580811508
+        0.0024733953177928925,
+        0.01587489711586386
       ],
       "adaptive_corrected": [
         0.025252525252525256,
-        -1.8800899852067232e-05,
-        0.015580872700084
+        0.002473569242283702,
+        0.01587477348279208
       ],
       "deviation_vector": [
         0.0,
-        0.0009539530928664531,
-        1.0195894628427932e-05
+        0.0009539530929352773,
+        1.0195894629016003e-05
       ],
-      "deviation_3d_mm": 0.9540075784063489,
-      "predicted_deviation_3d_mm": 0.5838599041171698,
-      "residual_error_3d_mm": 1.1277953478511964,
-      "lateral_deformation_mm": 0.9539530928664531,
-      "vertical_deformation_mm": 0.010195894628427932,
-      "pinn_lateral_deformation_mm": -0.018050597645924427,
-      "pinn_vertical_deformation_mm": 0.5835808115079999,
-      "temperature_ground_truth_c": 20.000003448335807,
-      "temperature_torch_c": 20.00246549162883,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.138002968545607e-11
+      "deviation_3d_mm": 0.9540075784751753,
+      "predicted_deviation_3d_mm": 2.623571870833102,
+      "residual_error_3d_mm": 1.7483499784981247,
+      "lateral_deformation_mm": 0.9539530929352773,
+      "vertical_deformation_mm": 0.010195894629016003,
+      "pinn_lateral_deformation_mm": 2.4733953177928925,
+      "pinn_vertical_deformation_mm": 0.8748971158638597,
+      "temperature_ground_truth_c": 20.0000039802725,
+      "temperature_torch_c": 20.0023761920448,
+      "temperature_pinn_c": 25.52973175048828,
+      "thermal_strain": 4.776326998978675e-11
     },
     {
       "step": 6,
@@ -291,35 +291,35 @@
       ],
       "actual": [
         0.030303030303030304,
-        0.0011354400712010508,
-        0.015014156359449478
+        0.0011354400713032707,
+        0.015014156359450496
       ],
       "pinn_predicted": [
         0.030303030303030304,
-        -1.6747790141380392e-05,
-        0.01558408232871443
+        0.0024731343146413565,
+        0.015875087338499724
       ],
       "adaptive_corrected": [
         0.030303030303030304,
-        -1.756903475325089e-05,
-        0.015582798500545322
+        0.002473308239132166,
+        0.015874961842782795
       ],
       "deviation_vector": [
         0.0,
-        0.0011354400712010508,
-        1.4156359449478406e-05
+        0.0011354400713032707,
+        1.4156359450496689e-05
       ],
-      "deviation_3d_mm": 1.1355283166006518,
-      "predicted_deviation_3d_mm": 0.5843223897739086,
-      "residual_error_3d_mm": 1.2856064261832252,
-      "lateral_deformation_mm": 1.1354400712010508,
-      "vertical_deformation_mm": 0.014156359449478406,
-      "pinn_lateral_deformation_mm": -0.016747790141380392,
-      "pinn_vertical_deformation_mm": 0.5840823287144303,
-      "temperature_ground_truth_c": 20.000003849354886,
-      "temperature_torch_c": 20.002722571134438,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.6192258636779115e-11
+      "deviation_3d_mm": 1.1355283167028765,
+      "predicted_deviation_3d_mm": 2.623389255954805,
+      "residual_error_3d_mm": 1.590873129644472,
+      "lateral_deformation_mm": 1.1354400713032706,
+      "vertical_deformation_mm": 0.014156359450496689,
+      "pinn_lateral_deformation_mm": 2.4731343146413565,
+      "pinn_vertical_deformation_mm": 0.8750873384997249,
+      "temperature_ground_truth_c": 20.000004439407373,
+      "temperature_torch_c": 20.00261973770524,
+      "temperature_pinn_c": 25.526138305664062,
+      "thermal_strain": 5.3272888479227735e-11
     },
     {
       "step": 7,
@@ -332,35 +332,35 @@
       ],
       "actual": [
         0.03535353535353536,
-        0.0013119759786354664,
-        0.015018683395308416
+        0.0013119759787794305,
+        0.015018683395310057
       ],
       "pinn_predicted": [
         0.03535353535353536,
-        -1.543652433610987e-05,
-        0.015584586523473262
+        0.0024728768039494753,
+        0.015875278085004538
       ],
       "adaptive_corrected": [
         0.03535353535353536,
-        -1.6289528502966277e-05,
-        0.015583871325943618
+        0.0024730495642870665,
+        0.015875151599757373
       ],
       "deviation_vector": [
         0.0,
-        0.0013119759786354664,
-        1.868339530841645e-05
+        0.0013119759787794305,
+        1.86833953100575e-05
       ],
-      "deviation_3d_mm": 1.312109003770929,
-      "predicted_deviation_3d_mm": 0.5847902954992797,
-      "residual_error_3d_mm": 1.4435119169544186,
-      "lateral_deformation_mm": 1.3119759786354666,
-      "vertical_deformation_mm": 0.01868339530841645,
-      "pinn_lateral_deformation_mm": -0.01543652433610987,
-      "pinn_vertical_deformation_mm": 0.5845865234732628,
-      "temperature_ground_truth_c": 20.000004276850554,
-      "temperature_torch_c": 20.002919715380525,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 5.13222066444996e-11
+      "deviation_3d_mm": 1.3121090039149022,
+      "predicted_deviation_3d_mm": 2.6232101352351824,
+      "residual_error_3d_mm": 1.4427853811959583,
+      "lateral_deformation_mm": 1.3119759787794305,
+      "vertical_deformation_mm": 0.0186833953100575,
+      "pinn_lateral_deformation_mm": 2.4728768039494753,
+      "pinn_vertical_deformation_mm": 0.8752780850045383,
+      "temperature_ground_truth_c": 20.000004927074464,
+      "temperature_torch_c": 20.00280553815953,
+      "temperature_pinn_c": 25.5225830078125,
+      "thermal_strain": 5.91248935677413e-11
     },
     {
       "step": 8,
@@ -373,35 +373,35 @@
       ],
       "actual": [
         0.04040404040404041,
-        0.0014828370914551931,
-        0.015023759719403684
+        0.0014828370916499293,
+        0.01502375971940618
       ],
       "pinn_predicted": [
         0.04040404040404041,
-        -1.4117250429990236e-05,
-        0.01558509362861514
+        0.0024726225528866053,
+        0.015875471450854092
       ],
       "adaptive_corrected": [
         0.04040404040404041,
-        -1.4986162568675354e-05,
-        0.015584604742471128
+        0.002472793450579047,
+        0.015875343510415404
       ],
       "deviation_vector": [
         0.0,
-        0.0014828370914551931,
-        2.3759719403684126e-05
+        0.0014828370916499293,
+        2.3759719406180393e-05
       ],
-      "deviation_3d_mm": 1.483027431998963,
-      "predicted_deviation_3d_mm": 0.5852639156873892,
-      "residual_error_3d_mm": 1.5993816430715255,
-      "lateral_deformation_mm": 1.4828370914551932,
-      "vertical_deformation_mm": 0.023759719403684126,
-      "pinn_lateral_deformation_mm": -0.014117250429990236,
-      "pinn_vertical_deformation_mm": 0.5850936286151409,
-      "temperature_ground_truth_c": 20.000004732770066,
-      "temperature_torch_c": 20.00306788420858,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 5.679324078755599e-11
+      "deviation_3d_mm": 1.483027432193714,
+      "predicted_deviation_3d_mm": 2.623034988387315,
+      "residual_error_3d_mm": 1.3058363395517216,
+      "lateral_deformation_mm": 1.4828370916499292,
+      "vertical_deformation_mm": 0.023759719406180393,
+      "pinn_lateral_deformation_mm": 2.4726225528866053,
+      "pinn_vertical_deformation_mm": 0.8754714508540928,
+      "temperature_ground_truth_c": 20.000005445443374,
+      "temperature_torch_c": 20.002944440140197,
+      "temperature_pinn_c": 25.519058227539062,
+      "thermal_strain": 6.534532049329301e-11
     },
     {
       "step": 9,
@@ -414,35 +414,35 @@
       ],
       "actual": [
         0.045454545454545456,
-        0.0016473448281814995,
-        0.015029370804863952
+        0.0016473448284366598,
+        0.015029370804867591
       ],
       "pinn_predicted": [
         0.045454545454545456,
-        -1.2789631000487134e-05,
-        0.015585603876970708
+        0.00247236923314631,
+        0.015875665515195578
       ],
       "adaptive_corrected": [
         0.045454545454545456,
-        -1.3668243809661362e-05,
-        0.015585204223170876
+        0.0024725389666855335,
+        0.015875536759849637
       ],
       "deviation_vector": [
         0.0,
-        0.0016473448281814995,
-        2.9370804863952313e-05
+        0.0016473448284366598,
+        2.9370804867591763e-05
       ],
-      "deviation_3d_mm": 1.6476066360374646,
-      "predicted_deviation_3d_mm": 0.5857435235529738,
-      "residual_error_3d_mm": 1.7515465207159855,
-      "lateral_deformation_mm": 1.6473448281814995,
-      "vertical_deformation_mm": 0.029370804863952313,
-      "pinn_lateral_deformation_mm": -0.012789631000487134,
-      "pinn_vertical_deformation_mm": 0.5856038769707084,
-      "temperature_ground_truth_c": 20.000005219396275,
-      "temperature_torch_c": 20.00317722300954,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 6.263275530216107e-11
+      "deviation_3d_mm": 1.6476066362926491,
+      "predicted_deviation_3d_mm": 2.622860979829318,
+      "residual_error_3d_mm": 1.1819230893636774,
+      "lateral_deformation_mm": 1.6473448284366599,
+      "vertical_deformation_mm": 0.029370804867591763,
+      "pinn_lateral_deformation_mm": 2.47236923314631,
+      "pinn_vertical_deformation_mm": 0.8756655151955783,
+      "temperature_ground_truth_c": 20.00000599704621,
+      "temperature_torch_c": 20.003046383931366,
+      "temperature_pinn_c": 25.51556968688965,
+      "thermal_strain": 7.196455450753092e-11
     },
     {
       "step": 10,
@@ -455,35 +455,35 @@
       ],
       "actual": [
         0.05050505050505051,
-        0.0018048710201394869,
-        0.015035504167268844
+        0.0018048710204652861,
+        0.01503550416727397
       ],
       "pinn_predicted": [
         0.05050505050505051,
-        -1.1454226296336856e-05,
-        0.015586116686463355
+        0.002472118940204382,
+        0.015875861500389873
       ],
       "adaptive_corrected": [
         0.05050505050505051,
-        -1.233983402926242e-05,
-        0.015585751724429428
+        0.0024722870439291,
+        0.015875731639098375
       ],
       "deviation_vector": [
         0.0,
-        0.0018048710201394869,
-        3.5504167268845047e-05
+        0.0018048710204652861,
+        3.5504167273971154e-05
       ],
-      "deviation_3d_mm": 1.8052201930049436,
-      "predicted_deviation_3d_mm": 0.5862285982881009,
-      "residual_error_3d_mm": 1.8986910392873046,
-      "lateral_deformation_mm": 1.8048710201394869,
-      "vertical_deformation_mm": 0.03550416726884505,
-      "pinn_lateral_deformation_mm": -0.011454226296336856,
-      "pinn_vertical_deformation_mm": 0.586116686463356,
-      "temperature_ground_truth_c": 20.00000573934164,
-      "temperature_torch_c": 20.003256568350988,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 6.887209966066622e-11
+      "deviation_3d_mm": 1.8052201933307808,
+      "predicted_deviation_3d_mm": 2.6226904930590718,
+      "residual_error_3d_mm": 1.0730453638055948,
+      "lateral_deformation_mm": 1.8048710204652862,
+      "vertical_deformation_mm": 0.035504167273971154,
+      "pinn_lateral_deformation_mm": 2.472118940204382,
+      "pinn_vertical_deformation_mm": 0.875861500389874,
+      "temperature_ground_truth_c": 20.000006584779744,
+      "temperature_torch_c": 20.003119954443704,
+      "temperature_pinn_c": 25.512115478515625,
+      "thermal_strain": 7.901735692428247e-11
     },
     {
       "step": 11,
@@ -496,35 +496,35 @@
       ],
       "actual": [
         0.05555555555555556,
-        0.001954842732653607,
-        0.015042148892177648
+        0.0019548427330607606,
+        0.01504214889218467
       ],
       "pinn_predicted": [
         0.05555555555555556,
-        -1.0110961738973856e-05,
-        0.015586632813792675
+        0.002471871906891465,
+        0.015876059057191014
       ],
       "adaptive_corrected": [
         0.05555555555555556,
-        -1.1002511200786103e-05,
-        0.015586280366405844
+        0.0024720379151403904,
+        0.01587592808995396
       ],
       "deviation_vector": [
         0.0,
-        0.001954842732653607,
-        4.2148892177648264e-05
+        0.0019548427330607606,
+        4.2148892184670425e-05
       ],
-      "deviation_3d_mm": 1.9552970716800109,
-      "predicted_deviation_3d_mm": 0.5867199415100863,
-      "residual_error_3d_mm": 2.0397614037015916,
-      "lateral_deformation_mm": 1.954842732653607,
-      "vertical_deformation_mm": 0.042148892177648264,
-      "pinn_lateral_deformation_mm": -0.010110961738973856,
-      "pinn_vertical_deformation_mm": 0.5866328137926757,
-      "temperature_ground_truth_c": 20.000006295564006,
-      "temperature_torch_c": 20.00331327012984,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 7.554676807330907e-11
+      "deviation_3d_mm": 1.9552970720872207,
+      "predicted_deviation_3d_mm": 2.622523631116726,
+      "residual_error_3d_mm": 0.9811618658504719,
+      "lateral_deformation_mm": 1.9548427330607605,
+      "vertical_deformation_mm": 0.042148892184670425,
+      "pinn_lateral_deformation_mm": 2.471871906891465,
+      "pinn_vertical_deformation_mm": 0.8760590571910143,
+      "temperature_ground_truth_c": 20.000007211909008,
+      "temperature_torch_c": 20.00317223690712,
+      "temperature_pinn_c": 25.508705139160156,
+      "thermal_strain": 8.654290809317899e-11
     },
     {
       "step": 12,
@@ -537,35 +537,35 @@
       ],
       "actual": [
         0.06060606060606061,
-        0.0020967465940827635,
-        0.015049295306811483
+        0.00209674659458242,
+        0.01504929530682088
       ],
       "pinn_predicted": [
         0.06060606060606061,
-        -8.759947377257049e-06,
-        0.015587151909712701
+        0.0024716267362236977,
+        0.015876258476637303
       ],
       "adaptive_corrected": [
         0.06060606060606061,
-        -9.65697290666867e-06,
-        0.01558680330403149
+        0.002471791347488761,
+        0.01587612634524703
       ],
       "deviation_vector": [
         0.0,
-        0.0020967465940827635,
-        4.929530681148375e-05
+        0.00209674659458242,
+        4.929530682088075e-05
       ],
-      "deviation_3d_mm": 2.097325989700053,
-      "predicted_deviation_3d_mm": 0.5872172526053073,
-      "residual_error_3d_mm": 2.173902213555446,
-      "lateral_deformation_mm": 2.0967465940827634,
-      "vertical_deformation_mm": 0.04929530681148375,
-      "pinn_lateral_deformation_mm": -0.008759947377257049,
-      "pinn_vertical_deformation_mm": 0.587151909712702,
-      "temperature_ground_truth_c": 20.000006891363462,
-      "temperature_torch_c": 20.003353220968155,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 8.269636154523142e-11
+      "deviation_3d_mm": 2.0973259901997925,
+      "predicted_deviation_3d_mm": 2.622359174692616,
+      "residual_error_3d_mm": 0.9079141659801565,
+      "lateral_deformation_mm": 2.0967465945824197,
+      "vertical_deformation_mm": 0.04929530682088075,
+      "pinn_lateral_deformation_mm": 2.4716267362236977,
+      "pinn_vertical_deformation_mm": 0.8762584766373038,
+      "temperature_ground_truth_c": 20.000007882072698,
+      "temperature_torch_c": 20.003208869395547,
+      "temperature_pinn_c": 25.505329132080078,
+      "thermal_strain": 9.458487237168356e-11
     },
     {
       "step": 13,
@@ -578,35 +578,35 @@
       ],
       "actual": [
         0.06565656565656566,
-        0.0022301325943560476,
-        0.015056934743094367
+        0.002230132594959725,
+        0.015056934743106695
       ],
       "pinn_predicted": [
         0.06565656565656566,
-        -7.401371476589702e-06,
-        0.015587674148846417
+        0.0024713845923542976,
+        0.015876458536367863
       ],
       "adaptive_corrected": [
         0.06565656565656566,
-        -8.30361204862129e-06,
-        0.015587325834203511
+        0.0024715475738048553,
+        0.015876325648277997
       ],
       "deviation_vector": [
         0.0,
-        0.0022301325943560476,
-        5.6934743094367093e-05
+        0.002230132594959725,
+        5.693474310669577e-05
       ],
-      "deviation_3d_mm": 2.23085924105051,
-      "predicted_deviation_3d_mm": 0.5877207547144273,
-      "residual_error_3d_mm": 2.3004154754459627,
-      "lateral_deformation_mm": 2.2301325943560477,
-      "vertical_deformation_mm": 0.05693474309436709,
-      "pinn_lateral_deformation_mm": -0.007401371476589702,
-      "pinn_vertical_deformation_mm": 0.5876741488464177,
-      "temperature_ground_truth_c": 20.000007530401692,
-      "temperature_torch_c": 20.00338100360983,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 9.036482030921888e-11
+      "deviation_3d_mm": 2.230859241654305,
+      "predicted_deviation_3d_mm": 2.6221978127704846,
+      "residual_error_3d_mm": 0.8542146378330453,
+      "lateral_deformation_mm": 2.230132594959725,
+      "vertical_deformation_mm": 0.05693474310669577,
+      "pinn_lateral_deformation_mm": 2.4713845923542976,
+      "pinn_vertical_deformation_mm": 0.8764585363678634,
+      "temperature_ground_truth_c": 20.00000859929076,
+      "temperature_torch_c": 20.003234204559348,
+      "temperature_pinn_c": 25.501995086669922,
+      "thermal_strain": 1.0319148910298282e-10
     },
     {
       "step": 14,
@@ -619,35 +619,35 @@
       ],
       "actual": [
         0.07070707070707072,
-        0.0023546173194655346,
-        0.01506505936131049
+        0.0023546173201850545,
+        0.015065059361326395
       ],
       "pinn_predicted": [
         0.07070707070707072,
-        -6.035568731022067e-06,
-        0.015588199531193822
+        0.0024711457081139088,
+        0.01587666092440486
       ],
       "adaptive_corrected": [
         0.07070707070707072,
-        -6.942786058061756e-06,
-        0.015587850110605359
+        0.0024713065940886736,
+        0.015876526813954114
       ],
       "deviation_vector": [
         0.0,
-        0.0023546173194655346,
-        6.50593613104912e-05
+        0.0023546173201850545,
+        6.505936132639514e-05
       ],
-      "deviation_3d_mm": 2.35551596080799,
-      "predicted_deviation_3d_mm": 0.5882304961378146,
-      "residual_error_3d_mm": 2.418734441717178,
-      "lateral_deformation_mm": 2.3546173194655347,
-      "vertical_deformation_mm": 0.0650593613104912,
-      "pinn_lateral_deformation_mm": -0.006035568731022067,
-      "pinn_vertical_deformation_mm": 0.5881995311938226,
-      "temperature_ground_truth_c": 20.000008216704003,
-      "temperature_torch_c": 20.003400091234326,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 9.860044804099744e-11
+      "deviation_3d_mm": 2.355515961527675,
+      "predicted_deviation_3d_mm": 2.6220403290392342,
+      "residual_error_3d_mm": 0.8198144993340106,
+      "lateral_deformation_mm": 2.3546173201850547,
+      "vertical_deformation_mm": 0.06505936132639514,
+      "pinn_lateral_deformation_mm": 2.4711457081139088,
+      "pinn_vertical_deformation_mm": 0.8766609244048595,
+      "temperature_ground_truth_c": 20.000009367974517,
+      "temperature_torch_c": 20.0032515172587,
+      "temperature_pinn_c": 25.498703002929688,
+      "thermal_strain": 1.1241569420405995e-10
     },
     {
       "step": 15,
@@ -660,35 +660,35 @@
       ],
       "actual": [
         0.07575757575757576,
-        0.0024698865934707254,
-        0.015073662015508296
+        0.0024698865943181465,
+        0.015073662015528516
       ],
       "pinn_predicted": [
         0.07575757575757576,
-        -4.6622403715446126e-06,
-        0.015588728114962577
+        0.0024709093850106,
+        0.015876864069141447
       ],
       "adaptive_corrected": [
         0.07575757575757576,
-        -5.574458555202e-06,
-        0.015588376948144286
+        0.0024710684083402157,
+        0.01587672914378345
       ],
       "deviation_vector": [
         0.0,
-        0.0024698865934707254,
-        7.366201550829642e-05
+        0.0024698865943181465,
+        7.366201552851635e-05
       ],
-      "deviation_3d_mm": 2.4709847990497975,
-      "predicted_deviation_3d_mm": 0.5887465752194847,
-      "residual_error_3d_mm": 2.528406391776406,
-      "lateral_deformation_mm": 2.4698865934707253,
-      "vertical_deformation_mm": 0.07366201550829642,
-      "pinn_lateral_deformation_mm": -0.004662240371544613,
-      "pinn_vertical_deformation_mm": 0.5887281149625778,
-      "temperature_ground_truth_c": 20.000008954682478,
-      "temperature_torch_c": 20.00341305790761,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.0745618973828642e-10
+      "deviation_3d_mm": 2.470984799897445,
+      "predicted_deviation_3d_mm": 2.6218855399663727,
+      "residual_error_3d_mm": 0.8030679978482576,
+      "lateral_deformation_mm": 2.4698865943181465,
+      "vertical_deformation_mm": 0.07366201552851635,
+      "pinn_lateral_deformation_mm": 2.4709093850106,
+      "pinn_vertical_deformation_mm": 0.8768640691414475,
+      "temperature_ground_truth_c": 20.000010192939694,
+      "temperature_torch_c": 20.003263217137953,
+      "temperature_pinn_c": 25.49544906616211,
+      "thermal_strain": 1.2231527632877714e-10
     },
     {
       "step": 16,
@@ -701,35 +701,35 @@
       ],
       "actual": [
         0.08080808080808081,
-        0.0025756975049242535,
-        0.015082736148560072
+        0.002575697505911808,
+        0.015082736148585449
       ],
       "pinn_predicted": [
         0.08080808080808081,
-        -3.2817968076415127e-06,
-        0.015589259783737361
+        0.0024706763215363026,
+        0.015877069309353828
       ],
       "adaptive_corrected": [
         0.08080808080808081,
-        -4.1988614611909725e-06,
-        0.01558890669606626
+        0.0024708332493901253,
+        0.015876933278050273
       ],
       "deviation_vector": [
         0.0,
-        0.0025756975049242535,
-        8.273614856007215e-05
+        0.002575697505911808,
+        8.273614858544942e-05
       ],
-      "deviation_3d_mm": 2.577025981078107,
-      "predicted_deviation_3d_mm": 0.5892689224119058,
-      "residual_error_3d_mm": 2.629082327438898,
-      "lateral_deformation_mm": 2.5756975049242534,
-      "vertical_deformation_mm": 0.08273614856007215,
-      "pinn_lateral_deformation_mm": -0.0032817968076415127,
-      "pinn_vertical_deformation_mm": 0.5892597837373614,
-      "temperature_ground_truth_c": 20.00000974914517,
-      "temperature_torch_c": 20.003421774220975,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.1698974205387458e-10
+      "deviation_3d_mm": 2.577025982065967,
+      "predicted_deviation_3d_mm": 2.62173455163,
+      "residual_error_3d_mm": 0.8010902525596052,
+      "lateral_deformation_mm": 2.5756975059118083,
+      "vertical_deformation_mm": 0.08273614858544942,
+      "pinn_lateral_deformation_mm": 2.4706763215363026,
+      "pinn_vertical_deformation_mm": 0.8770693093538284,
+      "temperature_ground_truth_c": 20.000011079422656,
+      "temperature_torch_c": 20.003271042886666,
+      "temperature_pinn_c": 25.492244720458984,
+      "thermal_strain": 1.3295307186922402e-10
     },
     {
       "step": 17,
@@ -742,35 +742,35 @@
       ],
       "actual": [
         0.08585858585858587,
-        0.0026718798001916667,
-        0.015092275708845849
+        0.0026718798013317005,
+        0.015092275708877346
       ],
       "pinn_predicted": [
         0.08585858585858587,
-        -1.8947222315546242e-06,
-        0.015589794770348817
+        0.0024704458191990852,
+        0.015877275539096444
       ],
       "adaptive_corrected": [
         0.08585858585858587,
-        -2.8163781280454714e-06,
-        0.015589439528994262
+        0.0024706008844077587,
+        0.015877138692885637
       ],
       "deviation_vector": [
         0.0,
-        0.0026718798001916667,
-        9.227570884584937e-05
+        0.0026718798013317005,
+        9.227570887734675e-05
       ],
-      "deviation_3d_mm": 2.673472736557316,
-      "predicted_deviation_3d_mm": 0.5897978137490412,
-      "residual_error_3d_mm": 2.7205094211163168,
-      "lateral_deformation_mm": 2.671879800191667,
-      "vertical_deformation_mm": 0.09227570884584937,
-      "pinn_lateral_deformation_mm": -0.0018947222315546242,
-      "pinn_vertical_deformation_mm": 0.5897947703488171,
-      "temperature_ground_truth_c": 20.00001060532367,
-      "temperature_torch_c": 20.003427575993882,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.2726388403905275e-10
+      "deviation_3d_mm": 2.6734727376977574,
+      "predicted_deviation_3d_mm": 2.6215863359987206,
+      "residual_error_3d_mm": 0.8102611344896614,
+      "lateral_deformation_mm": 2.6718798013317007,
+      "vertical_deformation_mm": 0.09227570887734675,
+      "pinn_lateral_deformation_mm": 2.4704458191990852,
+      "pinn_vertical_deformation_mm": 0.8772755390964448,
+      "temperature_ground_truth_c": 20.00001203310023,
+      "temperature_torch_c": 20.003276227499242,
+      "temperature_pinn_c": 25.489086151123047,
+      "thermal_strain": 1.4439720276016033e-10
     },
     {
       "step": 18,
@@ -783,35 +783,35 @@
       ],
       "actual": [
         0.09090909090909091,
-        0.0027583366318592885,
-        0.01510227508306232
+        0.002758336633164201,
+        0.015102275083101026
       ],
       "pinn_predicted": [
         0.09090909090909091,
-        -5.005323373552528e-07,
-        0.015590333016589283
+        0.0024702181108295918,
+        0.01587748368969187
       ],
       "adaptive_corrected": [
         0.09090909090909091,
-        -1.426870767318178e-06,
-        0.015589975621551275
+        0.002470371313393116,
+        0.015877345679327845
       ],
       "deviation_vector": [
         0.0,
-        0.0027583366318592885,
-        0.0001022750830623198
+        0.002758336633164201,
+        0.00010227508310102669
       ],
-      "deviation_3d_mm": 2.7602320857623996,
-      "predicted_deviation_3d_mm": 0.5903332287852553,
-      "residual_error_3d_mm": 2.802525005360754,
-      "lateral_deformation_mm": 2.7583366318592883,
-      "vertical_deformation_mm": 0.1022750830623198,
-      "pinn_lateral_deformation_mm": -0.0005005323373552528,
-      "pinn_vertical_deformation_mm": 0.5903330165892839,
-      "temperature_ground_truth_c": 20.00001152889097,
-      "temperature_torch_c": 20.00343140229754,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.3834669162804404e-10
+      "deviation_3d_mm": 2.7602320870678505,
+      "predicted_deviation_3d_mm": 2.621441424244642,
+      "residual_error_3d_mm": 0.8268364134012602,
+      "lateral_deformation_mm": 2.758336633164201,
+      "vertical_deformation_mm": 0.10227508310102669,
+      "pinn_lateral_deformation_mm": 2.4702181108295918,
+      "pinn_vertical_deformation_mm": 0.8774836896918714,
+      "temperature_ground_truth_c": 20.000013060113314,
+      "temperature_torch_c": 20.003279631897158,
+      "temperature_pinn_c": 25.48596954345703,
+      "thermal_strain": 1.5672135977240486e-10
     },
     {
       "step": 19,
@@ -824,35 +824,35 @@
       ],
       "actual": [
         0.09595959595959597,
-        0.0028350446562513836,
-        0.015112729041291307
+        0.002835044657733572,
+        0.015112729041338455
       ],
       "pinn_predicted": [
         0.09595959595959597,
-        9.005493097902217e-07,
-        0.01559087440604344
+        0.0024699950590729713,
+        0.015877693528309464
       ],
       "adaptive_corrected": [
         0.09595959595959597,
-        -3.0418732421821915e-08,
-        0.015590514915529638
+        0.0024701454676687717,
+        0.01587755441199988
       ],
       "deviation_vector": [
         0.0,
-        0.0028350446562513836,
-        0.00011272904129130783
+        0.002835044657733572,
+        0.00011272904133845588
       ],
-      "deviation_3d_mm": 2.837284976820267,
-      "predicted_deviation_3d_mm": 0.5908750923048351,
-      "residual_error_3d_mm": 2.8750530468873294,
-      "lateral_deformation_mm": 2.835044656251384,
-      "vertical_deformation_mm": 0.11272904129130783,
-      "pinn_lateral_deformation_mm": 0.0009005493097902217,
-      "pinn_vertical_deformation_mm": 0.5908744060434401,
-      "temperature_ground_truth_c": 20.000012525994375,
-      "temperature_torch_c": 20.003433903972994,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.5031193250081288e-10
+      "deviation_3d_mm": 2.8372849783031584,
+      "predicted_deviation_3d_mm": 2.6213014938158503,
+      "residual_error_3d_mm": 0.8474132796441971,
+      "lateral_deformation_mm": 2.835044657733572,
+      "vertical_deformation_mm": 0.11272904133845588,
+      "pinn_lateral_deformation_mm": 2.4699950590729713,
+      "pinn_vertical_deformation_mm": 0.8776935283094645,
+      "temperature_ground_truth_c": 20.00001416709462,
+      "temperature_torch_c": 20.00328184886271,
+      "temperature_pinn_c": 25.4829044342041,
+      "thermal_strain": 1.7000513543052875e-10
     },
     {
       "step": 20,
@@ -865,35 +865,35 @@
       ],
       "actual": [
         0.10101010101010102,
-        0.002902053479958412,
-        0.01512363269154844
+        0.0029020534816302265,
+        0.015123632691605418
       ],
       "pinn_predicted": [
         0.10101010101010102,
-        2.3083737232809654e-06,
-        0.015591419171541929
+        0.002469774801284075,
+        0.015877903774380683
       ],
       "adaptive_corrected": [
         0.10101010101010102,
-        1.3728567864745855e-06,
-        0.015591057469137012
+        0.0024699231144040823,
+        0.01587776407599449
       ],
       "deviation_vector": [
         0.0,
-        0.002902053479958412,
-        0.0001236326915484403
+        0.0029020534816302265,
+        0.00012363269160541902
       ],
-      "deviation_3d_mm": 2.904685773531836,
-      "predicted_deviation_3d_mm": 0.5914236764423523,
-      "residual_error_3d_mm": 2.938100406784776,
-      "lateral_deformation_mm": 2.902053479958412,
-      "vertical_deformation_mm": 0.1236326915484403,
-      "pinn_lateral_deformation_mm": 0.0023083737232809654,
-      "pinn_vertical_deformation_mm": 0.5914191715419292,
-      "temperature_ground_truth_c": 20.000013603283104,
-      "temperature_torch_c": 20.00343552628825,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.6323939725282344e-10
+      "deviation_3d_mm": 2.9046857752045603,
+      "predicted_deviation_3d_mm": 2.6211643607621484,
+      "residual_error_3d_mm": 0.8691667269284883,
+      "lateral_deformation_mm": 2.9020534816302264,
+      "vertical_deformation_mm": 0.12363269160541902,
+      "pinn_lateral_deformation_mm": 2.469774801284075,
+      "pinn_vertical_deformation_mm": 0.8779037743806839,
+      "temperature_ground_truth_c": 20.00001536120077,
+      "temperature_torch_c": 20.00328328141215,
+      "temperature_pinn_c": 25.479877471923828,
+      "thermal_strain": 1.8433440924070512e-10
     },
     {
       "step": 21,
@@ -906,35 +906,35 @@
       ],
       "actual": [
         0.10606060606060606,
-        0.0029594844611589032,
-        0.01513498144177325
+        0.002959484463032601,
+        0.015134981441841618
       ],
       "pinn_predicted": [
         0.10606060606060606,
-        3.722680276041501e-06,
-        0.015591967371292412
+        0.002469558035954833,
+        0.015878116232343017
       ],
       "adaptive_corrected": [
         0.10606060606060606,
-        2.78275092568947e-06,
-        0.01559160345699638
+        0.002469704020768404,
+        0.015877975428011268
       ],
       "deviation_vector": [
         0.0,
-        0.0029594844611589032,
-        0.00013498144177325096
+        0.002959484463032601,
+        0.00013498144184161814
       ],
-      "deviation_3d_mm": 2.962561099026346,
-      "predicted_deviation_3d_mm": 0.5919790765080184,
-      "residual_error_3d_mm": 2.9917534437320272,
-      "lateral_deformation_mm": 2.9594844611589033,
-      "vertical_deformation_mm": 0.13498144177325094,
-      "pinn_lateral_deformation_mm": 0.003722680276041501,
-      "pinn_vertical_deformation_mm": 0.5919673712924123,
-      "temperature_ground_truth_c": 20.00001476794774,
-      "temperature_torch_c": 20.003436570269663,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.7721537287229696e-10
+      "deviation_3d_mm": 2.9625611009012127,
+      "predicted_deviation_3d_mm": 2.621031287576207,
+      "residual_error_3d_mm": 0.8899016491212829,
+      "lateral_deformation_mm": 2.959484463032601,
+      "vertical_deformation_mm": 0.13498144184161814,
+      "pinn_lateral_deformation_mm": 2.469558035954833,
+      "pinn_vertical_deformation_mm": 0.878116232343018,
+      "temperature_ground_truth_c": 20.000016650149,
+      "temperature_torch_c": 20.00328420039799,
+      "temperature_pinn_c": 25.476909637451172,
+      "thermal_strain": 1.998017879998315e-10
     },
     {
       "step": 22,
@@ -947,35 +947,35 @@
       ],
       "actual": [
         0.11111111111111112,
-        0.003007528877344952,
-        0.015146770967738634
+        0.003007528879432664,
+        0.01514677096782014
       ],
       "pinn_predicted": [
         0.11111111111111112,
-        5.143692305864533e-06,
-        0.015592518772464245
+        0.002469344064593315,
+        0.015878329388797283
       ],
       "adaptive_corrected": [
         0.11111111111111112,
-        4.199315753794508e-06,
-        0.0155921526462771
+        0.002469488186761737,
+        0.01587818782776594
       ],
       "deviation_vector": [
         0.0,
-        0.003007528877344952,
-        0.00014677096773863495
+        0.003007528879432664,
+        0.00014677096782014093
       ],
-      "deviation_3d_mm": 3.0111080460579163,
-      "predicted_deviation_3d_mm": 0.5925410983999961,
-      "residual_error_3d_mm": 3.0361741213417055,
-      "lateral_deformation_mm": 3.007528877344952,
-      "vertical_deformation_mm": 0.14677096773863496,
-      "pinn_lateral_deformation_mm": 0.005143692305864533,
-      "pinn_vertical_deformation_mm": 0.5925187724642456,
-      "temperature_ground_truth_c": 20.000016027758306,
-      "temperature_torch_c": 20.00343723720971,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.9233309967603417e-10
+      "deviation_3d_mm": 3.0111080481471197,
+      "predicted_deviation_3d_mm": 2.620901109268956,
+      "residual_error_3d_mm": 0.9079969217914706,
+      "lateral_deformation_mm": 3.0075288794326642,
+      "vertical_deformation_mm": 0.14677096782014093,
+      "pinn_lateral_deformation_mm": 2.469344064593315,
+      "pinn_vertical_deformation_mm": 0.8783293887972832,
+      "temperature_ground_truth_c": 20.000018042258677,
+      "temperature_torch_c": 20.00328478593504,
+      "temperature_pinn_c": 25.473995208740234,
+      "thermal_strain": 2.1650710412757236e-10
     },
     {
       "step": 23,
@@ -988,35 +988,35 @@
       ],
       "actual": [
         0.11616161616161617,
-        0.003046445476783019,
-        0.01515899718572534
+        0.003046445479096723,
+        0.015158997185821945
       ],
       "pinn_predicted": [
         0.11616161616161617,
-        6.5708509282558225e-06,
-        0.01559307349147275
+        0.002469134982675314,
+        0.01587854586308822
       ],
       "adaptive_corrected": [
         0.11616161616161617,
-        5.622237040370237e-06,
-        0.01559270515339449
+        0.002469276310876012,
+        0.015878402672242373
       ],
       "deviation_vector": [
         0.0,
-        0.003046445476783019,
-        0.00015899718572534062
+        0.003046445479096723,
+        0.00015899718582194564
       ],
-      "deviation_3d_mm": 3.0505917701456378,
-      "predicted_deviation_3d_mm": 0.5931098906354543,
-      "residual_error_3d_mm": 3.07159707262829,
-      "lateral_deformation_mm": 3.046445476783019,
-      "vertical_deformation_mm": 0.1589971857253406,
-      "pinn_lateral_deformation_mm": 0.0065708509282558225,
-      "pinn_vertical_deformation_mm": 0.5930734914727509,
-      "temperature_ground_truth_c": 20.000017391111623,
-      "temperature_torch_c": 20.003437660350965,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.0869333947359792e-10
+      "deviation_3d_mm": 3.0505917724612317,
+      "predicted_deviation_3d_mm": 2.620776678051842,
+      "residual_error_3d_mm": 0.9223169209314114,
+      "lateral_deformation_mm": 3.046445479096723,
+      "vertical_deformation_mm": 0.15899718582194564,
+      "pinn_lateral_deformation_mm": 2.469134982675314,
+      "pinn_vertical_deformation_mm": 0.8785458630882204,
+      "temperature_ground_truth_c": 20.00001954649788,
+      "temperature_torch_c": 20.00328515663924,
+      "temperature_pinn_c": 25.471134185791016,
+      "thermal_strain": 2.3455797457927473e-10
     },
     {
       "step": 24,
@@ -1029,35 +1029,35 @@
       ],
       "actual": [
         0.12121212121212122,
-        0.0030765574366056416,
-        0.015171656229073608
+        0.00307655743915715,
+        0.015171656229187497
       ],
       "pinn_predicted": [
         0.12121212121212122,
-        8.004007213457953e-06,
-        0.01559363164473325
+        0.0024689282290637493,
+        0.01587876245379448
       ],
       "adaptive_corrected": [
         0.12121212121212122,
-        7.051299235172337e-06,
-        0.015593261036556214
+        0.0024690674617886543,
+        0.0158786185644567
       ],
       "deviation_vector": [
         0.0,
-        0.0030765574366056416,
-        0.00017165622907360824
+        0.00307655743915715,
+        0.00017165622918749804
       ],
-      "deviation_3d_mm": 3.0813424869224204,
-      "predicted_deviation_3d_mm": 0.5936856017794072,
-      "residual_error_3d_mm": 3.098325118680643,
-      "lateral_deformation_mm": 3.0765574366056416,
-      "vertical_deformation_mm": 0.17165622907360822,
-      "pinn_lateral_deformation_mm": 0.008004007213457953,
-      "pinn_vertical_deformation_mm": 0.5936316447332501,
-      "temperature_ground_truth_c": 20.000018867080517,
-      "temperature_torch_c": 20.0034379270632,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.2640496619885654e-10
+      "deviation_3d_mm": 3.0813424894763113,
+      "predicted_deviation_3d_mm": 2.620654508031678,
+      "residual_error_3d_mm": 0.9321157739747036,
+      "lateral_deformation_mm": 3.07655743915715,
+      "vertical_deformation_mm": 0.17165622918749804,
+      "pinn_lateral_deformation_mm": 2.4689282290637493,
+      "pinn_vertical_deformation_mm": 0.8787624537944794,
+      "temperature_ground_truth_c": 20.000021172535277,
+      "temperature_torch_c": 20.003285389928365,
+      "temperature_pinn_c": 25.46832275390625,
+      "thermal_strain": 2.5407042332403764e-10
     },
     {
       "step": 25,
@@ -1070,35 +1070,35 @@
       ],
       "actual": [
         0.12626262626262627,
-        0.003098248755785531,
-        0.015184744427920284
+        0.003098248758586489,
+        0.015184744428053898
       ],
       "pinn_predicted": [
         0.12626262626262627,
-        9.443496310268529e-06,
-        0.015594193115830421
+        0.002468725899234414,
+        0.015878980965353548
       ],
       "adaptive_corrected": [
         0.12626262626262627,
-        8.486617844027933e-06,
-        0.01559382029576227
+        0.002468862570822239,
+        0.015878836028277873
       ],
       "deviation_vector": [
         0.0,
-        0.003098248755785531,
-        0.00018474442792028485
+        0.003098248758586489,
+        0.00018474442805389846
       ],
-      "deviation_3d_mm": 3.1037518999388762,
-      "predicted_deviation_3d_mm": 0.5942681537175173,
-      "residual_error_3d_mm": 3.1167247447773634,
-      "lateral_deformation_mm": 3.098248755785531,
-      "vertical_deformation_mm": 0.18474442792028484,
-      "pinn_lateral_deformation_mm": 0.009443496310268529,
-      "pinn_vertical_deformation_mm": 0.5941931158304214,
-      "temperature_ground_truth_c": 20.00002046547052,
-      "temperature_torch_c": 20.00343809413448,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.4558564624044265e-10
+      "deviation_3d_mm": 3.103751902742821,
+      "predicted_deviation_3d_mm": 2.62053717832902,
+      "residual_error_3d_mm": 0.9369579087930763,
+      "lateral_deformation_mm": 3.0982487585864886,
+      "vertical_deformation_mm": 0.18474442805389846,
+      "pinn_lateral_deformation_mm": 2.468725899234414,
+      "pinn_vertical_deformation_mm": 0.8789809653535485,
+      "temperature_ground_truth_c": 20.000022930797495,
+      "temperature_torch_c": 20.003285535913378,
+      "temperature_pinn_c": 25.46556854248047,
+      "thermal_strain": 2.751695699458878e-10
     },
     {
       "step": 26,
@@ -1111,35 +1111,35 @@
       ],
       "actual": [
         0.13131313131313133,
-        0.003111960116342814,
-        0.015198258291576363
+        0.0031119601194047153,
+        0.015198258291732419
       ],
       "pinn_predicted": [
         0.13131313131313133,
-        1.088875978894066e-05,
-        0.015594757788348942
+        0.0024685284588485956,
+        0.015879200815688818
       ],
       "adaptive_corrected": [
         0.13131313131313133,
-        9.92790319287451e-06,
-        0.015594382814597338
+        0.002468662103638053,
+        0.015879054889082908
       ],
       "deviation_vector": [
         0.0,
-        0.003111960116342814,
-        0.00019825829157636352
+        0.0031119601194047153,
+        0.00019825829173241924
       ],
-      "deviation_3d_mm": 3.1182690897174283,
-      "predicted_deviation_3d_mm": 0.5948574551028737,
-      "residual_error_3d_mm": 3.127222168180334,
-      "lateral_deformation_mm": 3.111960116342814,
-      "vertical_deformation_mm": 0.19825829157636352,
-      "pinn_lateral_deformation_mm": 0.01088875978894066,
-      "pinn_vertical_deformation_mm": 0.594757788348943,
-      "temperature_ground_truth_c": 20.00002219688088,
-      "temperature_torch_c": 20.00343819817282,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.663625705707773e-10
+      "deviation_3d_mm": 3.1182690927830565,
+      "predicted_deviation_3d_mm": 2.6204249324209434,
+      "residual_error_3d_mm": 0.9366516663377743,
+      "lateral_deformation_mm": 3.1119601194047153,
+      "vertical_deformation_mm": 0.19825829173241924,
+      "pinn_lateral_deformation_mm": 2.4685284588485956,
+      "pinn_vertical_deformation_mm": 0.8792008156888187,
+      "temperature_ground_truth_c": 20.000024832532304,
+      "temperature_torch_c": 20.003285626781132,
+      "temperature_pinn_c": 25.462873458862305,
+      "thermal_strain": 2.9799038765077056e-10
     },
     {
       "step": 27,
@@ -1152,35 +1152,35 @@
       ],
       "actual": [
         0.13636363636363638,
-        0.003118184250932815,
-        0.015212194493110873
+        0.0031181842542670293,
+        0.01521219449329239
       ],
       "pinn_predicted": [
         0.13636363636363638,
-        1.2340431567281485e-05,
-        0.01559532606974244
+        0.0024683328811079264,
+        0.015879422295838594
       ],
       "adaptive_corrected": [
         0.13636363636363638,
-        1.1375420399417635e-05,
-        0.0155949487676844
+        0.0024684646632522345,
+        0.01587927537970245
       ],
       "deviation_vector": [
         0.0,
-        0.003118184250932815,
-        0.00021219449311087393
+        0.0031181842542670293,
+        0.0002121944932923902
       ],
-      "deviation_3d_mm": 3.125395899029757,
-      "predicted_deviation_3d_mm": 0.5954539575536036,
-      "residual_error_3d_mm": 3.1302974210423837,
-      "lateral_deformation_mm": 3.118184250932815,
-      "vertical_deformation_mm": 0.21219449311087393,
-      "pinn_lateral_deformation_mm": 0.012340431567281485,
-      "pinn_vertical_deformation_mm": 0.5953260697424412,
-      "temperature_ground_truth_c": 20.000024072772252,
-      "temperature_torch_c": 20.00343826259559,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.8887326702431437e-10
+      "deviation_3d_mm": 3.1253959023686013,
+      "predicted_deviation_3d_mm": 2.6203150166299816,
+      "residual_error_3d_mm": 0.931199471628964,
+      "lateral_deformation_mm": 3.1181842542670295,
+      "vertical_deformation_mm": 0.2121944932923902,
+      "pinn_lateral_deformation_mm": 2.4683328811079264,
+      "pinn_vertical_deformation_mm": 0.8794222958385944,
+      "temperature_ground_truth_c": 20.000026889877816,
+      "temperature_torch_c": 20.00328568305789,
+      "temperature_pinn_c": 25.460235595703125,
+      "thermal_strain": 3.226785337915317e-10
     },
     {
       "step": 28,
@@ -1193,35 +1193,35 @@
       ],
       "actual": [
         0.14141414141414144,
-        0.0031174608594121507,
-        0.015226549855792085
+        0.003117460863029979,
+        0.015226549856002415
       ],
       "pinn_predicted": [
         0.14141414141414144,
-        1.3797914107271936e-05,
-        0.015595897436141967
+        0.002468141494318843,
+        0.015879644881933927
       ],
       "adaptive_corrected": [
         0.14141414141414144,
-        1.2828917533624917e-05,
-        0.015595517980400472
+        0.002468270715326071,
+        0.01587949715089053
       ],
       "deviation_vector": [
         0.0,
-        0.0031174608594121507,
-        0.000226549855792086
+        0.003117460863029979,
+        0.00022654985600241602
       ],
-      "deviation_3d_mm": 3.1256818531523898,
-      "predicted_deviation_3d_mm": 0.5960571590328247,
-      "residual_error_3d_mm": 3.1264799649940915,
-      "lateral_deformation_mm": 3.1174608594121507,
-      "vertical_deformation_mm": 0.226549855792086,
-      "pinn_lateral_deformation_mm": 0.013797914107271936,
-      "pinn_vertical_deformation_mm": 0.5958974361419678,
-      "temperature_ground_truth_c": 20.000026105540393,
-      "temperature_torch_c": 20.003438302273853,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.132664847100841e-10
+      "deviation_3d_mm": 3.1256818567759477,
+      "predicted_deviation_3d_mm": 2.6202094485538754,
+      "residual_error_3d_mm": 0.9207540484719721,
+      "lateral_deformation_mm": 3.117460863029979,
+      "vertical_deformation_mm": 0.226549856002416,
+      "pinn_lateral_deformation_mm": 2.468141494318843,
+      "pinn_vertical_deformation_mm": 0.8796448819339275,
+      "temperature_ground_truth_c": 20.000029115938094,
+      "temperature_torch_c": 20.003285717746458,
+      "temperature_pinn_c": 25.457656860351562,
+      "thermal_strain": 3.4939125713151496e-10
     },
     {
       "step": 29,
@@ -1234,35 +1234,35 @@
       ],
       "actual": [
         0.14646464646464646,
-        0.003110371121045002,
-        0.015241321341102928
+        0.0031103711249577475,
+        0.015241321341345787
       ],
       "pinn_predicted": [
         0.14646464646464646,
-        1.5260910004144534e-05,
-        0.015596472295001149
+        0.00246795522980392,
+        0.01587987002916634
       ],
       "adaptive_corrected": [
         0.14646464646464646,
-        1.4288112652138807e-05,
-        0.015596090569160878
+        0.002468081656843424,
+        0.01587972090113908
       ],
       "deviation_vector": [
         0.0,
-        0.003110371121045002,
-        0.0002413213411029281
+        0.0031103711249577475,
+        0.00024132134134578764
       ],
-      "deviation_3d_mm": 3.11971865723537,
-      "predicted_deviation_3d_mm": 0.5966674903814457,
-      "residual_error_3d_mm": 3.1163425999135326,
-      "lateral_deformation_mm": 3.110371121045002,
-      "vertical_deformation_mm": 0.24132134110292808,
-      "pinn_lateral_deformation_mm": 0.015260910004144534,
-      "pinn_vertical_deformation_mm": 0.5964722950011492,
-      "temperature_ground_truth_c": 20.000028308596537,
-      "temperature_torch_c": 20.00343832658682,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.39703158445559e-10
+      "deviation_3d_mm": 3.1197186611551775,
+      "predicted_deviation_3d_mm": 2.6201095939944374,
+      "residual_error_3d_mm": 0.9055880734610251,
+      "lateral_deformation_mm": 3.1103711249577475,
+      "vertical_deformation_mm": 0.24132134134578764,
+      "pinn_lateral_deformation_mm": 2.46795522980392,
+      "pinn_vertical_deformation_mm": 0.8798700291663408,
+      "temperature_ground_truth_c": 20.00003152486546,
+      "temperature_torch_c": 20.003285739032417,
+      "temperature_pinn_c": 25.455137252807617,
+      "thermal_strain": 3.782983855131761e-10
     },
     {
       "step": 30,
@@ -1275,35 +1275,35 @@
       ],
       "actual": [
         0.15151515151515152,
-        0.003097531852652204,
-        0.015256506038099034
+        0.0030975318568712694,
+        0.015256506038378538
       ],
       "pinn_predicted": [
         0.15151515151515152,
-        1.672997859714087e-05,
-        0.015597050471697002
+        0.002467772690579295,
+        0.01588009628234431
       ],
       "adaptive_corrected": [
         0.15151515151515152,
-        1.5753232219140045e-05,
-        0.015596666533965617
+        0.0024678963236510754,
+        0.015879946164786815
       ],
       "deviation_vector": [
         0.0,
-        0.003097531852652204,
-        0.00025650603809903444
+        0.0030975318568712694,
+        0.0002565060383785383
       ],
-      "deviation_3d_mm": 3.1081343159162635,
-      "predicted_deviation_3d_mm": 0.5972848214524409,
-      "residual_error_3d_mm": 3.1004949005451565,
-      "lateral_deformation_mm": 3.097531852652204,
-      "vertical_deformation_mm": 0.25650603809903444,
-      "pinn_lateral_deformation_mm": 0.01672997859714087,
-      "pinn_vertical_deformation_mm": 0.5970504716970026,
-      "temperature_ground_truth_c": 20.00003069645514,
-      "temperature_torch_c": 20.003438341411762,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.6835746169572306e-10
+      "deviation_3d_mm": 3.1081343201440035,
+      "predicted_deviation_3d_mm": 2.620013648545605,
+      "residual_error_3d_mm": 0.8860691259204595,
+      "lateral_deformation_mm": 3.0975318568712695,
+      "vertical_deformation_mm": 0.2565060383785383,
+      "pinn_lateral_deformation_mm": 2.467772690579295,
+      "pinn_vertical_deformation_mm": 0.8800962823443115,
+      "temperature_ground_truth_c": 20.000034131949914,
+      "temperature_torch_c": 20.003285752038686,
+      "temperature_pinn_c": 25.452686309814453,
+      "thermal_strain": 4.095833989623543e-10
     },
     {
       "step": 31,
@@ -1316,35 +1316,35 @@
       ],
       "actual": [
         0.15656565656565657,
-        0.003079589366190465,
-        0.015272101153918673
+        0.0030795893707274754,
+        0.015272101154239371
       ],
       "pinn_predicted": [
         0.15656565656565657,
-        1.8204633306595497e-05,
-        0.015597631908021867
+        0.002467595972120762,
+        0.015880324223544448
       ],
       "adaptive_corrected": [
         0.15656565656565657,
-        1.7224072507815436e-05,
-        0.015597245758399367
+        0.0024677161127328873,
+        0.015880173000041395
       ],
       "deviation_vector": [
         0.0,
-        0.003079589366190465,
-        0.00027210115391867323
+        0.0030795893707274754,
+        0.00027210115423937156
       ],
-      "deviation_3d_mm": 3.09158692297617,
-      "predicted_deviation_3d_mm": 0.5979091119557263,
-      "residual_error_3d_mm": 3.0795779265631396,
-      "lateral_deformation_mm": 3.079589366190465,
-      "vertical_deformation_mm": 0.27210115391867323,
-      "pinn_lateral_deformation_mm": 0.018204633306595497,
-      "pinn_vertical_deformation_mm": 0.5976319080218673,
-      "temperature_ground_truth_c": 20.000033284828817,
-      "temperature_torch_c": 20.00343835040899,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.99417945800451e-10
+      "deviation_3d_mm": 3.0915869275237995,
+      "predicted_deviation_3d_mm": 2.6199237813695544,
+      "residual_error_3d_mm": 0.8626356435401867,
+      "lateral_deformation_mm": 3.0795893707274753,
+      "vertical_deformation_mm": 0.27210115423937153,
+      "pinn_lateral_deformation_mm": 2.467595972120762,
+      "pinn_vertical_deformation_mm": 0.8803242235444486,
+      "temperature_ground_truth_c": 20.00003695371612,
+      "temperature_torch_c": 20.003285759953872,
+      "temperature_pinn_c": 25.450292587280273,
+      "thermal_strain": 4.4344459342937625e-10
     },
     {
       "step": 32,
@@ -1357,35 +1357,35 @@
       ],
       "actual": [
         0.16161616161616163,
-        0.0030572130819487226,
-        0.015288104005286188
+        0.003057213086815677,
+        0.015288104005653107
       ],
       "pinn_predicted": [
         0.16161616161616163,
-        1.9685065126395784e-05,
-        0.015598216603975743
+        0.002467420883476734,
+        0.015880553445313125
       ],
       "adaptive_corrected": [
         0.16161616161616163,
-        1.8700668078963645e-05,
-        0.015597828300669789
+        0.0024675391614437103,
+        0.015880401290487497
       ],
       "deviation_vector": [
         0.0,
-        0.0030572130819487226,
-        0.000288104005286189
+        0.003057213086815677,
+        0.0002881040056531073
       ],
-      "deviation_3d_mm": 3.0707581712502776,
-      "predicted_deviation_3d_mm": 0.5985403971841011,
-      "residual_error_3d_mm": 3.0542571647442354,
-      "lateral_deformation_mm": 3.0572130819487224,
-      "vertical_deformation_mm": 0.28810400528618896,
-      "pinn_lateral_deformation_mm": 0.019685065126395784,
-      "pinn_vertical_deformation_mm": 0.598216603975743,
-      "temperature_ground_truth_c": 20.00003609073193,
-      "temperature_torch_c": 20.00343835584488,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.330887831400787e-10
+      "deviation_3d_mm": 3.070758176130189,
+      "predicted_deviation_3d_mm": 2.619835908271723,
+      "residual_error_3d_mm": 0.8357819164625274,
+      "lateral_deformation_mm": 3.0572130868156773,
+      "vertical_deformation_mm": 0.2881040056531073,
+      "pinn_lateral_deformation_mm": 2.467420883476734,
+      "pinn_vertical_deformation_mm": 0.8805534453131258,
+      "temperature_ground_truth_c": 20.000040008028474,
+      "temperature_torch_c": 20.003285764752395,
+      "temperature_pinn_c": 25.447965621948242,
+      "thermal_strain": 4.80096341689773e-10
     },
     {
       "step": 33,
@@ -1398,35 +1398,35 @@
       ],
       "actual": [
         0.16666666666666669,
-        0.0030310889557389124,
-        0.015304512010876776
+        0.003031088960948364,
+        0.015304512011295462
       ],
       "pinn_predicted": [
         0.16666666666666669,
-        2.117082112818025e-05,
-        0.015598804384935647
+        0.002467251615598798,
+        0.01588078511180356
       ],
       "adaptive_corrected": [
         0.16666666666666669,
-        2.018276063608937e-05,
-        0.0155984139861539
+        0.0024673668667674065,
+        0.015880631618201732
       ],
       "deviation_vector": [
         0.0,
-        0.0030310889557389124,
-        0.00030451201087677675
+        0.003031088960948364,
+        0.00030451201129546267
       ],
-      "deviation_3d_mm": 3.0463466352945834,
-      "predicted_deviation_3d_mm": 0.5991785168757306,
-      "residual_error_3d_mm": 3.025216436353001,
-      "lateral_deformation_mm": 3.0310889557389125,
-      "vertical_deformation_mm": 0.30451201087677676,
-      "pinn_lateral_deformation_mm": 0.02117082112818025,
-      "pinn_vertical_deformation_mm": 0.5988043849356472,
-      "temperature_ground_truth_c": 20.00003913259235,
-      "temperature_torch_c": 20.00343835911496,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.69591108185341e-10
+      "deviation_3d_mm": 3.046346640519795,
+      "predicted_deviation_3d_mm": 2.6197543678462853,
+      "residual_error_3d_mm": 0.8060374686883975,
+      "lateral_deformation_mm": 3.031088960948364,
+      "vertical_deformation_mm": 0.3045120112954627,
+      "pinn_lateral_deformation_mm": 2.467251615598798,
+      "pinn_vertical_deformation_mm": 0.8807851118035614,
+      "temperature_ground_truth_c": 20.000043314204778,
+      "temperature_torch_c": 20.003285767650908,
+      "temperature_pinn_c": 25.445707321166992,
+      "thermal_strain": 5.197704573305373e-10
     },
     {
       "step": 34,
@@ -1439,35 +1439,35 @@
       ],
       "actual": [
         0.17171717171717174,
-        0.0030019127801194944,
-        0.015321322684431463
+        0.0030019127856847666,
+        0.015321322684908026
       ],
       "pinn_predicted": [
         0.17171717171717174,
-        2.266198134748265e-05,
-        0.015599395658355206
+        0.002467087935656309,
+        0.015881016836501657
       ],
       "adaptive_corrected": [
         0.17171717171717174,
-        2.16702937905211e-05,
-        0.015599002989474683
+        0.002467199694365263,
+        0.01588086281903088
       ],
       "deviation_vector": [
         0.0,
-        0.0030019127801194944,
-        0.0003213226844314635
+        0.0030019127856847666,
+        0.00032132268490802675
       ],
-      "deviation_3d_mm": 3.019060881627761,
-      "predicted_deviation_3d_mm": 0.599823908037738,
-      "residual_error_3d_mm": 2.993150786233329,
-      "lateral_deformation_mm": 3.0019127801194943,
-      "vertical_deformation_mm": 0.3213226844314635,
-      "pinn_lateral_deformation_mm": 0.02266198134748265,
-      "pinn_vertical_deformation_mm": 0.5993956583552063,
-      "temperature_ground_truth_c": 20.000042430373203,
-      "temperature_torch_c": 20.003438361074007,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 5.091644784300798e-10
+      "deviation_3d_mm": 3.0190608872121443,
+      "predicted_deviation_3d_mm": 2.619678138333085,
+      "residual_error_3d_mm": 0.773953003562026,
+      "lateral_deformation_mm": 3.0019127856847665,
+      "vertical_deformation_mm": 0.32132268490802673,
+      "pinn_lateral_deformation_mm": 2.467087935656309,
+      "pinn_vertical_deformation_mm": 0.881016836501658,
+      "temperature_ground_truth_c": 20.00004689313921,
+      "temperature_torch_c": 20.003285769395692,
+      "temperature_pinn_c": 25.443519592285156,
+      "thermal_strain": 5.627176705189641e-10
     },
     {
       "step": 35,
@@ -1480,35 +1480,35 @@
       ],
       "actual": [
         0.1767676767676768,
-        0.0029703834208069262,
-        0.01533853362852841
+        0.002970383426742357,
+        0.015338533629069576
       ],
       "pinn_predicted": [
         0.1767676767676768,
-        2.415869130345527e-05,
-        0.01559998978395015
+        0.0024669277481734753,
+        0.015881250482052564
       ],
       "adaptive_corrected": [
         0.1767676767676768,
-        2.3163333025877364e-05,
-        0.015599595077801495
+        0.0024670367129147053,
+        0.01588109541684389
       ],
       "deviation_vector": [
         0.0,
-        0.0029703834208069262,
-        0.0003385336285284101
+        0.002970383426742357,
+        0.0003385336290695762
       ],
-      "deviation_3d_mm": 2.9896124638904737,
-      "predicted_deviation_3d_mm": 0.6004759638903486,
-      "residual_error_3d_mm": 2.958759761473834,
-      "lateral_deformation_mm": 2.970383420806926,
-      "vertical_deformation_mm": 0.3385336285284101,
-      "pinn_lateral_deformation_mm": 0.02415869130345527,
-      "pinn_vertical_deformation_mm": 0.59998978395015,
-      "temperature_ground_truth_c": 20.00004600570417,
-      "temperature_torch_c": 20.003438362242978,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 5.520684500481821e-10
+      "deviation_3d_mm": 2.9896124698490083,
+      "predicted_deviation_3d_mm": 2.619605872421676,
+      "residual_error_3d_mm": 0.7400886486590353,
+      "lateral_deformation_mm": 2.970383426742357,
+      "vertical_deformation_mm": 0.3385336290695762,
+      "pinn_lateral_deformation_mm": 2.4669277481734753,
+      "pinn_vertical_deformation_mm": 0.8812504820525646,
+      "temperature_ground_truth_c": 20.000050767435255,
+      "temperature_torch_c": 20.00328577044253,
+      "temperature_pinn_c": 25.441394805908203,
+      "thermal_strain": 6.092092230574054e-10
     },
     {
       "step": 36,
@@ -1521,35 +1521,35 @@
       ],
       "actual": [
         0.18181818181818182,
-        0.0029371960499927716,
-        0.0153561425289308
+        0.0029371960563139947,
+        0.015356142529543971
       ],
       "pinn_predicted": [
         0.18181818181818182,
-        2.56611001532292e-05,
-        0.015600587285589426
+        0.002466772682964802,
+        0.015881486514117568
       ],
       "adaptive_corrected": [
         0.18181818181818182,
-        2.4661994757479988e-05,
-        0.015600190425757318
+        0.0024668783880770206,
+        0.015881330110132694
       ],
       "deviation_vector": [
         0.0,
-        0.0029371960499927716,
-        0.00035614252893080046
+        0.0029371960563139947,
+        0.00035614252954397144
       ],
-      "deviation_3d_mm": 2.9587088631709553,
-      "predicted_deviation_3d_mm": 0.6011352424145083,
-      "residual_error_3d_mm": 2.922740836757645,
-      "lateral_deformation_mm": 2.937196049992772,
-      "vertical_deformation_mm": 0.35614252893080045,
-      "pinn_lateral_deformation_mm": 0.0256611001532292,
-      "pinn_vertical_deformation_mm": 0.6005872855894268,
-      "temperature_ground_truth_c": 20.000049882024282,
-      "temperature_torch_c": 20.00343836293784,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 5.985842913815986e-10
+      "deviation_3d_mm": 2.9587088695200245,
+      "predicted_deviation_3d_mm": 2.619539261777252,
+      "residual_error_3d_mm": 0.7049969530859694,
+      "lateral_deformation_mm": 2.9371960563139945,
+      "vertical_deformation_mm": 0.3561425295439714,
+      "pinn_lateral_deformation_mm": 2.466772682964802,
+      "pinn_vertical_deformation_mm": 0.8814865141175687,
+      "temperature_ground_truth_c": 20.000054961549413,
+      "temperature_torch_c": 20.00328577106865,
+      "temperature_pinn_c": 25.439350128173828,
+      "thermal_strain": 6.595385929557552e-10
     },
     {
       "step": 37,
@@ -1562,35 +1562,35 @@
       ],
       "actual": [
         0.18686868686868688,
-        0.002903035438287246,
-        0.015374147149443212
+        0.0029030354450115077,
+        0.015374147150136517
       ],
       "pinn_predicted": [
         0.18686868686868688,
-        2.7168687665835023e-05,
-        0.015601187639404088
+        0.0024666222743690014,
+        0.01588172435062006
       ],
       "adaptive_corrected": [
         0.18686868686868688,
-        2.616601159388665e-05,
-        0.015600788742303848
+        0.002466724719852209,
+        0.015881566666066646
       ],
       "deviation_vector": [
         0.0,
-        0.002903035438287246,
-        0.00037414714944321303
+        0.0029030354450115077,
+        0.0003741471501365178
       ],
-      "deviation_3d_mm": 2.9270464371765788,
-      "predicted_deviation_3d_mm": 0.6018012257894992,
-      "residual_error_3d_mm": 2.8857831016653663,
-      "lateral_deformation_mm": 2.903035438287246,
-      "vertical_deformation_mm": 0.37414714944321303,
-      "pinn_lateral_deformation_mm": 0.027168687665835023,
-      "pinn_vertical_deformation_mm": 0.6011876394040883,
-      "temperature_ground_truth_c": 20.000054084736025,
-      "temperature_torch_c": 20.003438363349357,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 6.490168322983436e-10
+      "deviation_3d_mm": 2.9270464439343016,
+      "predicted_deviation_3d_mm": 2.619477672149483,
+      "residual_error_3d_mm": 0.6692096936206162,
+      "lateral_deformation_mm": 2.9030354450115077,
+      "vertical_deformation_mm": 0.37414715013651784,
+      "pinn_lateral_deformation_mm": 2.4666222743690014,
+      "pinn_vertical_deformation_mm": 0.8817243506200612,
+      "temperature_ground_truth_c": 20.000059501946517,
+      "temperature_torch_c": 20.003285771442016,
+      "temperature_pinn_c": 25.4373722076416,
+      "thermal_strain": 7.140233581992561e-10
     },
     {
       "step": 38,
@@ -1603,35 +1603,35 @@
       ],
       "actual": [
         0.19191919191919193,
-        0.0028685693664537294,
-        0.015392545327218066
+        0.002868569373600235,
+        0.015392545328000428
       ],
       "pinn_predicted": [
         0.19191919191919193,
-        2.868145384127274e-05,
-        0.01560179125284776
+        0.002466476522386074,
+        0.01588196393335238
       ],
       "adaptive_corrected": [
         0.19191919191919193,
-        2.7675278033711948e-05,
-        0.015601390260271727
+        0.0024665759410709143,
+        0.015881805026438087
       ],
       "deviation_vector": [
         0.0,
-        0.0028685693664537294,
-        0.00039254532721806623
+        0.002868569373600235,
+        0.00039254532800042825
       ],
-      "deviation_3d_mm": 2.8953034459409412,
-      "predicted_deviation_3d_mm": 0.6024743461746125,
-      "residual_error_3d_mm": 2.848560237678324,
-      "lateral_deformation_mm": 2.8685693664537295,
-      "vertical_deformation_mm": 0.39254532721806623,
-      "pinn_lateral_deformation_mm": 0.02868145384127274,
-      "pinn_vertical_deformation_mm": 0.6017912528477609,
-      "temperature_ground_truth_c": 20.000058641372764,
-      "temperature_torch_c": 20.00343836359221,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 7.036964731668149e-10
+      "deviation_3d_mm": 2.8953034531275317,
+      "predicted_deviation_3d_mm": 2.619421083983273,
+      "residual_error_3d_mm": 0.633224898682936,
+      "lateral_deformation_mm": 2.868569373600235,
+      "vertical_deformation_mm": 0.39254532800042824,
+      "pinn_lateral_deformation_mm": 2.466476522386074,
+      "pinn_vertical_deformation_mm": 0.881963933352381,
+      "temperature_ground_truth_c": 20.00006441726765,
+      "temperature_torch_c": 20.003285771664032,
+      "temperature_pinn_c": 25.435468673706055,
+      "thermal_strain": 7.730072118192766e-10
     },
     {
       "step": 39,
@@ -1644,35 +1644,35 @@
       ],
       "actual": [
         0.196969696969697,
-        0.0028344422169881566,
-        0.015411334968461827
+        0.002834442224578456,
+        0.015411334969343032
       ],
       "pinn_predicted": [
         0.196969696969697,
-        3.0199696993804537e-05,
-        0.015602397660259157
+        0.002466335892677307,
+        0.015882205204106867
       ],
       "adaptive_corrected": [
         0.196969696969697,
-        2.9189930501161143e-05,
-        0.015601994688622653
+        0.002466432051733136,
+        0.015882045133039355
       ],
       "deviation_vector": [
         0.0,
-        0.0028344422169881566,
-        0.0004113349684618274
+        0.002834442224578456,
+        0.00041133496934303224
       ],
-      "deviation_3d_mm": 2.8641332262526173,
-      "predicted_deviation_3d_mm": 0.6031541782863026,
-      "residual_error_3d_mm": 2.8117239408825903,
-      "lateral_deformation_mm": 2.8344422169881565,
-      "vertical_deformation_mm": 0.4113349684618274,
-      "pinn_lateral_deformation_mm": 0.030199696993804537,
-      "pinn_vertical_deformation_mm": 0.6023976602591574,
-      "temperature_ground_truth_c": 20.000063581779592,
-      "temperature_torch_c": 20.003438363735032,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 7.629813551091047e-10
+      "deviation_3d_mm": 2.8641332338907874,
+      "predicted_deviation_3d_mm": 2.6193699161557173,
+      "residual_error_3d_mm": 0.5974943895340453,
+      "lateral_deformation_mm": 2.834442224578456,
+      "vertical_deformation_mm": 0.41133496934303226,
+      "pinn_lateral_deformation_mm": 2.466335892677307,
+      "pinn_vertical_deformation_mm": 0.8822052041068673,
+      "temperature_ground_truth_c": 20.000069738511655,
+      "temperature_torch_c": 20.00328577179569,
+      "temperature_pinn_c": 25.43364143371582,
+      "thermal_strain": 8.368621398631149e-10
     },
     {
       "step": 40,
@@ -1685,35 +1685,35 @@
       ],
       "actual": [
         0.20202020202020204,
-        0.0028012688039423124,
-        0.01543051404449745
+        0.002801268812000713,
+        0.015430514045488217
       ],
       "pinn_predicted": [
         0.20202020202020204,
-        3.172322976752184e-05,
-        0.015603007094468921
+        0.0024662017822265625,
+        0.015882448046468198
       ],
       "adaptive_corrected": [
         0.20202020202020204,
-        3.0709910788573325e-05,
-        0.015602602143771946
+        0.0024662939831614494,
+        0.01588228692766279
       ],
       "deviation_vector": [
         0.0,
-        0.0028012688039423124,
-        0.00043051404449745076
+        0.002801268812000713,
+        0.00043051404548821726
       ],
-      "deviation_3d_mm": 2.8341575916751607,
-      "predicted_deviation_3d_mm": 0.6038409718516405,
-      "residual_error_3d_mm": 2.7758982139742048,
-      "lateral_deformation_mm": 2.8012688039423126,
-      "vertical_deformation_mm": 0.4305140444974508,
-      "pinn_lateral_deformation_mm": 0.03172322976752184,
-      "pinn_vertical_deformation_mm": 0.6030070944689214,
-      "temperature_ground_truth_c": 20.000068938309635,
-      "temperature_torch_c": 20.003438363818752,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 8.272597156206985e-10
+      "deviation_3d_mm": 2.8341575997905477,
+      "predicted_deviation_3d_mm": 2.6193254447229375,
+      "residual_error_3d_mm": 0.562411657973245,
+      "lateral_deformation_mm": 2.801268812000713,
+      "vertical_deformation_mm": 0.43051404548821726,
+      "pinn_lateral_deformation_mm": 2.4662017822265625,
+      "pinn_vertical_deformation_mm": 0.8824480464681983,
+      "temperature_ground_truth_c": 20.0000754992314,
+      "temperature_torch_c": 20.00328577187356,
+      "temperature_pinn_c": 25.43189239501953,
+      "thermal_strain": 9.05990776800536e-10
     },
     {
       "step": 41,
@@ -1726,35 +1726,35 @@
       ],
       "actual": [
         0.2070707070707071,
-        0.0027696284972059957,
-        0.015450080588145237
+        0.0027696285057600112,
+        0.015450080589257297
       ],
       "pinn_predicted": [
         0.2070707070707071,
-        3.325193756609224e-05,
-        0.01560361943906173
+        0.0024660700000822544,
+        0.015882693158928304
       ],
       "adaptive_corrected": [
         0.2070707070707071,
-        3.223512612748891e-05,
-        0.015603212509304284
+        0.002466159872710705,
+        0.015882530701346695
       ],
       "deviation_vector": [
         0.0,
-        0.0027696284972059957,
-        0.00045008058814523765
+        0.0027696285057600112,
+        0.00045008058925729774
       ],
-      "deviation_3d_mm": 2.805960539344897,
-      "predicted_deviation_3d_mm": 0.6045346297484522,
-      "residual_error_3d_mm": 2.7416731849916784,
-      "lateral_deformation_mm": 2.7696284972059955,
-      "vertical_deformation_mm": 0.45008058814523766,
-      "pinn_lateral_deformation_mm": 0.03325193756609224,
-      "pinn_vertical_deformation_mm": 0.6036194390617311,
-      "temperature_ground_truth_c": 20.000074746036365,
-      "temperature_torch_c": 20.00343836386767,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 8.969524363777737e-10
+      "deviation_3d_mm": 2.8059605479665297,
+      "predicted_deviation_3d_mm": 2.619283959047686,
+      "residual_error_3d_mm": 0.528305130290202,
+      "lateral_deformation_mm": 2.769628505760011,
+      "vertical_deformation_mm": 0.45008058925729777,
+      "pinn_lateral_deformation_mm": 2.4660700000822544,
+      "pinn_vertical_deformation_mm": 0.8826931589283049,
+      "temperature_ground_truth_c": 20.000081735746036,
+      "temperature_torch_c": 20.003285771919504,
+      "temperature_pinn_c": 25.430227279663086,
+      "thermal_strain": 9.80828952435786e-10
     },
     {
       "step": 42,
@@ -1767,35 +1767,35 @@
       ],
       "actual": [
         0.21212121212121213,
-        0.002740059694769449,
-        0.01547003269038914
+        0.002740059703850264,
+        0.015470032691635325
       ],
       "pinn_predicted": [
         0.21212121212121213,
-        3.478582584648393e-05,
-        0.01560423434479162
+        0.0024659461341798306,
+        0.01588293943554163
       ],
       "adaptive_corrected": [
         0.21212121212121213,
-        3.3765547414077446e-05,
-        0.015603825610596686
+        0.002466031815856695,
+        0.015882775988429784
       ],
       "deviation_vector": [
         0.0,
-        0.002740059694769449,
-        0.0004700326903891404
+        0.002740059703850264,
+        0.00047003269163532584
       ],
-      "deviation_3d_mm": 2.7800823478693037,
-      "predicted_deviation_3d_mm": 0.6052348280672398,
-      "residual_error_3d_mm": 2.709599335235304,
-      "lateral_deformation_mm": 2.740059694769449,
-      "vertical_deformation_mm": 0.4700326903891404,
-      "pinn_lateral_deformation_mm": 0.03478582584648393,
-      "pinn_vertical_deformation_mm": 0.604234344791621,
-      "temperature_ground_truth_c": 20.000081042983894,
-      "temperature_torch_c": 20.003438363896162,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 9.725158067226403e-10
+      "deviation_3d_mm": 2.780082357030084,
+      "predicted_deviation_3d_mm": 2.619250347620674,
+      "residual_error_3d_mm": 0.4954274038110677,
+      "lateral_deformation_mm": 2.740059703850264,
+      "vertical_deformation_mm": 0.47003269163532585,
+      "pinn_lateral_deformation_mm": 2.4659461341798306,
+      "pinn_vertical_deformation_mm": 0.8829394355416298,
+      "temperature_ground_truth_c": 20.000088487370594,
+      "temperature_torch_c": 20.003285771946548,
+      "temperature_pinn_c": 25.428634643554688,
+      "thermal_strain": 1.0618484471223155e-09
     },
     {
       "step": 43,
@@ -1808,35 +1808,35 @@
       ],
       "actual": [
         0.21717171717171718,
-        0.0027130546933089076,
-        0.015490368497299699
+        0.0027130547029518754,
+        0.015490368498694026
       ],
       "pinn_predicted": [
         0.21717171717171718,
-        3.632541483966634e-05,
-        0.015604852102696895
+        0.0024658264592289925,
+        0.015883187865838408
       ],
       "adaptive_corrected": [
         0.21717171717171718,
-        3.53014693246223e-05,
-        0.015604441505856811
+        0.0024659086484462023,
+        0.015883023138158023
       ],
       "deviation_vector": [
         0.0,
-        0.0027130546933089076,
-        0.0004903684972996994
+        0.0027130547029518754,
+        0.0004903684986940268
       ],
-      "deviation_3d_mm": 2.7570141515830953,
-      "predicted_deviation_3d_mm": 0.6059419129752701,
-      "residual_error_3d_mm": 2.6801818930511985,
-      "lateral_deformation_mm": 2.7130546933089077,
-      "vertical_deformation_mm": 0.4903684972996994,
-      "pinn_lateral_deformation_mm": 0.03632541483966634,
-      "pinn_vertical_deformation_mm": 0.6048521026968956,
-      "temperature_ground_truth_c": 20.000087870376287,
-      "temperature_torch_c": 20.00343836391271,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.054444515446562e-09
+      "deviation_3d_mm": 2.757014161320308,
+      "predicted_deviation_3d_mm": 2.6192214364955846,
+      "residual_error_3d_mm": 0.4639599531751877,
+      "lateral_deformation_mm": 2.7130547029518755,
+      "vertical_deformation_mm": 0.49036849869402677,
+      "pinn_lateral_deformation_mm": 2.4658264592289925,
+      "pinn_vertical_deformation_mm": 0.8831878658384085,
+      "temperature_ground_truth_c": 20.0000957966643,
+      "temperature_torch_c": 20.003285771962425,
+      "temperature_pinn_c": 25.427127838134766,
+      "thermal_strain": 1.1495599716084827e-09
     },
     {
       "step": 44,
@@ -1849,35 +1849,35 @@
       ],
       "actual": [
         0.22222222222222224,
-        0.0026890550038034143,
-        0.015511086207188267
+        0.002689055014048565,
+        0.015511086208746035
       ],
       "pinn_predicted": [
         0.22222222222222224,
-        3.787014429690316e-05,
-        0.01560547247994691
+        0.002465711673721671,
+        0.01588343786774203
       ],
       "adaptive_corrected": [
         0.22222222222222224,
-        3.6842677218373865e-05,
-        0.015605060136877
+        0.0024657906033098698,
+        0.01588327203411609
       ],
       "deviation_vector": [
         0.0,
-        0.0026890550038034143,
-        0.0005110862071882674
+        0.002689055014048565,
+        0.0005110862087460352
       ],
-      "deviation_3d_mm": 2.737193074055659,
-      "predicted_deviation_3d_mm": 0.6066556451580511,
-      "residual_error_3d_mm": 2.6538766596718046,
-      "lateral_deformation_mm": 2.6890550038034142,
-      "vertical_deformation_mm": 0.5110862071882674,
-      "pinn_lateral_deformation_mm": 0.03787014429690316,
-      "pinn_vertical_deformation_mm": 0.6054724799469113,
-      "temperature_ground_truth_c": 20.00009527290792,
-      "temperature_torch_c": 20.003438363922292,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.143274895042623e-09
+      "deviation_3d_mm": 2.737193084411497,
+      "predicted_deviation_3d_mm": 2.6191976870957854,
+      "residual_error_3d_mm": 0.4340153058463321,
+      "lateral_deformation_mm": 2.6890550140485647,
+      "vertical_deformation_mm": 0.5110862087460353,
+      "pinn_lateral_deformation_mm": 2.465711673721671,
+      "pinn_vertical_deformation_mm": 0.8834378677420318,
+      "temperature_ground_truth_c": 20.00010370969933,
+      "temperature_torch_c": 20.003285771971733,
+      "temperature_pinn_c": 25.425704956054688,
+      "thermal_strain": 1.2445163919778678e-09
     },
     {
       "step": 45,
@@ -1890,35 +1890,35 @@
       ],
       "actual": [
         0.2272727272727273,
-        0.00266844715483301,
-        0.01553218406797025
+        0.00266844716572557,
+        0.015532184069708145
       ],
       "pinn_predicted": [
         0.2272727272727273,
-        3.941979230148718e-05,
-        0.015606095534749329
+        0.0024656045716255903,
+        0.01588368938304484
       ],
       "adaptive_corrected": [
         0.2272727272727273,
-        3.83889491786249e-05,
-        0.01560568138724193
+        0.0024656790774315596,
+        0.01588352244347334
       ],
       "deviation_vector": [
         0.0,
-        0.00266844715483301,
-        0.0005321840679702507
+        0.00266844716572557,
+        0.0005321840697081453
       ],
-      "deviation_3d_mm": 2.720997997121231,
-      "predicted_deviation_3d_mm": 0.6073760921111133,
-      "residual_error_3d_mm": 2.631084951321429,
-      "lateral_deformation_mm": 2.66844715483301,
-      "vertical_deformation_mm": 0.5321840679702508,
-      "pinn_lateral_deformation_mm": 0.03941979230148718,
-      "pinn_vertical_deformation_mm": 0.6060955347493291,
-      "temperature_ground_truth_c": 20.000103299036326,
-      "temperature_torch_c": 20.003438363927827,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.2395884359079902e-09
+      "deviation_3d_mm": 2.7209980081433267,
+      "predicted_deviation_3d_mm": 2.6191817098718406,
+      "residual_error_3d_mm": 0.40565200666381357,
+      "lateral_deformation_mm": 2.66844716572557,
+      "vertical_deformation_mm": 0.5321840697081452,
+      "pinn_lateral_deformation_mm": 2.4656045716255903,
+      "pinn_vertical_deformation_mm": 0.8836893830448389,
+      "temperature_ground_truth_c": 20.00011227635152,
+      "temperature_torch_c": 20.003285771977172,
+      "temperature_pinn_c": 25.42436981201172,
+      "thermal_strain": 1.3473162182293663e-09
     },
     {
       "step": 46,
@@ -1931,35 +1931,35 @@
       ],
       "actual": [
         0.23232323232323235,
-        0.0026515590217639703,
-        0.015553660374717674
+        0.0026515590333548826,
+        0.015553660376653872
       ],
       "pinn_predicted": [
         0.23232323232323235,
-        4.097498822375201e-05,
-        0.015606720976065844
+        0.0024655002634972334,
+        0.015883943517692387
       ],
       "adaptive_corrected": [
         0.23232323232323235,
-        3.9940572605701163e-05,
-        0.015606305140536278
+        0.002465571742504835,
+        0.015883775122929364
       ],
       "deviation_vector": [
         0.0,
-        0.0026515590217639703,
-        0.0005536603747176745
+        0.0026515590333548826,
+        0.0005536603766538722
       ],
-      "deviation_3d_mm": 2.708746030256513,
-      "predicted_deviation_3d_mm": 0.6081030278318201,
-      "residual_error_3d_mm": 2.612148999454652,
-      "lateral_deformation_mm": 2.6515590217639704,
-      "vertical_deformation_mm": 0.5536603747176745,
-      "pinn_lateral_deformation_mm": 0.04097498822375201,
-      "pinn_vertical_deformation_mm": 0.6067209760658443,
-      "temperature_ground_truth_c": 20.00011200129973,
-      "temperature_torch_c": 20.003438363931014,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.344015596757231e-09
+      "deviation_3d_mm": 2.708746041998472,
+      "predicted_deviation_3d_mm": 2.61916927512815,
+      "residual_error_3d_mm": 0.37890238593372927,
+      "lateral_deformation_mm": 2.6515590333548826,
+      "vertical_deformation_mm": 0.5536603766538722,
+      "pinn_lateral_deformation_mm": 2.4655002634972334,
+      "pinn_vertical_deformation_mm": 0.8839435176923871,
+      "temperature_ground_truth_c": 20.000121550615063,
+      "temperature_torch_c": 20.003285771980348,
+      "temperature_pinn_c": 25.423118591308594,
+      "thermal_strain": 1.4586073807549838e-09
     },
     {
       "step": 47,
@@ -1972,35 +1972,35 @@
       ],
       "actual": [
         0.2373737373737374,
-        0.002638656715236065,
-        0.015575513467383607
+        0.0026386567275825065,
+        0.015575513469537897
       ],
       "pinn_predicted": [
         0.2373737373737374,
-        4.2535102693364024e-05,
-        0.015607348687481135
+        0.002465402940288186,
+        0.01588419922394678
       ],
       "adaptive_corrected": [
         0.2373737373737374,
-        4.1497292841086164e-05,
-        0.015606931280344724
+        0.0024654706940054893,
+        0.01588402966503054
       ],
       "deviation_vector": [
         0.0,
-        0.002638656715236065,
-        0.0005755134673836072
+        0.0026386567275825065,
+        0.0005755134695378979
       ],
-      "deviation_3d_mm": 2.70068972893968,
-      "predicted_deviation_3d_mm": 0.6088363188462007,
-      "residual_error_3d_mm": 2.59734944593643,
-      "lateral_deformation_mm": 2.6386567152360647,
-      "vertical_deformation_mm": 0.5755134673836072,
-      "pinn_lateral_deformation_mm": 0.042535102693364024,
-      "pinn_vertical_deformation_mm": 0.6073486874811351,
-      "temperature_ground_truth_c": 20.000121436661153,
-      "temperature_torch_c": 20.003438363932847,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.4572399338419474e-09
+      "deviation_3d_mm": 2.7006897414616087,
+      "predicted_deviation_3d_mm": 2.619163974555568,
+      "residual_error_3d_mm": 0.35380170308718595,
+      "lateral_deformation_mm": 2.6386567275825064,
+      "vertical_deformation_mm": 0.5755134695378978,
+      "pinn_lateral_deformation_mm": 2.465402940288186,
+      "pinn_vertical_deformation_mm": 0.88419922394678,
+      "temperature_ground_truth_c": 20.000131590943038,
+      "temperature_torch_c": 20.003285771982195,
+      "temperature_pinn_c": 25.421958923339844,
+      "thermal_strain": 1.579091316457948e-09
     },
     {
       "step": 48,
@@ -2013,35 +2013,35 @@
       ],
       "actual": [
         0.24242424242424243,
-        0.0026299420572734014,
-        0.015597741728682977
+        0.0026299420704392756,
+        0.015597741731076883
       ],
       "pinn_predicted": [
         0.24242424242424243,
-        4.4100877857999876e-05,
-        0.015607978960033506
+        0.0024653112050145864,
+        0.015884457200299948
       ],
       "adaptive_corrected": [
         0.24242424242424243,
-        4.305944457883015e-05,
-        0.01560755992308259
+        0.0024653752334415913,
+        0.015884286244399845
       ],
       "deviation_vector": [
         0.0,
-        0.0026299420572734014,
-        0.0005977417286829774
+        0.0026299420704392756,
+        0.0005977417310768837
       ],
-      "deviation_3d_mm": 2.6970150905815053,
-      "predicted_deviation_3d_mm": 0.6095763309637849,
-      "residual_error_3d_mm": 2.5869012445013744,
-      "lateral_deformation_mm": 2.6299420572734014,
-      "vertical_deformation_mm": 0.5977417286829774,
-      "pinn_lateral_deformation_mm": 0.044100877857999876,
-      "pinn_vertical_deformation_mm": 0.6079789600335062,
-      "temperature_ground_truth_c": 20.000131666881476,
-      "temperature_torch_c": 20.003438363933896,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.5800025777110705e-09
+      "deviation_3d_mm": 2.697015103950516,
+      "predicted_deviation_3d_mm": 2.619164728827283,
+      "residual_error_3d_mm": 0.3304391047604922,
+      "lateral_deformation_mm": 2.6299420704392755,
+      "vertical_deformation_mm": 0.5977417310768837,
+      "pinn_lateral_deformation_mm": 2.4653112050145864,
+      "pinn_vertical_deformation_mm": 0.8844572002999485,
+      "temperature_ground_truth_c": 20.00014246061602,
+      "temperature_torch_c": 20.003285771983272,
+      "temperature_pinn_c": 25.420883178710938,
+      "thermal_strain": 1.7095273922222986e-09
     },
     {
       "step": 49,
@@ -2054,35 +2054,35 @@
       ],
       "actual": [
         0.2474747474747475,
-        0.0026255506679902854,
-        0.015620343582115965
+        0.0026255506820466908,
+        0.01562034358477287
       ],
       "pinn_predicted": [
         0.2474747474747475,
-        4.5671873522223905e-05,
-        0.015608611269854009
+        0.002465224824845791,
+        0.015884717097505927
       ],
       "adaptive_corrected": [
         0.2474747474747475,
-        4.462690412765369e-05,
-        0.01560819077771157
+        0.002465285127982497,
+        0.015884544802829623
       ],
       "deviation_vector": [
         0.0,
-        0.0026255506679902854,
-        0.0006203435821159654
+        0.0026255506820466908,
+        0.0006203435847728714
       ],
-      "deviation_3d_mm": 2.6978403344261688,
-      "predicted_deviation_3d_mm": 0.6103225358974872,
-      "residual_error_3d_mm": 2.5809523756795176,
-      "lateral_deformation_mm": 2.6255506679902854,
-      "vertical_deformation_mm": 0.6203435821159654,
-      "pinn_lateral_deformation_mm": 0.045671873522223905,
-      "pinn_vertical_deformation_mm": 0.6086112698540092,
-      "temperature_ground_truth_c": 20.00014275892384,
-      "temperature_torch_c": 20.003438363934496,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.7131070860756382e-09
+      "deviation_3d_mm": 2.6978403487168583,
+      "predicted_deviation_3d_mm": 2.61917120090598,
+      "residual_error_3d_mm": 0.3090102448822276,
+      "lateral_deformation_mm": 2.6255506820466907,
+      "vertical_deformation_mm": 0.6203435847728713,
+      "pinn_lateral_deformation_mm": 2.465224824845791,
+      "pinn_vertical_deformation_mm": 0.8847170975059271,
+      "temperature_ground_truth_c": 20.000154228141046,
+      "temperature_torch_c": 20.003285771983897,
+      "temperature_pinn_c": 25.419902801513672,
+      "thermal_strain": 1.850737692549842e-09
     },
     {
       "step": 50,
@@ -2095,35 +2095,35 @@
       ],
       "actual": [
         0.25252525252525254,
-        0.002625550680305342,
-        0.015643317490121645
+        0.0026255506953309963,
+        0.01564331749306694
       ],
       "pinn_predicted": [
         0.25252525252525254,
-        4.724781683762558e-05,
-        0.015609245675150304
+        0.002465146128088236,
+        0.015884978857357054
       ],
       "adaptive_corrected": [
         0.25252525252525254,
-        4.6199453208828345e-05,
-        0.015608823727816343
+        0.002465201774612069,
+        0.01588480522390455
       ],
       "deviation_vector": [
         0.0,
-        0.002625550680305342,
-        0.0006433174901216455
+        0.0026255506953309963,
+        0.0006433174930669389
       ],
-      "deviation_3d_mm": 2.703215449783509,
-      "predicted_deviation_3d_mm": 0.6110749944853519,
-      "residual_error_3d_mm": 2.579581859984727,
-      "lateral_deformation_mm": 2.625550680305342,
-      "vertical_deformation_mm": 0.6433174901216455,
-      "pinn_lateral_deformation_mm": 0.04724781683762558,
-      "pinn_vertical_deformation_mm": 0.609245675150305,
-      "temperature_ground_truth_c": 20.00015478539209,
-      "temperature_torch_c": 20.003438363934837,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.8574247050935355e-09
+      "deviation_3d_mm": 2.703215465078396,
+      "predicted_deviation_3d_mm": 2.619185562497896,
+      "residual_error_3d_mm": 0.2898760088741794,
+      "lateral_deformation_mm": 2.6255506953309964,
+      "vertical_deformation_mm": 0.6433174930669389,
+      "pinn_lateral_deformation_mm": 2.465146128088236,
+      "pinn_vertical_deformation_mm": 0.884978857357055,
+      "temperature_ground_truth_c": 20.000166967683523,
+      "temperature_torch_c": 20.003285771984256,
+      "temperature_pinn_c": 25.419015884399414,
+      "thermal_strain": 2.003612202273075e-09
     },
     {
       "step": 51,
@@ -2136,35 +2136,35 @@
       ],
       "actual": [
         0.2575757575757576,
-        0.0026299420943611076,
-        0.015666661952350867
+        0.0026299421104427133,
+        0.015666661955612077
       ],
       "pinn_predicted": [
         0.2575757575757576,
-        4.882957728113979e-05,
-        0.015609882117714732
+        0.0024650723207741976,
+        0.015885242829099297
       ],
       "adaptive_corrected": [
         0.2575757575757576,
-        4.7777528379810974e-05,
-        0.015609458773396909
+        0.0024651242420077324,
+        0.01588506785687059
       ],
       "deviation_vector": [
         0.0,
-        0.0026299420943611076,
-        0.0006666619523508673
+        0.0026299421104427133,
+        0.000666661955612078
       ],
-      "deviation_3d_mm": 2.713122477590121,
-      "predicted_deviation_3d_mm": 0.6118337397738557,
-      "residual_error_3d_mm": 2.5827981046709434,
-      "lateral_deformation_mm": 2.6299420943611076,
-      "vertical_deformation_mm": 0.6666619523508672,
-      "pinn_lateral_deformation_mm": 0.04882957728113979,
-      "pinn_vertical_deformation_mm": 0.6098821177147329,
-      "temperature_ground_truth_c": 20.000167825006084,
-      "temperature_torch_c": 20.003438363935032,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.0139000730097222e-09
+      "deviation_3d_mm": 2.7131224939800256,
+      "predicted_deviation_3d_mm": 2.6192053018270287,
+      "residual_error_3d_mm": 0.27361664324378054,
+      "lateral_deformation_mm": 2.6299421104427134,
+      "vertical_deformation_mm": 0.666661955612078,
+      "pinn_lateral_deformation_mm": 2.4650723207741976,
+      "pinn_vertical_deformation_mm": 0.8852428290992975,
+      "temperature_ground_truth_c": 20.000180759534718,
+      "temperature_torch_c": 20.003285771984466,
+      "temperature_pinn_c": 25.418224334716797,
+      "thermal_strain": 2.169114416616935e-09
     },
     {
       "step": 52,
@@ -2177,35 +2177,35 @@
       ],
       "actual": [
         0.26262626262626265,
-        0.0026386567775242985,
-        0.015690375504048445
+        0.0026386567947568338,
+        0.015690375507655407
       ],
       "pinn_predicted": [
         0.26262626262626265,
-        5.0416365411365405e-05,
-        0.015610520539339631
+        0.002465005498379469,
+        0.015885508896317332
       ],
       "adaptive_corrected": [
         0.26262626262626265,
-        4.9360831326339394e-05,
-        0.015610095856245607
+        0.0024650529958307743,
+        0.015885332527104765
       ],
       "deviation_vector": [
         0.0,
-        0.0026386567775242985,
-        0.0006903755040484454
+        0.0026386567947568338,
+        0.0006903755076554073
       ],
-      "deviation_3d_mm": 2.7274764758224883,
-      "predicted_deviation_3d_mm": 0.6125986768324326,
-      "residual_error_3d_mm": 2.5905401596671944,
-      "lateral_deformation_mm": 2.6386567775242984,
-      "vertical_deformation_mm": 0.6903755040484454,
-      "pinn_lateral_deformation_mm": 0.050416365411365405,
-      "pinn_vertical_deformation_mm": 0.6105205393396318,
-      "temperature_ground_truth_c": 20.000181963117022,
-      "temperature_torch_c": 20.003438363935143,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.183557404265457e-09
+      "deviation_3d_mm": 2.7274764934068396,
+      "predicted_deviation_3d_mm": 2.6192323517584604,
+      "residual_error_3d_mm": 0.26104888131178994,
+      "lateral_deformation_mm": 2.638656794756834,
+      "vertical_deformation_mm": 0.6903755076554073,
+      "pinn_lateral_deformation_mm": 2.465005498379469,
+      "pinn_vertical_deformation_mm": 0.885508896317333,
+      "temperature_ground_truth_c": 20.000195690617875,
+      "temperature_torch_c": 20.00328577198459,
+      "temperature_pinn_c": 25.41752815246582,
+      "thermal_strain": 2.3482874145059897e-09
     },
     {
       "step": 53,
@@ -2218,35 +2218,35 @@
       ],
       "actual": [
         0.2676767676767677,
-        0.002651559109966731,
-        0.01571445671453581
+        0.0026515591284536513,
+        0.01571445671852082
       ],
       "pinn_predicted": [
         0.2676767676767677,
-        5.200862869969569e-05,
-        0.015611160648986697
+        0.002464944263920188,
+        0.015885777350049465
       ],
       "adaptive_corrected": [
         0.2676767676767677,
-        5.0949511205544695e-05,
-        0.015610734743531793
+        0.0024649878032505512,
+        0.015885599467437714
       ],
       "deviation_vector": [
         0.0,
-        0.002651559109966731,
-        0.0007144567145358112
+        0.0026515591284536513,
+        0.0007144567185208214
       ],
-      "deviation_3d_mm": 2.746127111149968,
-      "predicted_deviation_3d_mm": 0.6133695756467414,
-      "residual_error_3d_mm": 2.602677185599047,
-      "lateral_deformation_mm": 2.651559109966731,
-      "vertical_deformation_mm": 0.7144567145358112,
-      "pinn_lateral_deformation_mm": 0.05200862869969569,
-      "pinn_vertical_deformation_mm": 0.6111606489866972,
-      "temperature_ground_truth_c": 20.00019729226619,
-      "temperature_torch_c": 20.003438363935203,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.3675071942790284e-09
+      "deviation_3d_mm": 2.7461271300370327,
+      "predicted_deviation_3d_mm": 2.619265495915542,
+      "residual_error_3d_mm": 0.2531772104571649,
+      "lateral_deformation_mm": 2.6515591284536515,
+      "vertical_deformation_mm": 0.7144567185208215,
+      "pinn_lateral_deformation_mm": 2.464944263920188,
+      "pinn_vertical_deformation_mm": 0.8857773500494659,
+      "temperature_ground_truth_c": 20.000211855036092,
+      "temperature_torch_c": 20.003285771984658,
+      "temperature_pinn_c": 25.41693115234375,
+      "thermal_strain": 2.5422604331026833e-09
     },
     {
       "step": 54,
@@ -2259,35 +2259,35 @@
       ],
       "actual": [
         0.27272727272727276,
-        0.0026684472699516223,
-        0.01573890418578608
+        0.00266844728980495,
+        0.015738904190184054
       ],
       "pinn_predicted": [
         0.27272727272727276,
-        5.360591967473738e-05,
-        0.015611802795901894
+        0.0024648893158882856,
+        0.015886047957465052
       ],
       "adaptive_corrected": [
         0.27272727272727276,
-        5.254335701465607e-05,
-        0.01561137560987845
+        0.002464928664267063,
+        0.015885868561454117
       ],
       "deviation_vector": [
         0.0,
-        0.0026684472699516223,
-        0.0007389041857860795
+        0.00266844728980495,
+        0.0007389041901840546
       ],
-      "deviation_3d_mm": 2.7688608177885095,
-      "predicted_deviation_3d_mm": 0.6141467704853211,
-      "residual_error_3d_mm": 2.61901065660145,
-      "lateral_deformation_mm": 2.6684472699516224,
-      "vertical_deformation_mm": 0.7389041857860795,
-      "pinn_lateral_deformation_mm": 0.05360591967473738,
-      "pinn_vertical_deformation_mm": 0.6118027959018946,
-      "temperature_ground_truth_c": 20.000213912790684,
-      "temperature_torch_c": 20.00343836393524,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.5669534882126754e-09
+      "deviation_3d_mm": 2.768860838095504,
+      "predicted_deviation_3d_mm": 2.6193053129614756,
+      "residual_error_3d_mm": 0.2510345740403809,
+      "lateral_deformation_mm": 2.66844728980495,
+      "vertical_deformation_mm": 0.7389041901840545,
+      "pinn_lateral_deformation_mm": 2.4648893158882856,
+      "pinn_vertical_deformation_mm": 0.8860479574650526,
+      "temperature_ground_truth_c": 20.00022935466545,
+      "temperature_torch_c": 20.0032857719847,
+      "temperature_pinn_c": 25.416433334350586,
+      "thermal_strain": 2.752255985399188e-09
     },
     {
       "step": 55,
@@ -2300,35 +2300,35 @@
       ],
       "actual": [
         0.2777777777777778,
-        0.0026890551471279913,
-        0.015763716551084262
+        0.0026890551684682763,
+        0.015763716555932932
       ],
       "pinn_predicted": [
         0.2777777777777778,
-        5.5208653066074476e-05,
-        0.01561244610697031
+        0.0024648415856063366,
+        0.015886320427525788
       ],
       "adaptive_corrected": [
         0.2777777777777778,
-        5.414253973867744e-05,
-        0.01561201793141663
+        0.0024648765102028847,
+        0.01588613969273865
       ],
       "deviation_vector": [
         0.0,
-        0.0026890551471279913,
-        0.0007637165510842626
+        0.0026890551684682763,
+        0.0007637165559329327
       ],
-      "deviation_3d_mm": 2.7954034690354783,
-      "predicted_deviation_3d_mm": 0.6149294506823192,
-      "residual_error_3d_mm": 2.639275832456361,
-      "lateral_deformation_mm": 2.6890551471279913,
-      "vertical_deformation_mm": 0.7637165510842626,
-      "pinn_lateral_deformation_mm": 0.055208653066074476,
-      "pinn_vertical_deformation_mm": 0.6124461069703102,
-      "temperature_ground_truth_c": 20.000231933480265,
-      "temperature_torch_c": 20.003438363935256,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.783201763179477e-09
+      "deviation_3d_mm": 2.7954034908885714,
+      "predicted_deviation_3d_mm": 2.619352580769503,
+      "residual_error_3d_mm": 0.2554280627633212,
+      "lateral_deformation_mm": 2.6890551684682764,
+      "vertical_deformation_mm": 0.7637165559329328,
+      "pinn_lateral_deformation_mm": 2.4648415856063366,
+      "pinn_vertical_deformation_mm": 0.8863204275257885,
+      "temperature_ground_truth_c": 20.00024829979709,
+      "temperature_torch_c": 20.00328577198472,
+      "temperature_pinn_c": 25.416040420532227,
+      "thermal_strain": 2.9795975650728226e-09
     },
     {
       "step": 56,
@@ -2341,35 +2341,35 @@
       ],
       "actual": [
         0.2828282828282829,
-        0.002713054866419883,
-        0.015788892473766178
+        0.0027130548893760133,
+        0.01578889247910626
       ],
       "pinn_predicted": [
         0.2828282828282829,
-        5.681697075488046e-05,
-        0.015613091106060892
+        0.0024647999089211226,
+        0.015886594993062317
       ],
       "adaptive_corrected": [
         0.2828282828282829,
-        5.57472012587823e-05,
-        0.015612661882769316
+        0.002464830642566085,
+        0.01588641291949898
       ],
       "deviation_vector": [
         0.0,
-        0.002713054866419883,
-        0.0007888924737661784
+        0.0027130548893760133,
+        0.000788892479106261
       ],
-      "deviation_3d_mm": 2.825423515752909,
-      "predicted_deviation_3d_mm": 0.6157181761948637,
-      "residual_error_3d_mm": 2.663144992021096,
-      "lateral_deformation_mm": 2.7130548664198826,
-      "vertical_deformation_mm": 0.7888924737661784,
-      "pinn_lateral_deformation_mm": 0.05681697075488046,
-      "pinn_vertical_deformation_mm": 0.6130911060608923,
-      "temperature_ground_truth_c": 20.00025147228936,
-      "temperature_torch_c": 20.003438363935267,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.0176674723207955e-09
+      "deviation_3d_mm": 2.8254235392870775,
+      "predicted_deviation_3d_mm": 2.6194062824885997,
+      "residual_error_3d_mm": 0.26669366883888734,
+      "lateral_deformation_mm": 2.7130548893760134,
+      "vertical_deformation_mm": 0.788892479106261,
+      "pinn_lateral_deformation_mm": 2.4647999089211226,
+      "pinn_vertical_deformation_mm": 0.8865949930623174,
+      "temperature_ground_truth_c": 20.000268809832374,
+      "temperature_torch_c": 20.003285771984736,
+      "temperature_pinn_c": 25.415748596191406,
+      "thermal_strain": 3.225717988485144e-09
     },
     {
       "step": 57,
@@ -2382,35 +2382,35 @@
       ],
       "actual": [
         0.2878787878787879,
-        0.0027400598995388813,
-        0.015814430646030025
+        0.0027400599242477256,
+        0.015814430651905412
       ],
       "pinn_predicted": [
         0.2878787878787879,
-        5.843069448019378e-05,
-        0.015613737443927675
+        0.002464764053002,
+        0.015886872876435518
       ],
       "adaptive_corrected": [
         0.2878787878787879,
-        5.735729791922495e-05,
-        0.015613307231105863
+        0.00246479082852602,
+        0.01588668894022703
       ],
       "deviation_vector": [
         0.0,
-        0.0027400598995388813,
-        0.000814430646030026
+        0.0027400599242477256,
+        0.000814430651905413
       ],
-      "deviation_3d_mm": 2.858535556933639,
-      "predicted_deviation_3d_mm": 0.6165126082541332,
-      "residual_error_3d_mm": 2.6902311939250927,
-      "lateral_deformation_mm": 2.740059899538881,
-      "vertical_deformation_mm": 0.814430646030026,
-      "pinn_lateral_deformation_mm": 0.05843069448019378,
-      "pinn_vertical_deformation_mm": 0.6137374439276755,
-      "temperature_ground_truth_c": 20.000272657109267,
-      "temperature_torch_c": 20.00343836393527,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.271885311207257e-09
+      "deviation_3d_mm": 2.8585355822923613,
+      "predicted_deviation_3d_mm": 2.619466612867561,
+      "residual_error_3d_mm": 0.2845950373611875,
+      "lateral_deformation_mm": 2.7400599242477255,
+      "vertical_deformation_mm": 0.814430651905413,
+      "pinn_lateral_deformation_mm": 2.464764053002,
+      "pinn_vertical_deformation_mm": 0.8868728764355183,
+      "temperature_ground_truth_c": 20.000291014035383,
+      "temperature_torch_c": 20.003285771984743,
+      "temperature_pinn_c": 25.415565490722656,
+      "thermal_strain": 3.4921684246000953e-09
     },
     {
       "step": 58,
@@ -2423,35 +2423,35 @@
       ],
       "actual": [
         0.29292929292929293,
-        0.0027696287357983334,
-        0.01584032978781529
+        0.002769628762404184,
+        0.015840329794273248
       ],
       "pinn_predicted": [
         0.29292929292929293,
-        6.004951865179464e-05,
-        0.015614385062362998
+        0.0024647351820021868,
+        0.015887152506038546
       ],
       "adaptive_corrected": [
         0.29292929292929293,
-        5.897263326914981e-05,
-        0.015613953976426273
+        0.0024647575337439775,
+        0.015886967114638537
       ],
       "deviation_vector": [
         0.0,
-        0.0027696287357983334,
-        0.0008403297878152895
+        0.002769628762404184,
+        0.0008403297942732486
       ],
-      "deviation_3d_mm": 2.8943043182169985,
-      "predicted_deviation_3d_mm": 0.6173126837714401,
-      "residual_error_3d_mm": 2.7200923723581045,
-      "lateral_deformation_mm": 2.7696287357983334,
-      "vertical_deformation_mm": 0.8403297878152894,
-      "pinn_lateral_deformation_mm": 0.06004951865179464,
-      "pinn_vertical_deformation_mm": 0.6143850623629987,
-      "temperature_ground_truth_c": 20.000295626605176,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.5475192621134967e-09
+      "deviation_3d_mm": 2.894304345551769,
+      "predicted_deviation_3d_mm": 2.6195341353702237,
+      "residual_error_3d_mm": 0.30841774546163614,
+      "lateral_deformation_mm": 2.769628762404184,
+      "vertical_deformation_mm": 0.8403297942732486,
+      "pinn_lateral_deformation_mm": 2.4647351820021868,
+      "pinn_vertical_deformation_mm": 0.8871525060385466,
+      "temperature_ground_truth_c": 20.00031505234765,
+      "temperature_torch_c": 20.003285771984746,
+      "temperature_pinn_c": 25.415489196777344,
+      "thermal_strain": 3.780628171782041e-09
     },
     {
       "step": 59,
@@ -2464,35 +2464,35 @@
       ],
       "actual": [
         0.297979797979798,
-        0.0028012690788142,
-        0.015866588645744046
+        0.002801269107468011,
+        0.015866588652835422
       ],
       "pinn_predicted": [
         0.297979797979798,
-        6.167407991597429e-05,
-        0.015615033670328557
+        0.0024647139944136143,
+        0.015887433416210114
       ],
       "adaptive_corrected": [
         0.297979797979798,
-        6.0593505622819066e-05,
-        0.015614601769484579
+        0.002464731689542532,
+        0.015887246918864548
       ],
       "deviation_vector": [
         0.0,
-        0.0028012690788142,
-        0.0008665886457440465
+        0.002801269107468011,
+        0.0008665886528354226
       ],
-      "deviation_3d_mm": 2.9322490229946463,
-      "predicted_deviation_3d_mm": 0.618118198867578,
-      "residual_error_3d_mm": 2.7522354520089496,
-      "lateral_deformation_mm": 2.8012690788142,
-      "vertical_deformation_mm": 0.8665886457440465,
-      "pinn_lateral_deformation_mm": 0.06167407991597429,
-      "pinn_vertical_deformation_mm": 0.6150336703285575,
-      "temperature_ground_truth_c": 20.000320531123876,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.8463734865104015e-09
+      "deviation_3d_mm": 2.932249052464292,
+      "predicted_deviation_3d_mm": 2.6196093492092802,
+      "residual_error_3d_mm": 0.33717087302920845,
+      "lateral_deformation_mm": 2.801269107468011,
+      "vertical_deformation_mm": 0.8665886528354226,
+      "pinn_lateral_deformation_mm": 2.4647139944136143,
+      "pinn_vertical_deformation_mm": 0.887433416210115,
+      "temperature_ground_truth_c": 20.00034107627011,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.41551971435547,
+      "thermal_strain": 4.09291524132982e-09
     },
     {
       "step": 60,
@@ -2505,35 +2505,35 @@
       ],
       "actual": [
         0.30303030303030304,
-        0.002834442530886845,
-        0.015893205992120275
+        0.0028344425617452293,
+        0.015893205999899695
       ],
       "pinn_predicted": [
         0.30303030303030304,
-        6.330389442155138e-05,
-        0.015615683326032012
+        0.0024646976962685585,
+        0.01588771805167198
       ],
       "adaptive_corrected": [
         0.30303030303030304,
-        6.221974035724998e-05,
-        0.015615250726696103
+        0.002464711433276534,
+        0.015887529575265943
       ],
       "deviation_vector": [
         0.0,
-        0.002834442530886845,
-        0.0008932059921202759
+        0.0028344425617452293,
+        0.0008932059998996954
       ],
-      "deviation_3d_mm": 2.971848146399777,
-      "predicted_deviation_3d_mm": 0.6189291890053147,
-      "residual_error_3d_mm": 2.7861224542199707,
-      "lateral_deformation_mm": 2.834442530886845,
-      "vertical_deformation_mm": 0.893205992120276,
-      "pinn_lateral_deformation_mm": 0.06330389442155138,
-      "pinn_vertical_deformation_mm": 0.6156833260320127,
-      "temperature_ground_truth_c": 20.000347533677818,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.170404133816419e-09
+      "deviation_3d_mm": 2.97184817816955,
+      "predicted_deviation_3d_mm": 2.6196904537093384,
+      "residual_error_3d_mm": 0.36977470053447065,
+      "lateral_deformation_mm": 2.834442561745229,
+      "vertical_deformation_mm": 0.8932059998996954,
+      "pinn_lateral_deformation_mm": 2.4646976962685585,
+      "pinn_vertical_deformation_mm": 0.8877180516719818,
+      "temperature_ground_truth_c": 20.000369249817965,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.415658950805664,
+      "thermal_strain": 4.430997815575211e-09
     },
     {
       "step": 61,
@@ -2546,35 +2546,35 @@
       ],
       "actual": [
         0.3080808080808081,
-        0.0028685697224135453,
-        0.015920180623983
+        0.00286856975563752,
+        0.01592018063250908
       ],
       "pinn_predicted": [
         0.3080808080808081,
-        6.493955879705027e-05,
-        0.015616333913058042
+        0.0024646895471960306,
+        0.015888005131855606
       ],
       "adaptive_corrected": [
         0.3080808080808081,
-        6.385163578670472e-05,
-        0.015615900673437863
+        0.0024646983947604895,
+        0.015887814967427402
       ],
       "deviation_vector": [
         0.0,
-        0.0028685697224135453,
-        0.0009201806239830003
+        0.00286856975563752,
+        0.0009201806325090794
       ],
-      "deviation_3d_mm": 3.0125445445837755,
-      "predicted_deviation_3d_mm": 0.6197456241734944,
-      "residual_error_3d_mm": 2.8211752575399274,
-      "lateral_deformation_mm": 2.8685697224135454,
-      "vertical_deformation_mm": 0.9201806239830003,
-      "pinn_lateral_deformation_mm": 0.06493955879705027,
-      "pinn_vertical_deformation_mm": 0.6163339130580425,
-      "temperature_ground_truth_c": 20.00037681101213,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.521732145576607e-09
+      "deviation_3d_mm": 3.012544578824206,
+      "predicted_deviation_3d_mm": 2.6197800820410992,
+      "residual_error_3d_mm": 0.40516615408106826,
+      "lateral_deformation_mm": 2.86856975563752,
+      "vertical_deformation_mm": 0.9201806325090794,
+      "pinn_lateral_deformation_mm": 2.4646895471960306,
+      "pinn_vertical_deformation_mm": 0.888005131855607,
+      "temperature_ground_truth_c": 20.00039975055436,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.415910720825195,
+      "thermal_strain": 4.7970066523390645e-09
     },
     {
       "step": 62,
@@ -2587,35 +2587,35 @@
       ],
       "actual": [
         0.31313131313131315,
-        0.0029030358396235478,
-        0.015947511362209635
+        0.002903035875377007,
+        0.015947511371545188
       ],
       "pinn_predicted": [
         0.31313131313131315,
-        6.658043275820091e-05,
-        0.015616985373198985
+        0.002464689314365387,
+        0.01588829465676099
       ],
       "adaptive_corrected": [
         0.31313131313131315,
-        6.548891542479396e-05,
-        0.015616551493294537
+        0.0024646930396556854,
+        0.01588810280431062
       ],
       "deviation_vector": [
         0.0,
-        0.0029030358396235478,
-        0.0009475113622096354
+        0.002903035875377007,
+        0.0009475113715451886
       ],
-      "deviation_3d_mm": 3.053750950495989,
-      "predicted_deviation_3d_mm": 0.6205674054990009,
-      "residual_error_3d_mm": 2.8567826276883768,
-      "lateral_deformation_mm": 2.9030358396235476,
-      "vertical_deformation_mm": 0.9475113622096354,
-      "pinn_lateral_deformation_mm": 0.06658043275820091,
-      "pinn_vertical_deformation_mm": 0.616985373198986,
-      "temperature_ground_truth_c": 20.000408554761503,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.902657138032396e-09
+      "deviation_3d_mm": 3.0537509873814845,
+      "predicted_deviation_3d_mm": 2.6198780150184566,
+      "residual_error_3d_mm": 0.44235033569454174,
+      "lateral_deformation_mm": 2.903035875377007,
+      "vertical_deformation_mm": 0.9475113715451886,
+      "pinn_lateral_deformation_mm": 2.464689314365387,
+      "pinn_vertical_deformation_mm": 0.8882946567609906,
+      "temperature_ground_truth_c": 20.00043277070951,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.416282653808594,
+      "thermal_strain": 5.193248514103743e-09
     },
     {
       "step": 63,
@@ -2628,35 +2628,35 @@
       ],
       "actual": [
         0.31818181818181823,
-        0.0029371965002927447,
-        0.015975197050666065
+        0.00293719653874064,
+        0.015975197060878327
       ],
       "pinn_predicted": [
         0.31818181818181823,
-        6.82267127558589e-05,
-        0.015617637299001216
+        0.002464694669470191,
+        0.015888586626388132
       ],
       "adaptive_corrected": [
         0.31818181818181823,
-        6.713159382343292e-05,
-        0.01561720295343548
+        0.00246469397097826,
+        0.015888393144123256
       ],
       "deviation_vector": [
         0.0,
-        0.0029371965002927447,
-        0.0009751970506660657
+        0.00293719653874064,
+        0.0009751970608783272
       ],
-      "deviation_3d_mm": 3.0948558236143637,
-      "predicted_deviation_3d_mm": 0.621394172366453,
-      "residual_error_3d_mm": 2.892305713613041,
-      "lateral_deformation_mm": 2.9371965002927447,
-      "vertical_deformation_mm": 0.9751970506660657,
-      "pinn_lateral_deformation_mm": 0.0682267127558589,
-      "pinn_vertical_deformation_mm": 0.6176372990012169,
-      "temperature_ground_truth_c": 20.000442972704537,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 5.315672454443643e-09
+      "deviation_3d_mm": 3.0948558633215417,
+      "predicted_deviation_3d_mm": 2.619982062211613,
+      "residual_error_3d_mm": 0.48040982140883,
+      "lateral_deformation_mm": 2.9371965387406402,
+      "vertical_deformation_mm": 0.9751970608783272,
+      "pinn_lateral_deformation_mm": 2.464694669470191,
+      "pinn_vertical_deformation_mm": 0.8885866263881326,
+      "temperature_ground_truth_c": 20.000468518392182,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.416763305664062,
+      "thermal_strain": 5.622220706186454e-09
     },
     {
       "step": 64,
@@ -2669,35 +2669,35 @@
       ],
       "actual": [
         0.32323232323232326,
-        0.0029703839239164915,
-        0.016003236555400396
+        0.002970383965222712,
+        0.01600323656656122
       ],
       "pinn_predicted": [
         0.32323232323232326,
-        6.98785443091765e-05,
-        0.015618289748672395
+        0.0024647072423249483,
+        0.015888879876583814
       ],
       "adaptive_corrected": [
         0.32323232323232326,
-        6.87797655700706e-05,
-        0.015617855053860694
+        0.0024647018872201443,
+        0.01588868523016572
       ],
       "deviation_vector": [
         0.0,
-        0.0029703839239164915,
-        0.001003236555400397
+        0.002970383965222712,
+        0.0010032365665612192
       ],
-      "deviation_3d_mm": 3.135229535704394,
-      "predicted_deviation_3d_mm": 0.6222260234578301,
-      "residual_error_3d_mm": 2.927084828538838,
-      "lateral_deformation_mm": 2.9703839239164918,
-      "vertical_deformation_mm": 1.003236555400397,
-      "pinn_lateral_deformation_mm": 0.0698785443091765,
-      "pinn_vertical_deformation_mm": 0.618289748672396,
-      "temperature_ground_truth_c": 20.000480290123754,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 5.76348148504735e-09
+      "deviation_3d_mm": 3.135229578410127,
+      "predicted_deviation_3d_mm": 2.6200933619557736,
+      "residual_error_3d_mm": 0.518494332353778,
+      "lateral_deformation_mm": 2.970383965222712,
+      "vertical_deformation_mm": 1.003236566561219,
+      "pinn_lateral_deformation_mm": 2.4647072423249483,
+      "pinn_vertical_deformation_mm": 0.8888798765838146,
+      "temperature_ground_truth_c": 20.00050721890134,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.417362213134766,
+      "thermal_strain": 6.0866268160850724e-09
     },
     {
       "step": 65,
@@ -2710,35 +2710,35 @@
       ],
       "actual": [
         0.3282828282828283,
-        0.0030019133401255668,
-        0.016031628763877464
+        0.003001913384450504,
+        0.016031628776063525
       ],
       "pinn_predicted": [
         0.3282828282828283,
-        7.153566548367962e-05,
-        0.015618942722212523
+        0.002464727498590946,
+        0.015889177666977047
       ],
       "adaptive_corrected": [
         0.3282828282828283,
-        7.043330697342753e-05,
-        0.015618507678154855
+        0.0024647172540426254,
+        0.015888980692252516
       ],
       "deviation_vector": [
         0.0,
-        0.0030019133401255668,
-        0.0010316287638774645
+        0.003001913384450504,
+        0.0010316287760635257
       ],
-      "deviation_3d_mm": 3.174230868743353,
-      "predicted_deviation_3d_mm": 0.6230629541354883,
-      "residual_error_3d_mm": 2.960446624453529,
-      "lateral_deformation_mm": 3.001913340125567,
-      "vertical_deformation_mm": 1.0316287638774644,
-      "pinn_lateral_deformation_mm": 0.07153566548367962,
-      "pinn_vertical_deformation_mm": 0.6189427222125232,
-      "temperature_ground_truth_c": 20.00052075128017,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 6.2490153620444745e-09
+      "deviation_3d_mm": 3.1742309146225343,
+      "predicted_deviation_3d_mm": 2.6202134580528225,
+      "residual_error_3d_mm": 0.5558130606059479,
+      "lateral_deformation_mm": 3.001913384450504,
+      "vertical_deformation_mm": 1.0316287760635257,
+      "pinn_lateral_deformation_mm": 2.464727498590946,
+      "pinn_vertical_deformation_mm": 0.8891776669770479,
+      "temperature_ground_truth_c": 20.00054911614606,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.41808319091797,
+      "thermal_strain": 6.5893937527334854e-09
     },
     {
       "step": 66,
@@ -2751,35 +2751,35 @@
       ],
       "actual": [
         0.33333333333333337,
-        0.0030310895769461795,
-        0.016060372584251484
+        0.0030310896244439686,
+        0.016060372597544486
       ],
       "pinn_predicted": [
         0.33333333333333337,
-        7.319811265915632e-05,
-        0.015619595928583294
+        0.0024647547397762537,
+        0.015889477843884378
       ],
       "adaptive_corrected": [
         0.33333333333333337,
-        7.20921962056309e-05,
-        0.015619160651694983
+        0.00246473983861506,
+        0.015889279006514698
       ],
       "deviation_vector": [
         0.0,
-        0.0030310895769461795,
-        0.0010603725842514844
+        0.0030310896244439686,
+        0.0010603725975444865
       ],
-      "deviation_3d_mm": 3.211213795576984,
-      "predicted_deviation_3d_mm": 0.6239047029906547,
-      "residual_error_3d_mm": 2.9917107929510283,
-      "lateral_deformation_mm": 3.0310895769461794,
-      "vertical_deformation_mm": 1.0603725842514844,
-      "pinn_lateral_deformation_mm": 0.07319811265915632,
-      "pinn_vertical_deformation_mm": 0.6195959285832942,
-      "temperature_ground_truth_c": 20.00056462101215,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 6.7754521457885634e-09
+      "deviation_3d_mm": 3.211213844799988,
+      "predicted_deviation_3d_mm": 2.620340962930342,
+      "residual_error_3d_mm": 0.5916291885969787,
+      "lateral_deformation_mm": 3.0310896244439687,
+      "vertical_deformation_mm": 1.0603725975444864,
+      "pinn_lateral_deformation_mm": 2.4647547397762537,
+      "pinn_vertical_deformation_mm": 0.8894778438843787,
+      "temperature_ground_truth_c": 20.00059447418276,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.418928146362305,
+      "thermal_strain": 7.1336901931005064e-09
     },
     {
       "step": 67,
@@ -2792,35 +2792,35 @@
       ],
       "actual": [
         0.3383838383838384,
-        0.0030572137688500392,
-        0.01608946694467446
+        0.0030572138196654805,
+        0.016089466959161313
       ],
       "pinn_predicted": [
         0.3383838383838384,
-        7.486652611987665e-05,
-        0.015620249309577047
+        0.0024647885002195835,
+        0.015889779650606214
       ],
       "adaptive_corrected": [
         0.3383838383838384,
-        7.37567970645614e-05,
-        0.015619813858065754
+        0.0024647691752761602,
+        0.015889579416252672
       ],
       "deviation_vector": [
         0.0,
-        0.0030572137688500392,
-        0.001089466944674461
+        0.0030572138196654805,
+        0.0010894669591613136
       ],
-      "deviation_3d_mm": 3.245534509442869,
-      "predicted_deviation_3d_mm": 0.6247513127349655,
-      "residual_error_3d_mm": 3.0201969346809916,
-      "lateral_deformation_mm": 3.057213768850039,
-      "vertical_deformation_mm": 1.089466944674461,
-      "pinn_lateral_deformation_mm": 0.07486652611987665,
-      "pinn_vertical_deformation_mm": 0.6202493095770478,
-      "temperature_ground_truth_c": 20.000612186468793,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 7.346237625512231e-09
+      "deviation_3d_mm": 3.2455345621727396,
+      "predicted_deviation_3d_mm": 2.620475181612606,
+      "residual_error_3d_mm": 0.6252564965481301,
+      "lateral_deformation_mm": 3.0572138196654803,
+      "vertical_deformation_mm": 1.0894669591613135,
+      "pinn_lateral_deformation_mm": 2.4647885002195835,
+      "pinn_vertical_deformation_mm": 0.889779650606215,
+      "temperature_ground_truth_c": 20.00064357887936,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.419891357421875,
+      "thermal_strain": 7.722946552306098e-09
     },
     {
       "step": 68,
@@ -2833,35 +2833,35 @@
       ],
       "actual": [
         0.3434343434343435,
-        0.0030795901234299326,
-        0.01611891079263808
+        0.0030795901776950914,
+        0.016118910808411057
       ],
       "pinn_predicted": [
         0.3434343434343435,
-        7.65400764066726e-05,
-        0.01562090263236314
+        0.002464831108227372,
+        0.015890084134880453
       ],
       "adaptive_corrected": [
         0.3434343434343435,
-        7.542676758021116e-05,
-        0.015620467122644185
+        0.002464806428179145,
+        0.015889882328920066
       ],
       "deviation_vector": [
         0.0,
-        0.0030795901234299326,
-        0.001118910792638081
+        0.0030795901776950914,
+        0.0011189108084110576
       ],
-      "deviation_3d_mm": 3.2765586657664416,
-      "predicted_deviation_3d_mm": 0.6256024793523572,
-      "residual_error_3d_mm": 3.0452329238971596,
-      "lateral_deformation_mm": 3.0795901234299325,
-      "vertical_deformation_mm": 1.118910792638081,
-      "pinn_lateral_deformation_mm": 0.0765400764066726,
-      "pinn_vertical_deformation_mm": 0.6209026323631406,
-      "temperature_ground_truth_c": 20.000663758989514,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 7.965107874170485e-09
+      "deviation_3d_mm": 3.276558722155788,
+      "predicted_deviation_3d_mm": 2.6206186596396015,
+      "residual_error_3d_mm": 0.6560587649645735,
+      "lateral_deformation_mm": 3.0795901776950916,
+      "vertical_deformation_mm": 1.1189108084110575,
+      "pinn_lateral_deformation_mm": 2.464831108227372,
+      "pinn_vertical_deformation_mm": 0.8900841348804533,
+      "temperature_ground_truth_c": 20.000696739716872,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.420978546142578,
+      "thermal_strain": 8.36087660246676e-09
     },
     {
       "step": 69,
@@ -2874,35 +2874,35 @@
       ],
       "actual": [
         0.3484848484848485,
-        0.003097532684979928,
-        0.01614870309434704
+        0.003097532742810429,
+        0.016148703111503945
       ],
       "pinn_predicted": [
         0.3484848484848485,
-        7.821920735295862e-05,
-        0.015621555838733911
+        0.002464880933985114,
+        0.01589039240265265
       ],
       "adaptive_corrected": [
         0.3484848484848485,
-        7.710223144385964e-05,
-        0.015621120329014956
+        0.00246485136449337,
+        0.01589018838480115
       ],
       "deviation_vector": [
         0.0,
-        0.003097532684979928,
-        0.0011487030943470415
+        0.003097532742810429,
+        0.0011487031115039459
       ],
-      "deviation_3d_mm": 3.3036687989992926,
-      "predicted_deviation_3d_mm": 0.6264582229192472,
-      "residual_error_3d_mm": 3.0661610686530394,
-      "lateral_deformation_mm": 3.097532684979928,
-      "vertical_deformation_mm": 1.1487030943470415,
-      "pinn_lateral_deformation_mm": 0.07821920735295862,
-      "pinn_vertical_deformation_mm": 0.6215558387339115,
-      "temperature_ground_truth_c": 20.000719676141525,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 8.636113698301529e-09
+      "deviation_3d_mm": 3.303668859186941,
+      "predicted_deviation_3d_mm": 2.620770239724362,
+      "residual_error_3d_mm": 0.683458550602299,
+      "lateral_deformation_mm": 3.097532742810429,
+      "vertical_deformation_mm": 1.1487031115039459,
+      "pinn_lateral_deformation_mm": 2.464880933985114,
+      "pinn_vertical_deformation_mm": 0.8903924026526511,
+      "temperature_ground_truth_c": 20.00075429173944,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.422195434570312,
+      "thermal_strain": 9.051500873283658e-09
     },
     {
       "step": 70,
@@ -2915,35 +2915,35 @@
       ],
       "actual": [
         0.3535353535353536,
-        0.0031103720332624867,
-        0.016178842834121968
+        0.0031103720947535133,
+        0.01617884285276624
       ],
       "pinn_predicted": [
         0.3535353535353536,
-        7.990341691765934e-05,
-        0.015622208986897021
+        0.002464938210323453,
+        0.015890703755430877
       ],
       "adaptive_corrected": [
         0.3535353535353536,
-        7.878294854890555e-05,
-        0.015621773535385727
+        0.0024649035185575485,
+        0.015890497642103582
       ],
       "deviation_vector": [
         0.0,
-        0.0031103720332624867,
-        0.0011788428341219688
+        0.0031103720947535133,
+        0.001178842852766239
       ],
-      "deviation_3d_mm": 3.3262718789753385,
-      "predicted_deviation_3d_mm": 0.6273185629411385,
-      "residual_error_3d_mm": 3.082346278754062,
-      "lateral_deformation_mm": 3.1103720332624865,
-      "vertical_deformation_mm": 1.1788428341219688,
-      "pinn_lateral_deformation_mm": 0.07990341691765934,
-      "pinn_vertical_deformation_mm": 0.6222089868970215,
-      "temperature_ground_truth_c": 20.00078030392862,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 9.363647143459276e-09
+      "deviation_3d_mm": 3.3262719430827365,
+      "predicted_deviation_3d_mm": 2.620929903803468,
+      "residual_error_3d_mm": 0.706945997490995,
+      "lateral_deformation_mm": 3.1103720947535134,
+      "vertical_deformation_mm": 1.178842852766239,
+      "pinn_lateral_deformation_mm": 2.464938210323453,
+      "pinn_vertical_deformation_mm": 0.8907037554308772,
+      "temperature_ground_truth_c": 20.000816597664596,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.423545837402344,
+      "thermal_strain": 9.799171975146238e-09
     },
     {
       "step": 71,
@@ -2956,35 +2956,35 @@
       ],
       "actual": [
         0.3585858585858586,
-        0.0031174618563072644,
-        0.016209329013830105
+        0.0031174619215292936,
+        0.016209329034070904
       ],
       "pinn_predicted": [
         0.3585858585858586,
-        8.159327990142629e-05,
-        0.015622861785814166
+        0.0024650031700730324,
+        0.01589101679623127
       ],
       "adaptive_corrected": [
         0.3585858585858586,
-        8.046915172599256e-05,
-        0.015622426508925855
+        0.0024649633560329676,
+        0.015890809227712452
       ],
       "deviation_vector": [
         0.0,
-        0.0031174618563072644,
-        0.0012093290138301058
+        0.0031174619215292936,
+        0.0012093290340709044
       ],
-      "deviation_3d_mm": 3.343806975473021,
-      "predicted_deviation_3d_mm": 0.6281833072859263,
-      "residual_error_3d_mm": 3.09318270361496,
-      "lateral_deformation_mm": 3.1174618563072642,
-      "vertical_deformation_mm": 1.2093290138301058,
-      "pinn_lateral_deformation_mm": 0.08159327990142629,
-      "pinn_vertical_deformation_mm": 0.6228617858141661,
-      "temperature_ground_truth_c": 20.000846039183912,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.0152470206946873e-08
+      "deviation_3d_mm": 3.34380704360045,
+      "predicted_deviation_3d_mm": 2.621097396060729,
+      "residual_error_3d_mm": 0.7260917607419802,
+      "lateral_deformation_mm": 3.117461921529294,
+      "vertical_deformation_mm": 1.2093290340709044,
+      "pinn_lateral_deformation_mm": 2.4650031700730324,
+      "pinn_vertical_deformation_mm": 0.8910167962312698,
+      "temperature_ground_truth_c": 20.000884050164917,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.425016403198242,
+      "thermal_strain": 1.0608601979001264e-08
     },
     {
       "step": 72,
@@ -2997,35 +2997,35 @@
       ],
       "actual": [
         0.36363636363636365,
-        0.003118185337203199,
-        0.016240160652342215
+        0.0031181854061975074,
+        0.016240160674294478
       ],
       "pinn_predicted": [
         0.36363636363636365,
-        8.328843978233635e-05,
-        0.015623514060862362
+        0.0024650748819112778,
+        0.015891333213075995
       ],
       "adaptive_corrected": [
         0.36363636363636365,
-        8.216072455979884e-05,
-        0.015623079075012355
+        0.00246503041125834,
+        0.015891123665496706
       ],
       "deviation_vector": [
         0.0,
-        0.003118185337203199,
-        0.0012401606523422155
+        0.0031181854061975074,
+        0.0012401606742944785
       ],
-      "deviation_3d_mm": 3.355753006519832,
-      "predicted_deviation_3d_mm": 0.6290522619738758,
-      "residual_error_3d_mm": 3.0981018578569066,
-      "lateral_deformation_mm": 3.1181853372031987,
-      "vertical_deformation_mm": 1.2401606523422155,
-      "pinn_lateral_deformation_mm": 0.08328843978233635,
-      "pinn_vertical_deformation_mm": 0.6235140608623624,
-      "temperature_ground_truth_c": 20.00091731215874,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.1007745904890954e-08
+      "deviation_3d_mm": 3.3557530787424827,
+      "predicted_deviation_3d_mm": 2.6212724143366475,
+      "residual_error_3d_mm": 0.7405661894283856,
+      "lateral_deformation_mm": 3.118185406197507,
+      "vertical_deformation_mm": 1.2401606742944784,
+      "pinn_lateral_deformation_mm": 2.4650748819112778,
+      "pinn_vertical_deformation_mm": 0.8913332130759954,
+      "temperature_ground_truth_c": 20.00095707432987,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.426624298095703,
+      "thermal_strain": 1.1484891958460252e-08
     },
     {
       "step": 73,
@@ -3038,35 +3038,35 @@
       ],
       "actual": [
         0.36868686868686873,
-        0.00311196129650661,
-        0.016271336785014145
+        0.0031119613692805917,
+        0.016271336808798567
       ],
       "pinn_predicted": [
         0.36868686868686873,
-        8.498854731442407e-05,
-        0.01562416581204161
+        0.0024651549756526947,
+        0.01589165271492675
       ],
       "adaptive_corrected": [
         0.36868686868686873,
-        8.38574196677655e-05,
-        0.015623731175437569
+        0.0024651051498949528,
+        0.01589144113007933
       ],
       "deviation_vector": [
         0.0,
-        0.00311196129650661,
-        0.0012713367850141453
+        0.0031119613692805917,
+        0.0012713368087985677
       ],
-      "deviation_3d_mm": 3.361636555590923,
-      "predicted_deviation_3d_mm": 0.6299254035964728,
-      "residual_error_3d_mm": 3.096579744570046,
-      "lateral_deformation_mm": 3.11196129650661,
-      "vertical_deformation_mm": 1.2713367850141453,
-      "pinn_lateral_deformation_mm": 0.08498854731442407,
-      "pinn_vertical_deformation_mm": 0.6241658120416105,
-      "temperature_ground_truth_c": 20.00099458931333,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.1935071759950233e-08
+      "deviation_3d_mm": 3.361636631954867,
+      "predicted_deviation_3d_mm": 2.6214563925462278,
+      "residual_error_3d_mm": 0.7501624459191708,
+      "lateral_deformation_mm": 3.111961369280592,
+      "vertical_deformation_mm": 1.2713368087985677,
+      "pinn_lateral_deformation_mm": 2.4651549756526947,
+      "pinn_vertical_deformation_mm": 0.8916527149267495,
+      "temperature_ground_truth_c": 20.001036130307632,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.428367614746094,
+      "thermal_strain": 1.2433563691587324e-08
     },
     {
       "step": 74,
@@ -3079,35 +3079,35 @@
       ],
       "actual": [
         0.37373737373737376,
-        0.0030982500340782726,
-        0.016302856463191743
+        0.0030982501106006253,
+        0.0163028564889347
       ],
       "pinn_predicted": [
         0.37373737373737376,
-        8.66943591972813e-05,
-        0.015624816748313605
+        0.0024652432184666395,
+        0.015891975010745227
       ],
       "adaptive_corrected": [
         0.37373737373737376,
-        8.555958629585803e-05,
-        0.01562438251916319
+        0.0024651880376040936,
+        0.015891761505044996
       ],
       "deviation_vector": [
         0.0,
-        0.0030982500340782726,
-        0.0013028564631917434
+        0.0030982501106006253,
+        0.0013028564889346998
       ],
-      "deviation_3d_mm": 3.361039755395124,
-      "predicted_deviation_3d_mm": 0.6308025688674825,
-      "residual_error_3d_mm": 3.0881435567157602,
-      "lateral_deformation_mm": 3.098250034078273,
-      "vertical_deformation_mm": 1.3028564631917434,
-      "pinn_lateral_deformation_mm": 0.0866943591972813,
-      "pinn_vertical_deformation_mm": 0.6248167483136058,
-      "temperature_ground_truth_c": 20.0010783762989,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.2940515586791435e-08
+      "deviation_3d_mm": 3.361039835913291,
+      "predicted_deviation_3d_mm": 2.6216490127379184,
+      "residual_error_3d_mm": 0.7548289038225426,
+      "lateral_deformation_mm": 3.0982501106006253,
+      "vertical_deformation_mm": 1.3028564889346999,
+      "pinn_lateral_deformation_mm": 2.4652432184666395,
+      "pinn_vertical_deformation_mm": 0.8919750107452273,
+      "temperature_ground_truth_c": 20.001121716103217,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.43024444580078,
+      "thermal_strain": 1.3460593238605156e-08
     },
     {
       "step": 75,
@@ -3120,35 +3120,35 @@
       ],
       "actual": [
         0.37878787878787884,
-        0.0030765588168621626,
-        0.016334718753737733
+        0.003076558897058002,
+        0.016334718781571143
       ],
       "pinn_predicted": [
         0.37878787878787884,
-        8.840508235152811e-05,
-        0.015625467218924313
+        0.002465338446199894,
+        0.015892301206476986
       ],
       "adaptive_corrected": [
         0.37878787878787884,
-        8.726688975002617e-05,
-        0.015625033397227525
+        0.0024652783758938313,
+        0.01589208537247032
       ],
       "deviation_vector": [
         0.0,
-        0.0030765588168621626,
-        0.001334718753737734
+        0.003076558897058002,
+        0.0013347187815711432
       ],
-      "deviation_3d_mm": 3.353608251598794,
-      "predicted_deviation_3d_mm": 0.6316840195338932,
-      "residual_error_3d_mm": 3.072380108440818,
-      "lateral_deformation_mm": 3.0765588168621627,
-      "vertical_deformation_mm": 1.334718753737734,
-      "pinn_lateral_deformation_mm": 0.08840508235152811,
-      "pinn_vertical_deformation_mm": 0.6254672189243138,
-      "temperature_ground_truth_c": 20.00116922107718,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.4030652926166454e-08
+      "deviation_3d_mm": 3.3536083362470204,
+      "predicted_deviation_3d_mm": 2.621849556590079,
+      "residual_error_3d_mm": 0.7547106799343427,
+      "lateral_deformation_mm": 3.076558897058002,
+      "vertical_deformation_mm": 1.3347187815711432,
+      "pinn_lateral_deformation_mm": 2.465338446199894,
+      "pinn_vertical_deformation_mm": 0.8923012064769864,
+      "temperature_ground_truth_c": 20.001214370451017,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.43226432800293,
+      "thermal_strain": 1.4572445412198932e-08
     },
     {
       "step": 76,
@@ -3161,35 +3161,35 @@
       ],
       "actual": [
         0.38383838383838387,
-        0.003046446962303189,
-        0.016366922738579474
+        0.003046447046049156,
+        0.016366922768640532
       ],
       "pinn_predicted": [
         0.38383838383838387,
-        9.012080408865586e-05,
-        0.015626116467174142
+        0.00246544205583632,
+        0.01589262973051518
       ],
       "adaptive_corrected": [
         0.38383838383838387,
-        8.897924271877855e-05,
-        0.015625683227553963
+        0.002465376630425453,
+        0.015892412033863365
       ],
       "deviation_vector": [
         0.0,
-        0.003046446962303189,
-        0.001366922738579475
+        0.003046447046049156,
+        0.0013669227686405327
       ],
-      "deviation_3d_mm": 3.339059278804726,
-      "predicted_deviation_3d_mm": 0.632569039549214,
-      "residual_error_3d_mm": 3.048942656904054,
-      "lateral_deformation_mm": 3.046446962303189,
-      "vertical_deformation_mm": 1.3669227385794749,
-      "pinn_lateral_deformation_mm": 0.09012080408865586,
-      "pinn_vertical_deformation_mm": 0.6261164671741426,
-      "temperature_ground_truth_c": 20.00126771702306,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.521260427674065e-08
+      "deviation_3d_mm": 3.339059367517973,
+      "predicted_deviation_3d_mm": 2.6220588030183505,
+      "residual_error_3d_mm": 0.7502021496449273,
+      "lateral_deformation_mm": 3.046447046049156,
+      "vertical_deformation_mm": 1.3669227686405327,
+      "pinn_lateral_deformation_mm": 2.46544205583632,
+      "pinn_vertical_deformation_mm": 0.892629730515182,
+      "temperature_ground_truth_c": 20.001314675547857,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.43441390991211,
+      "thermal_strain": 1.577610657427897e-08
     },
     {
       "step": 77,
@@ -3202,35 +3202,35 @@
       ],
       "actual": [
         0.3888888888888889,
-        0.0030075304707420773,
-        0.016399467514276362
+        0.0030075305578614988,
+        0.016399467546707173
       ],
       "pinn_predicted": [
         0.3888888888888889,
-        9.184181544696912e-05,
-        0.015626764784101396
+        0.0024655538145452738,
+        0.015892960641067475
       ],
       "adaptive_corrected": [
         0.3888888888888889,
-        9.069679072126746e-05,
-        0.015626332184765487
+        0.002465483034029603,
+        0.01589274125639349
       ],
       "deviation_vector": [
         0.0,
-        0.0030075304707420773,
-        0.0013994675142763625
+        0.0030075305578614988,
+        0.001399467546707174
       ],
-      "deviation_3d_mm": 3.3171899035112418,
-      "predicted_deviation_3d_mm": 0.6334579809697449,
-      "residual_error_3d_mm": 3.017558111228619,
-      "lateral_deformation_mm": 3.0075304707420774,
-      "vertical_deformation_mm": 1.3994675142763626,
-      "pinn_lateral_deformation_mm": 0.09184181544696912,
-      "pinn_vertical_deformation_mm": 0.6267647841013968,
-      "temperature_ground_truth_c": 20.00137450563423,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.6494067610778984e-08
+      "deviation_3d_mm": 3.3171899961800944,
+      "predicted_deviation_3d_mm": 2.6222765527141463,
+      "residual_error_3d_mm": 0.742015533117303,
+      "lateral_deformation_mm": 3.007530557861499,
+      "vertical_deformation_mm": 1.399467546707174,
+      "pinn_lateral_deformation_mm": 2.465553814545274,
+      "pinn_vertical_deformation_mm": 0.8929606410674751,
+      "temperature_ground_truth_c": 20.001423259152105,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.436716079711914,
+      "thermal_strain": 1.707910982526073e-08
     },
     {
       "step": 78,
@@ -3243,35 +3243,35 @@
       ],
       "actual": [
         0.393939393939394,
-        0.0029594861641894952,
-        0.016432352191605888
+        0.0029594862544476395,
+        0.016432352226552892
       ],
       "pinn_predicted": [
         0.393939393939394,
-        9.35675561777316e-05,
-        0.015627411995083093
+        0.002465673955157399,
+        0.015893295975401997
       ],
       "adaptive_corrected": [
         0.393939393939394,
-        9.241925727110356e-05,
-        0.015626980094239115
+        0.0024655975867062807,
+        0.015893074087798595
       ],
       "deviation_vector": [
         0.0,
-        0.0029594861641894952,
-        0.0014323521916058887
+        0.0029594862544476395,
+        0.0014323522265528923
       ],
-      "deviation_3d_mm": 3.287885514556011,
-      "predicted_deviation_3d_mm": 0.634350612156417,
-      "residual_error_3d_mm": 2.9780357392018564,
-      "lateral_deformation_mm": 2.9594861641894954,
-      "vertical_deformation_mm": 1.4323521916058888,
-      "pinn_lateral_deformation_mm": 0.0935675561777316,
-      "pinn_vertical_deformation_mm": 0.6274119950830936,
-      "temperature_ground_truth_c": 20.00149027801897,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.7883336227640713e-08
+      "deviation_3d_mm": 3.2878856110235266,
+      "predicted_deviation_3d_mm": 2.6225037183597926,
+      "residual_error_3d_mm": 0.7312639243540139,
+      "lateral_deformation_mm": 2.9594862544476395,
+      "vertical_deformation_mm": 1.4323522265528923,
+      "pinn_lateral_deformation_mm": 2.465673955157399,
+      "pinn_vertical_deformation_mm": 0.8932959754019976,
+      "temperature_ground_truth_c": 20.00154079499721,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.43915557861328,
+      "thermal_strain": 1.8489539966537905e-08
     },
     {
       "step": 79,
@@ -3284,35 +3284,35 @@
       ],
       "actual": [
         0.398989898989899,
-        0.002902055293331903,
-        0.016465575895167214
+        0.0029020553864313263,
+        0.01646557593278036
       ],
       "pinn_predicted": [
         0.398989898989899,
-        9.529798990115523e-05,
-        0.01562805798370391
+        0.002465801779180765,
+        0.015893633463419973
       ],
       "adaptive_corrected": [
         0.398989898989899,
-        9.414649684913456e-05,
-        0.015627626839559525
+        0.0024657202884554863,
+        0.015893409713171422
       ],
       "deviation_vector": [
         0.0,
-        0.002902055293331903,
-        0.0014655758951672149
+        0.0029020553864313263,
+        0.00146557593278036
       ],
-      "deviation_3d_mm": 3.25112867017762,
-      "predicted_deviation_3d_mm": 0.6352468321632334,
-      "residual_error_3d_mm": 2.9302748043757143,
-      "lateral_deformation_mm": 2.902055293331903,
-      "vertical_deformation_mm": 1.4655758951672149,
-      "pinn_lateral_deformation_mm": 0.09529798990115523,
-      "pinn_vertical_deformation_mm": 0.6280579837039113,
-      "temperature_ground_truth_c": 20.001615773467858,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 1.9389281614294875e-08
+      "deviation_3d_mm": 3.2511287702365923,
+      "predicted_deviation_3d_mm": 2.6227388701803704,
+      "residual_error_3d_mm": 0.7195571558862917,
+      "lateral_deformation_mm": 2.9020553864313263,
+      "vertical_deformation_mm": 1.4655759327803601,
+      "pinn_lateral_deformation_mm": 2.465801779180765,
+      "pinn_vertical_deformation_mm": 0.8936334634199739,
+      "temperature_ground_truth_c": 20.00166799943794,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.441741943359375,
+      "thermal_strain": 2.0015993255299237e-08
     },
     {
       "step": 80,
@@ -3325,35 +3325,35 @@
       ],
       "actual": [
         0.4040404040404041,
-        0.0028350465794179896,
-        0.01649913776300115
+        0.0028350466749938914,
+        0.016499137803432644
       ],
       "pinn_predicted": [
         0.4040404040404041,
-        9.703345131129026e-05,
-        0.01562870269175619
+        0.0024659368209540844,
+        0.015893974618520587
       ],
       "adaptive_corrected": [
         0.4040404040404041,
-        9.587866952642798e-05,
-        0.015628272420726716
+        0.002465850207954645,
+        0.015893748714588582
       ],
       "deviation_vector": [
         0.0,
-        0.0028350465794179896,
-        0.0014991377630011495
+        0.0028350466749938914,
+        0.0014991378034326444
       ],
-      "deviation_3d_mm": 3.2070084408878214,
-      "predicted_deviation_3d_mm": 0.6361466539209791,
-      "residual_error_3d_mm": 2.874273348683885,
-      "lateral_deformation_mm": 2.8350465794179898,
-      "vertical_deformation_mm": 1.4991377630011495,
-      "pinn_lateral_deformation_mm": 0.09703345131129026,
-      "pinn_vertical_deformation_mm": 0.6287026917561889,
-      "temperature_ground_truth_c": 20.00175177188497,
-      "temperature_torch_c": 20.003438363935274,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.1021262619626668e-08
+      "deviation_3d_mm": 3.2070085442784175,
+      "predicted_deviation_3d_mm": 2.6229820860036708,
+      "residual_error_3d_mm": 0.709085312332518,
+      "lateral_deformation_mm": 2.8350466749938916,
+      "vertical_deformation_mm": 1.4991378034326444,
+      "pinn_lateral_deformation_mm": 2.4659368209540844,
+      "pinn_vertical_deformation_mm": 0.8939746185205877,
+      "temperature_ground_truth_c": 20.001805620488238,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.444473266601562,
+      "thermal_strain": 2.166744585885283e-08
     },
     {
       "step": 81,
@@ -3366,35 +3366,35 @@
       ],
       "actual": [
         0.4090909090909091,
-        0.002758338662773576,
-        0.016533036946225176
+        0.002758338760388978,
+        0.016533036989627544
       ],
       "pinn_predicted": [
         0.4090909090909091,
-        9.877349657472223e-05,
-        0.015629345944616943
+        0.0024660814087837934,
+        0.015894319382496178
       ],
       "adaptive_corrected": [
         0.4090909090909091,
-        9.761557157617062e-05,
-        0.015628916546702384
+        0.002465988975018263,
+        0.015894091092050075
       ],
       "deviation_vector": [
         0.0,
-        0.002758338662773576,
-        0.0015330369462251761
+        0.002758338760388978,
+        0.0015330369896275446
       ],
-      "deviation_3d_mm": 3.1557304157742836,
-      "predicted_deviation_3d_mm": 0.637049858042045,
-      "residual_error_3d_mm": 2.8101389760765083,
-      "lateral_deformation_mm": 2.7583386627735758,
-      "vertical_deformation_mm": 1.533036946225176,
-      "pinn_lateral_deformation_mm": 0.09877349657472223,
-      "pinn_vertical_deformation_mm": 0.6293459446169436,
-      "temperature_ground_truth_c": 20.001899074370264,
-      "temperature_torch_c": 20.003438363935278,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.2788892443173837e-08
+      "deviation_3d_mm": 3.155730522181906,
+      "predicted_deviation_3d_mm": 2.6232355351087717,
+      "residual_error_3d_mm": 0.7026523016666072,
+      "lateral_deformation_mm": 2.7583387603889777,
+      "vertical_deformation_mm": 1.5330369896275446,
+      "pinn_lateral_deformation_mm": 2.4660814087837934,
+      "pinn_vertical_deformation_mm": 0.8943193824961782,
+      "temperature_ground_truth_c": 20.001954412665693,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.447355270385742,
+      "thermal_strain": 2.3452951988318204e-08
     },
     {
       "step": 82,
@@ -3407,35 +3407,35 @@
       ],
       "actual": [
         0.4141414141414142,
-        0.0026718819350483687,
-        0.016567272608681828
+        0.002671882034188803,
+        0.016567272655204877
       ],
       "pinn_predicted": [
         0.4141414141414142,
-        0.00010051790741272271,
-        0.015629987567663192
+        0.0024662327487021685,
+        0.015894666998647153
       ],
       "adaptive_corrected": [
         0.4141414141414142,
-        9.935697744367644e-05,
-        0.01562955915927887
+        0.0024661351926624775,
+        0.01589443672914058
       ],
       "deviation_vector": [
         0.0,
-        0.0026718819350483687,
-        0.0015672726086818287
+        0.002671882034188803,
+        0.001567272655204878
       ],
-      "deviation_3d_mm": 3.097627560692563,
-      "predicted_deviation_3d_mm": 0.637956256432068,
-      "residual_error_3d_mm": 2.738099919778352,
-      "lateral_deformation_mm": 2.6718819350483685,
-      "vertical_deformation_mm": 1.5672726086818287,
-      "pinn_lateral_deformation_mm": 0.1005179074127227,
-      "pinn_vertical_deformation_mm": 0.6299875676631927,
-      "temperature_ground_truth_c": 20.002058462610034,
-      "temperature_torch_c": 20.003438363935278,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.470155132040475e-08
+      "deviation_3d_mm": 3.0976276697456466,
+      "predicted_deviation_3d_mm": 2.6234963329952183,
+      "residual_error_3d_mm": 0.7035907519296005,
+      "lateral_deformation_mm": 2.671882034188803,
+      "vertical_deformation_mm": 1.567272655204878,
+      "pinn_lateral_deformation_mm": 2.4662327487021685,
+      "pinn_vertical_deformation_mm": 0.8946669986471534,
+      "temperature_ground_truth_c": 20.002115087235758,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.450389862060547,
+      "thermal_strain": 2.5381046829096478e-08
     },
     {
       "step": 83,
@@ -3448,35 +3448,35 @@
       ],
       "actual": [
         0.4191919191919192,
-        0.0025756997378615157,
-        0.016601843926598036
+        0.0025756998379288416,
+        0.016601843976384045
       ],
       "pinn_predicted": [
         0.4191919191919192,
-        0.0001022667420329526,
-        0.01563062779372558
+        0.0024663936346769333,
+        0.015895018689334392
       ],
       "adaptive_corrected": [
         0.4191919191919192,
-        0.00010110283619724214,
-        0.015630200374871492
+        0.002466290257871151,
+        0.01589478597510606
       ],
       "deviation_vector": [
         0.0,
-        0.0025756997378615157,
-        0.0016018439265980365
+        0.0025756998379288416,
+        0.0016018439763840452
       ],
-      "deviation_3d_mm": 3.033172119217585,
-      "predicted_deviation_3d_mm": 0.6388661054909919,
-      "residual_error_3d_mm": 2.6585185756992926,
-      "lateral_deformation_mm": 2.5756997378615156,
-      "vertical_deformation_mm": 1.6018439265980364,
-      "pinn_lateral_deformation_mm": 0.1022667420329526,
-      "pinn_vertical_deformation_mm": 0.63062779372558,
-      "temperature_ground_truth_c": 20.00223062309319,
-      "temperature_torch_c": 20.003438363935278,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.676747711828398e-08
+      "deviation_3d_mm": 3.033172230484862,
+      "predicted_deviation_3d_mm": 2.6237675231301933,
+      "residual_error_3d_mm": 0.7154729019184576,
+      "lateral_deformation_mm": 2.5756998379288416,
+      "vertical_deformation_mm": 1.601843976384045,
+      "pinn_lateral_deformation_mm": 2.4663936346769333,
+      "pinn_vertical_deformation_mm": 0.8950186893343925,
+      "temperature_ground_truth_c": 20.002288222901157,
+      "temperature_torch_c": 20.00328577198475,
+      "temperature_pinn_c": 25.453582763671875,
+      "thermal_strain": 2.7458674813885865e-08
     },
     {
       "step": 84,
@@ -3489,35 +3489,35 @@
       ],
       "actual": [
         0.42424242424242425,
-        0.00246988891623445,
-        0.01663675008825213
+        0.002469889016539495,
+        0.01663675014142839
       ],
       "pinn_predicted": [
         0.42424242424242425,
-        0.00010402012412669137,
-        0.015631266040727496
+        0.0024665610399097204,
+        0.015895373115781694
       ],
       "adaptive_corrected": [
         0.42424242424242425,
-        0.00010285321332048625,
-        0.015630839786026626
+        0.0024664527736604214,
+        0.015895138247869908
       ],
       "deviation_vector": [
         0.0,
-        0.00246988891623445,
-        0.0016367500882521306
+        0.002469889016539495,
+        0.0016367501414283891
       ],
-      "deviation_3d_mm": 2.962988712420475,
-      "predicted_deviation_3d_mm": 0.6397788683592958,
-      "residual_error_3d_mm": 2.5719085432792523,
-      "lateral_deformation_mm": 2.4698889162344497,
-      "vertical_deformation_mm": 1.6367500882521306,
-      "pinn_lateral_deformation_mm": 0.10402012412669137,
-      "pinn_vertical_deformation_mm": 0.6312660407274961,
-      "temperature_ground_truth_c": 20.002416017406542,
-      "temperature_torch_c": 20.003438363935278,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 2.8992208878506176e-08
+      "deviation_3d_mm": 2.9629888254072583,
+      "predicted_deviation_3d_mm": 2.6240458037284986,
+      "residual_error_3d_mm": 0.7416198543947692,
+      "lateral_deformation_mm": 2.469889016539495,
+      "vertical_deformation_mm": 1.6367501414283891,
+      "pinn_lateral_deformation_mm": 2.4665610399097204,
+      "pinn_vertical_deformation_mm": 0.8953731157816947,
+      "temperature_ground_truth_c": 20.002474117895282,
+      "temperature_torch_c": 20.003285771984757,
+      "temperature_pinn_c": 25.456926345825195,
+      "thermal_strain": 2.968941474338749e-08
     },
     {
       "step": 85,
@@ -3530,35 +3530,35 @@
       ],
       "actual": [
         0.42929292929292934,
-        0.0023546197210276604,
-        0.016671990293644058
+        0.0023546198207817794,
+        0.016671990350311538
       ],
       "pinn_predicted": [
         0.42929292929292934,
-        0.00010577742068562657,
-        0.015631902716122567
+        0.0024667391553521156,
+        0.015895731209311634
       ],
       "adaptive_corrected": [
         0.42929292929292934,
-        0.00010460773773957044,
-        0.015631477567367255
+        0.002466624602675438,
+        0.01589549401309341
       ],
       "deviation_vector": [
         0.0,
-        0.0023546197210276604,
-        0.0016719902936440587
+        0.0023546198207817794,
+        0.0016719903503115384
       ],
-      "deviation_3d_mm": 2.8878686903480086,
-      "predicted_deviation_3d_mm": 0.6406948613575594,
-      "residual_error_3d_mm": 2.4789555579888862,
-      "lateral_deformation_mm": 2.3546197210276603,
-      "vertical_deformation_mm": 1.6719902936440587,
-      "pinn_lateral_deformation_mm": 0.10577742068562657,
-      "pinn_vertical_deformation_mm": 0.6319027161225677,
-      "temperature_ground_truth_c": 20.00261467700804,
-      "temperature_torch_c": 20.003438363935285,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.137612409648227e-08
+      "deviation_3d_mm": 2.8878688044911804,
+      "predicted_deviation_3d_mm": 2.624335432044111,
+      "residual_error_3d_mm": 0.7845327481247755,
+      "lateral_deformation_mm": 2.3546198207817794,
+      "vertical_deformation_mm": 1.6719903503115383,
+      "pinn_lateral_deformation_mm": 2.4667391553521156,
+      "pinn_vertical_deformation_mm": 0.8957312093116343,
+      "temperature_ground_truth_c": 20.002672563187403,
+      "temperature_torch_c": 20.003285771984817,
+      "temperature_pinn_c": 25.46042823791504,
+      "thermal_strain": 3.2070758248835316e-08
     },
     {
       "step": 86,
@@ -3571,35 +3571,35 @@
       ],
       "actual": [
         0.43434343434343436,
-        0.002230135060480753,
-        0.0167075637541629
+        0.0022301351587872918,
+        0.01670756381437978
       ],
       "pinn_predicted": [
         0.43434343434343436,
-        0.00010753873357316479,
-        0.015632537354249507
+        0.0024669235572218895,
+        0.015896092737093567
       ],
       "adaptive_corrected": [
         0.43434343434343436,
-        0.00010636633669491857,
-        0.015632113427855074
+        0.002466804115101695,
+        0.01589585327077657
       ],
       "deviation_vector": [
         0.0,
-        0.002230135060480753,
-        0.001707563754162901
+        0.0022301351587872918,
+        0.0017075638143797811
       ],
-      "deviation_3d_mm": 2.8087855672009554,
-      "predicted_deviation_3d_mm": 0.64161365613544,
-      "residual_error_3d_mm": 2.3805434246168504,
-      "lateral_deformation_mm": 2.230135060480753,
-      "vertical_deformation_mm": 1.707563754162901,
-      "pinn_lateral_deformation_mm": 0.10753873357316479,
-      "pinn_vertical_deformation_mm": 0.6325373542495072,
-      "temperature_ground_truth_c": 20.002825903350672,
-      "temperature_torch_c": 20.003438363935352,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.391084020806545e-08
+      "deviation_3d_mm": 2.808785681862973,
+      "predicted_deviation_3d_mm": 2.6246321705427875,
+      "residual_error_3d_mm": 0.8455094331109321,
+      "lateral_deformation_mm": 2.230135158787292,
+      "vertical_deformation_mm": 1.707563814379781,
+      "pinn_lateral_deformation_mm": 2.4669235572218895,
+      "pinn_vertical_deformation_mm": 0.8960927370935678,
+      "temperature_ground_truth_c": 20.002882521693753,
+      "temperature_torch_c": 20.003285771985432,
+      "temperature_pinn_c": 25.464092254638672,
+      "thermal_strain": 3.459026032503232e-08
     },
     {
       "step": 87,
@@ -3612,35 +3612,35 @@
       ],
       "actual": [
         0.43939393939393945,
-        0.0020967491068397117,
-        0.016743469692244956
+        0.0020967492026878233,
+        0.016743469756003968
       ],
       "pinn_predicted": [
         0.43939393939393945,
-        0.00010930366261163726,
-        0.015633169896900653
+        0.002467117505148053,
+        0.01589645729167387
       ],
       "adaptive_corrected": [
         0.43939393939393945,
-        0.00010812873370014131,
-        0.01563274730928242
+        0.0024669922422617674,
+        0.015896215729881077
       ],
       "deviation_vector": [
         0.0,
-        0.0020967491068397117,
-        0.0017434696922449568
+        0.0020967492026878233,
+        0.0017434697560039687
       ],
-      "deviation_3d_mm": 2.7269109601910095,
-      "predicted_deviation_3d_mm": 0.6425351422307602,
-      "residual_error_3d_mm": 2.2777873475106793,
-      "lateral_deformation_mm": 2.0967491068397117,
-      "vertical_deformation_mm": 1.7434696922449568,
-      "pinn_lateral_deformation_mm": 0.10930366261163726,
-      "pinn_vertical_deformation_mm": 0.6331698969006538,
-      "temperature_ground_truth_c": 20.003047866451066,
-      "temperature_torch_c": 20.003438363936326,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.657439741279234e-08
+      "deviation_3d_mm": 2.7269110746543532,
+      "predicted_deviation_3d_mm": 2.624938944052452,
+      "residual_error_3d_mm": 0.9246184581406545,
+      "lateral_deformation_mm": 2.0967492026878234,
+      "vertical_deformation_mm": 1.7434697560039687,
+      "pinn_lateral_deformation_mm": 2.467117505148053,
+      "pinn_vertical_deformation_mm": 0.8964572916738689,
+      "temperature_ground_truth_c": 20.003101714175912,
+      "temperature_torch_c": 20.003285771991216,
+      "temperature_pinn_c": 25.467912673950195,
+      "thermal_strain": 3.722057011094648e-08
     },
     {
       "step": 88,
@@ -3653,35 +3653,35 @@
       ],
       "actual": [
         0.4444444444444445,
-        0.001954845269889101,
-        0.01677970734101571
+        0.0019548453621542777,
+        0.01677970740821491
       ],
       "pinn_predicted": [
         0.4444444444444445,
-        0.00011107254249509424,
-        0.01563380063511431
+        0.002467319369316101,
+        0.01589682638645172
       ],
       "adaptive_corrected": [
         0.4444444444444445,
-        0.00010989502334268764,
-        0.01563337932806462
+        0.0024671885184943676,
+        0.015896582147106528
       ],
       "deviation_vector": [
         0.0,
-        0.001954845269889101,
-        0.0017797073410157106
+        0.0019548453621542777,
+        0.0017797074082149117
       ],
-      "deviation_3d_mm": 2.643629748825089,
-      "predicted_deviation_3d_mm": 0.6434596761007094,
-      "residual_error_3d_mm": 2.1720748894796573,
-      "lateral_deformation_mm": 1.9548452698891008,
-      "vertical_deformation_mm": 1.7797073410157107,
-      "pinn_lateral_deformation_mm": 0.11107254249509424,
-      "pinn_vertical_deformation_mm": 0.6338006351143122,
-      "temperature_ground_truth_c": 20.00327712100727,
-      "temperature_torch_c": 20.003438363948057,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 3.932545208722616e-08
+      "deviation_3d_mm": 2.64362986228994,
+      "predicted_deviation_3d_mm": 2.6252547376661286,
+      "residual_error_3d_mm": 1.020982730831563,
+      "lateral_deformation_mm": 1.9548453621542776,
+      "vertical_deformation_mm": 1.7797074082149118,
+      "pinn_lateral_deformation_mm": 2.467319369316101,
+      "pinn_vertical_deformation_mm": 0.8968263864517212,
+      "temperature_ground_truth_c": 20.003326141938743,
+      "temperature_torch_c": 20.003285772039163,
+      "temperature_pinn_c": 25.47189712524414,
+      "thermal_strain": 3.991370326491506e-08
     },
     {
       "step": 89,
@@ -3694,35 +3694,35 @@
       ],
       "actual": [
         0.44949494949494956,
-        0.0018048735549362899,
-        0.016816275943910965
+        0.0018048736423938478,
+        0.016816276014319044
       ],
       "pinn_predicted": [
         0.44949494949494956,
-        0.0001128448493545875,
-        0.015634429161436855
+        0.0024675296153873205,
+        0.01589719792595133
       ],
       "adaptive_corrected": [
         0.44949494949494956,
-        0.0001116649218602106,
-        0.015634009251371025
+        0.0024673931766301394,
+        0.015896951649338006
       ],
       "deviation_vector": [
         0.0,
-        0.0018048735549362899,
-        0.0018162759439109659
+        0.0018048736423938478,
+        0.0018162760143190446
       ],
-      "deviation_3d_mm": 2.5605520603451963,
-      "predicted_deviation_3d_mm": 0.6443867789668962,
-      "residual_error_3d_mm": 2.0651174318698424,
-      "lateral_deformation_mm": 1.80487355493629,
-      "vertical_deformation_mm": 1.816275943910966,
-      "pinn_lateral_deformation_mm": 0.1128448493545875,
-      "pinn_vertical_deformation_mm": 0.6344291614368558,
-      "temperature_ground_truth_c": 20.003508100085597,
-      "temperature_torch_c": 20.003438364067215,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.2097201027161194e-08
+      "deviation_3d_mm": 2.5605521719345434,
+      "predicted_deviation_3d_mm": 2.6255792734451706,
+      "residual_error_3d_mm": 1.1331766946476003,
+      "lateral_deformation_mm": 1.8048736423938478,
+      "vertical_deformation_mm": 1.8162760143190446,
+      "pinn_lateral_deformation_mm": 2.4675296153873205,
+      "pinn_vertical_deformation_mm": 0.8971979259513319,
+      "temperature_ground_truth_c": 20.00354961878965,
+      "temperature_torch_c": 20.00328577238911,
+      "temperature_pinn_c": 25.47604751586914,
+      "thermal_strain": 4.259542547578121e-08
     },
     {
       "step": 90,
@@ -3735,35 +3735,35 @@
       ],
       "actual": [
         0.4545454545454546,
-        0.0016473473283664147,
-        0.016853174754277164
+        0.0016473474097251195,
+        0.016853174827496424
       ],
       "pinn_predicted": [
         0.4545454545454546,
-        0.00011462040129117668,
-        0.015635055534075945
+        0.0024677482433617115,
+        0.015897573598194867
       ],
       "adaptive_corrected": [
         0.4545454545454546,
-        0.00011343821097398177,
-        0.015634637079201638
+        0.0024676062166690826,
+        0.015897324876859784
       ],
       "deviation_vector": [
         0.0,
-        0.0016473473283664147,
-        0.0018531747542771641
+        0.0016473474097251195,
+        0.0018531748274964246
       ],
-      "deviation_3d_mm": 2.4795180761926683,
-      "predicted_deviation_3d_mm": 0.6453164865030452,
-      "residual_error_3d_mm": 1.9590077197392817,
-      "lateral_deformation_mm": 1.6473473283664148,
-      "vertical_deformation_mm": 1.8531747542771642,
-      "pinn_lateral_deformation_mm": 0.11462040129117668,
-      "pinn_vertical_deformation_mm": 0.6350555340759456,
-      "temperature_ground_truth_c": 20.003732697159204,
-      "temperature_torch_c": 20.003438365080406,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.479236591045322e-08
+      "deviation_3d_mm": 2.4795181849695043,
+      "predicted_deviation_3d_mm": 2.6259131281882295,
+      "residual_error_3d_mm": 1.2595529518449005,
+      "lateral_deformation_mm": 1.6473474097251195,
+      "vertical_deformation_mm": 1.8531748274964246,
+      "pinn_lateral_deformation_mm": 2.4677482433617115,
+      "pinn_vertical_deformation_mm": 0.8975735981948674,
+      "temperature_ground_truth_c": 20.003763432616346,
+      "temperature_torch_c": 20.003285774624494,
+      "temperature_pinn_c": 25.48036766052246,
+      "thermal_strain": 4.516119139614716e-08
     },
     {
       "step": 91,
@@ -3776,35 +3776,35 @@
       ],
       "actual": [
         0.4595959595959596,
-        0.001482839519246262,
-        0.01689040303495875
+        0.0014828395932082682,
+        0.016890403110391347
       ],
       "pinn_predicted": [
         0.4595959595959596,
-        0.00011639903823379427,
-        0.01563567969482392
+        0.002467975253239274,
+        0.01589795287931338
       ],
       "adaptive_corrected": [
         0.4595959595959596,
-        0.00011521471606101841,
-        0.015635262695141136
+        0.002467827871441841,
+        0.015897701713256537
       ],
       "deviation_vector": [
         0.0,
-        0.001482839519246262,
-        0.00189040303495875
+        0.0014828395932082682,
+        0.0018904031103913477
       ],
-      "deviation_3d_mm": 2.402589576773307,
-      "predicted_deviation_3d_mm": 0.646248721865804,
-      "residual_error_3d_mm": 1.8562798482246554,
-      "lateral_deformation_mm": 1.482839519246262,
-      "vertical_deformation_mm": 1.89040303495875,
-      "pinn_lateral_deformation_mm": 0.11639903823379427,
-      "pinn_vertical_deformation_mm": 0.6356796948239207,
-      "temperature_ground_truth_c": 20.003940093890662,
-      "temperature_torch_c": 20.003438372252205,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.728112668794893e-08
+      "deviation_3d_mm": 2.402589681773262,
+      "predicted_deviation_3d_mm": 2.626256123090177,
+      "residual_error_3d_mm": 1.3984484159706936,
+      "lateral_deformation_mm": 1.4828395932082683,
+      "vertical_deformation_mm": 1.8904031103913477,
+      "pinn_lateral_deformation_mm": 2.467975253239274,
+      "pinn_vertical_deformation_mm": 0.8979528793133795,
+      "temperature_ground_truth_c": 20.003956294666253,
+      "temperature_torch_c": 20.003285787028975,
+      "temperature_pinn_c": 25.484848022460938,
+      "thermal_strain": 4.7475535995033626e-08
     },
     {
       "step": 92,
@@ -3817,35 +3817,35 @@
       ],
       "actual": [
         0.4646464646464647,
-        0.0013119782905498276,
-        0.016927960057890306
+        0.0013119783558992238,
+        0.016927960134715397
       ],
       "pinn_predicted": [
         0.4646464646464647,
-        0.00011818058555945754,
-        0.01563630152726546
+        0.0024682104121893644,
+        0.015898335769306868
       ],
       "adaptive_corrected": [
         0.4646464646464647,
-        0.00011699424067046493,
-        0.015635885982774198
+        0.002468057442456484,
+        0.015898082158528268
       ],
       "deviation_vector": [
         0.0,
-        0.0013119782905498276,
-        0.0019279600578903065
+        0.0013119783558992238,
+        0.001927960134715398
       ],
-      "deviation_3d_mm": 2.332019944103061,
-      "predicted_deviation_3d_mm": 0.6471833468218511,
-      "residual_error_3d_mm": 1.759955196888043,
-      "lateral_deformation_mm": 1.3119782905498276,
-      "vertical_deformation_mm": 1.9279600578903064,
-      "pinn_lateral_deformation_mm": 0.11818058555945754,
-      "pinn_vertical_deformation_mm": 0.6363015272654593,
-      "temperature_ground_truth_c": 20.00411700997122,
-      "temperature_torch_c": 20.00343841418071,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.94041196546533e-08
+      "deviation_3d_mm": 2.33202004438209,
+      "predicted_deviation_3d_mm": 2.6266080395171554,
+      "residual_error_3d_mm": 1.5482788832152838,
+      "lateral_deformation_mm": 1.3119783558992237,
+      "vertical_deformation_mm": 1.927960134715398,
+      "pinn_lateral_deformation_mm": 2.4682104121893644,
+      "pinn_vertical_deformation_mm": 0.8983357693068683,
+      "temperature_ground_truth_c": 20.004114739232588,
+      "temperature_torch_c": 20.00328584622578,
+      "temperature_pinn_c": 25.48950958251953,
+      "thermal_strain": 4.9376870791050466e-08
     },
     {
       "step": 93,
@@ -3858,35 +3858,35 @@
       ],
       "actual": [
         0.4696969696969697,
-        0.0011354422183574209,
-        0.016965845103720914
+        0.0011354422740730138,
+        0.016965845180891385
       ],
       "pinn_predicted": [
         0.4696969696969697,
-        0.0001199648468173109,
-        0.0156369209731929
+        0.0024684551171958447,
+        0.01589872215176001
       ],
       "adaptive_corrected": [
         0.4696969696969697,
-        0.00011877660290338099,
-        0.015636507000308483
+        0.002468296093866229,
+        0.015898466212674975
       ],
       "deviation_vector": [
         0.0,
-        0.0011354422183574209,
-        0.0019658451037209146
+        0.0011354422740730138,
+        0.001965845180891386
       ],
-      "deviation_3d_mm": 2.270192944014212,
-      "predicted_deviation_3d_mm": 0.6481202747676484,
-      "residual_error_3d_mm": 1.6735437749968478,
-      "lateral_deformation_mm": 1.1354422183574209,
-      "vertical_deformation_mm": 1.9658451037209146,
-      "pinn_lateral_deformation_mm": 0.1199648468173109,
-      "pinn_vertical_deformation_mm": 0.6369209731929004,
-      "temperature_ground_truth_c": 20.004248512570847,
-      "temperature_torch_c": 20.003438614185608,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 5.098215085016023e-08
+      "deviation_3d_mm": 2.2701930387052953,
+      "predicted_deviation_3d_mm": 2.6269701505107546,
+      "residual_error_3d_mm": 1.707570545168806,
+      "lateral_deformation_mm": 1.135442274073014,
+      "vertical_deformation_mm": 1.965845180891386,
+      "pinn_lateral_deformation_mm": 2.4684551171958447,
+      "pinn_vertical_deformation_mm": 0.8987221517600119,
+      "temperature_ground_truth_c": 20.00422408266112,
+      "temperature_torch_c": 20.003286085649954,
+      "temperature_pinn_c": 25.49434471130371,
+      "thermal_strain": 5.068899193345544e-08
     },
     {
       "step": 94,
@@ -3899,35 +3899,35 @@
       ],
       "actual": [
         0.4747474747474748,
-        0.0009539550217996852,
-        0.017004057461502978
+        0.0009539550671794572,
+        0.01700405753776964
       ],
       "pinn_predicted": [
         0.4747474747474748,
-        0.00012175168376415968,
-        0.015637537974398583
+        0.002468707738444209,
+        0.01589911196846515
       ],
       "adaptive_corrected": [
         0.4747474747474748,
-        0.0001205616572406143,
-        0.01563712557312101
+        0.002468543127179146,
+        0.015898853701073676
       ],
       "deviation_vector": [
         0.0,
-        0.0009539550217996852,
-        0.0020040574615029783
+        0.0009539550671794572,
+        0.0020040575377696414
       ],
-      "deviation_3d_mm": 2.2195216810435983,
-      "predicted_deviation_3d_mm": 0.6490594281725337,
-      "residual_error_3d_mm": 1.6009519941480377,
-      "lateral_deformation_mm": 0.9539550217996853,
-      "vertical_deformation_mm": 2.0040574615029785,
-      "pinn_lateral_deformation_mm": 0.12175168376415968,
-      "pinn_vertical_deformation_mm": 0.6375379743985832,
-      "temperature_ground_truth_c": 20.004319397973926,
-      "temperature_torch_c": 20.00343937693957,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 5.1832775687117305e-08
+      "deviation_3d_mm": 2.219521769410852,
+      "predicted_deviation_3d_mm": 2.627340904734594,
+      "residual_error_3d_mm": 1.874954002673426,
+      "lateral_deformation_mm": 0.9539550671794572,
+      "vertical_deformation_mm": 2.0040575377696412,
+      "pinn_lateral_deformation_mm": 2.468707738444209,
+      "pinn_vertical_deformation_mm": 0.8991119684651494,
+      "temperature_ground_truth_c": 20.0042699188154,
+      "temperature_torch_c": 20.003286887559238,
+      "temperature_pinn_c": 25.49935531616211,
+      "thermal_strain": 5.1239025784795446e-08
     },
     {
       "step": 95,
@@ -3940,35 +3940,35 @@
       ],
       "actual": [
         0.47979797979797983,
-        0.000768279890542741,
-        0.017042596428471828
+        0.0007682799253200951,
+        0.01704259650244084
       ],
       "pinn_predicted": [
         0.47979797979797983,
-        0.00012354075442999601,
-        0.015638152356259524
+        0.0024689689744263887,
+        0.015899506208952516
       ],
       "adaptive_corrected": [
         0.47979797979797983,
-        0.0001223491271957755,
-        0.01563774164300412
+        0.0024687987752258778,
+        0.01589924526400864
       ],
       "deviation_vector": [
         0.0,
-        0.000768279890542741,
-        0.002042596428471828
+        0.0007682799253200951,
+        0.0020425965024408396
       ],
-      "deviation_3d_mm": 2.182304781605501,
-      "predicted_deviation_3d_mm": 0.6500005752341425,
-      "residual_error_3d_mm": 1.5462352729418365,
-      "lateral_deformation_mm": 0.7682798905427409,
-      "vertical_deformation_mm": 2.0425964284718283,
-      "pinn_lateral_deformation_mm": 0.12354075442999601,
-      "pinn_vertical_deformation_mm": 0.6381523562595248,
-      "temperature_ground_truth_c": 20.004315934661527,
-      "temperature_torch_c": 20.003441614648956,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 5.1791215938322925e-08
+      "deviation_3d_mm": 2.182304863082471,
+      "predicted_deviation_3d_mm": 2.627721297364738,
+      "residual_error_3d_mm": 2.049150168559964,
+      "lateral_deformation_mm": 0.7682799253200951,
+      "vertical_deformation_mm": 2.0425965024408397,
+      "pinn_lateral_deformation_mm": 2.4689689744263887,
+      "pinn_vertical_deformation_mm": 0.8995062089525163,
+      "temperature_ground_truth_c": 20.004239915181678,
+      "temperature_torch_c": 20.003289019429907,
+      "temperature_pinn_c": 25.504535675048828,
+      "thermal_strain": 5.08789821801372e-08
     },
     {
       "step": 96,
@@ -3981,35 +3981,35 @@
       ],
       "actual": [
         0.48484848484848486,
-        0.0005792134602171472,
-        0.017081461309920238
+        0.0005792134846447821,
+        0.01708146138014678
       ],
       "pinn_predicted": [
         0.48484848484848486,
-        0.0001253319496754557,
-        0.015638764293398708
+        0.002469239290803671,
+        0.015899903883691877
       ],
       "adaptive_corrected": [
         0.48484848484848486,
-        0.00012413882359396666,
-        0.01563835526816547
+        0.0024690632708370686,
+        0.015899640494026243
       ],
       "deviation_vector": [
         0.0,
-        0.0005792134602171472,
-        0.0020814613099202385
+        0.0005792134846447821,
+        0.002081461380146782
       ],
-      "deviation_3d_mm": 2.1605484065837537,
-      "predicted_deviation_3d_mm": 0.650943868648136,
-      "residual_error_3d_mm": 1.5131582774603711,
-      "lateral_deformation_mm": 0.5792134602171473,
-      "vertical_deformation_mm": 2.0814613099202384,
-      "pinn_lateral_deformation_mm": 0.1253319496754557,
-      "pinn_vertical_deformation_mm": 0.6387642933987081,
-      "temperature_ground_truth_c": 20.004227468599815,
-      "temperature_torch_c": 20.00344622202659,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 5.072962319778185e-08
+      "deviation_3d_mm": 2.1605484807883615,
+      "predicted_deviation_3d_mm": 2.6281114274574318,
+      "residual_error_3d_mm": 2.2289533017184913,
+      "lateral_deformation_mm": 0.5792134846447821,
+      "vertical_deformation_mm": 2.0814613801467816,
+      "pinn_lateral_deformation_mm": 2.469239290803671,
+      "pinn_vertical_deformation_mm": 0.8999038836918771,
+      "temperature_ground_truth_c": 20.004125409047255,
+      "temperature_torch_c": 20.00329309112048,
+      "temperature_pinn_c": 25.50990104675293,
+      "thermal_strain": 4.9504908567058696e-08
     },
     {
       "step": 97,
@@ -4022,35 +4022,35 @@
       ],
       "actual": [
         0.48989898989898994,
-        0.00038757948936940967,
-        0.017120651419134415
+        0.0003875795042459767,
+        0.017120651484252472
       ],
       "pinn_predicted": [
         0.48989898989898994,
-        0.0001271250075660646,
-        0.01563937366940081
+        0.002469517756253481,
+        0.015900305109098553
       ],
       "adaptive_corrected": [
         0.48989898989898994,
-        0.00012593052815645933,
-        0.015638966332189738
+        0.002469336148351431,
+        0.015900039332918822
       ],
       "deviation_vector": [
         0.0,
-        0.00038757948936940967,
-        0.002120651419134416
+        0.0003875795042459767,
+        0.0021206514842524726
       ],
-      "deviation_3d_mm": 2.155778351792379,
-      "predicted_deviation_3d_mm": 0.6518891444653223,
-      "residual_error_3d_mm": 1.5046098749436916,
-      "lateral_deformation_mm": 0.38757948936940967,
-      "vertical_deformation_mm": 2.1206514191344157,
-      "pinn_lateral_deformation_mm": 0.1271250075660646,
-      "pinn_vertical_deformation_mm": 0.6393736694008112,
-      "temperature_ground_truth_c": 20.004047170592415,
-      "temperature_torch_c": 20.003450784668193,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.856604710897727e-08
+      "deviation_3d_mm": 2.1557784185239846,
+      "predicted_deviation_3d_mm": 2.6285104599221563,
+      "residual_error_3d_mm": 2.413214609035127,
+      "lateral_deformation_mm": 0.3875795042459767,
+      "vertical_deformation_mm": 2.1206514842524724,
+      "pinn_lateral_deformation_mm": 2.469517756253481,
+      "pinn_vertical_deformation_mm": 0.9003051090985537,
+      "temperature_ground_truth_c": 20.00392208275108,
+      "temperature_torch_c": 20.003296732359104,
+      "temperature_pinn_c": 25.51544952392578,
+      "thermal_strain": 4.706499301298095e-08
     },
     {
       "step": 98,
@@ -4063,35 +4063,35 @@
       ],
       "actual": [
         0.494949494949495,
-        0.00019422229424864617,
-        0.01716016607732228
+        0.00019422230086597054,
+        0.01716016613620132
       ],
       "pinn_predicted": [
         0.494949494949495,
-        0.00012891936057712883,
-        0.015639980484265834
+        0.002469803439453244,
+        0.01590070947771892
       ],
       "adaptive_corrected": [
         0.494949494949495,
-        0.00012772383342962712,
-        0.015639574835076928
+        0.002469616709277034,
+        0.015900441431440412
       ],
       "deviation_vector": [
         0.0,
-        0.00019422229424864617,
-        0.002160166077322282
+        0.00019422230086597054,
+        0.002160166136201319
       ],
-      "deviation_3d_mm": 2.1688798448040276,
-      "predicted_deviation_3d_mm": 0.6528362901775201,
-      "residual_error_3d_mm": 1.522044602265179,
-      "lateral_deformation_mm": 0.19422229424864618,
-      "vertical_deformation_mm": 2.160166077322282,
-      "pinn_lateral_deformation_mm": 0.12891936057712883,
-      "pinn_vertical_deformation_mm": 0.6399804842658341,
-      "temperature_ground_truth_c": 20.00377136438361,
-      "temperature_torch_c": 20.003442756079576,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.5256372603319054e-08
+      "deviation_3d_mm": 2.168879904039089,
+      "predicted_deviation_3d_mm": 2.628917380365493,
+      "residual_error_3d_mm": 2.600831798793087,
+      "lateral_deformation_mm": 0.19422230086597053,
+      "vertical_deformation_mm": 2.160166136201319,
+      "pinn_lateral_deformation_mm": 2.469803439453244,
+      "pinn_vertical_deformation_mm": 0.9007094777189195,
+      "temperature_ground_truth_c": 20.003629055379967,
+      "temperature_torch_c": 20.00328869779424,
+      "temperature_pinn_c": 25.521181106567383,
+      "thermal_strain": 4.3548664559608596e-08
     },
     {
       "step": 99,
@@ -4104,35 +4104,35 @@
       ],
       "actual": [
         0.5,
-        7.5009813070199e-19,
-        0.017200004613481337
+        7.50098152817108e-19,
+        0.017200004665371492
       ],
       "pinn_predicted": [
         0.5,
-        0.00013071525609120727,
-        0.01564058444695547
+        0.0024700986687093973,
+        0.01590111931785941
       ],
       "adaptive_corrected": [
         0.5,
-        0.00012951868120580912,
-        0.015640180660411715
+        0.0024699061177670956,
+        0.015900848186574876
       ],
       "deviation_vector": [
         0.0,
-        7.5009813070199e-19,
-        0.002200004613481337
+        7.50098152817108e-19,
+        0.0022000046653714925
       ],
-      "deviation_3d_mm": 2.200004613481337,
-      "predicted_deviation_3d_mm": 0.6537850654888334,
-      "residual_error_3d_mm": 1.5651919541548358,
-      "lateral_deformation_mm": 7.5009813070199e-16,
-      "vertical_deformation_mm": 2.200004613481337,
-      "pinn_lateral_deformation_mm": 0.13071525609120727,
-      "pinn_vertical_deformation_mm": 0.6405844469554722,
-      "temperature_ground_truth_c": 20.003397944231207,
-      "temperature_torch_c": 20.003397944231207,
-      "temperature_pinn_c": 20.0,
-      "thermal_strain": 4.0775330774479816e-08
+      "deviation_3d_mm": 2.2000046653714924,
+      "predicted_deviation_3d_mm": 2.629335174179843,
+      "residual_error_3d_mm": 2.790742515350089,
+      "lateral_deformation_mm": 7.50098152817108e-16,
+      "vertical_deformation_mm": 2.2000046653714924,
+      "pinn_lateral_deformation_mm": 2.4700986687093973,
+      "pinn_vertical_deformation_mm": 0.9011193178594112,
+      "temperature_ground_truth_c": 20.00324654282193,
+      "temperature_torch_c": 20.00324654282193,
+      "temperature_pinn_c": 25.527095794677734,
+      "thermal_strain": 3.8958513863164516e-08
     }
   ]
 }

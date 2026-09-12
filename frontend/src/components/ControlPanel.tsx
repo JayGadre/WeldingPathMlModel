@@ -36,7 +36,7 @@ export const ControlPanel: React.FC<ControlPanelProps> = ({
   };
 
   return (
-    <div className="bg-slate-900/80 backdrop-blur-md border border-slate-800 rounded-2xl p-5 shadow-xl space-y-5">
+    <div className="bg-slate-900/80 backdrop-blur-md border border-slate-800 rounded-2xl p-5 shadow-xl space-y-5 font-inter">
       <div className="flex items-center gap-2 border-b border-slate-800 pb-3">
         <Sliders className="w-4 h-4 text-cyan-400" />
         <h2 className="font-outfit font-semibold text-slate-200 text-sm tracking-wide">
@@ -102,6 +102,23 @@ export const ControlPanel: React.FC<ControlPanelProps> = ({
           />
         </div>
 
+        {/* Thermal Diffusivity */}
+        <div>
+          <div className="flex justify-between text-xs mb-1">
+            <span className="text-slate-400 font-inter">Thermal Diffusivity (α)</span>
+            <span className="text-cyan-400 font-mono font-semibold">{(config.thermal_diffusivity * 1e6).toFixed(1)} mm²/s</span>
+          </div>
+          <input
+            type="range"
+            min="0.000005"
+            max="0.000025"
+            step="0.000001"
+            value={config.thermal_diffusivity}
+            onChange={(e) => onChange({ ...config, thermal_diffusivity: parseFloat(e.target.value) })}
+            className="w-full h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-cyan-400"
+          />
+        </div>
+
         {/* Thermal Expansion Coefficient */}
         <div>
           <div className="flex justify-between text-xs mb-1">
@@ -115,6 +132,23 @@ export const ControlPanel: React.FC<ControlPanelProps> = ({
             step="0.000001"
             value={config.thermal_expansion}
             onChange={(e) => onChange({ ...config, thermal_expansion: parseFloat(e.target.value) })}
+            className="w-full h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-cyan-400"
+          />
+        </div>
+
+        {/* Workpiece Thickness */}
+        <div>
+          <div className="flex justify-between text-xs mb-1">
+            <span className="text-slate-400 font-inter">Workpiece Thickness (d)</span>
+            <span className="text-cyan-400 font-mono font-semibold">{(config.thickness ?? 6.0).toFixed(1)} mm</span>
+          </div>
+          <input
+            type="range"
+            min="1.0"
+            max="10.0"
+            step="0.5"
+            value={config.thickness ?? 6.0}
+            onChange={(e) => onChange({ ...config, thickness: parseFloat(e.target.value) })}
             className="w-full h-1.5 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-cyan-400"
           />
         </div>

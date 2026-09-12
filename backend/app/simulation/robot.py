@@ -53,10 +53,11 @@ class PyBulletRobotArm:
             # Orientation pointing torch straight down towards workpiece (-Z direction)
             target_orn = p.getQuaternionFromEuler([math.pi, 0, 0])
             
-        if self.robot_id is not None:
+        if self.robot_id is not None and self.num_joints > 0:
+            ee_idx = self.end_effector_index if self.end_effector_index < self.num_joints else self.num_joints - 1
             joint_poses = p.calculateInverseKinematics(
                 self.robot_id,
-                self.end_effector_index,
+                ee_idx,
                 target_pos,
                 target_orn,
                 maxNumIterations=50,

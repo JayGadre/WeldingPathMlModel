@@ -28,13 +28,19 @@ class AdaptiveController:
         u_y_corr = np.zeros(N)
         u_z_corr = np.zeros(N)
         
+        if N == 0:
+            return planned_y + u_y_corr, planned_z + u_z_corr, u_y_corr, u_z_corr
+
         # Apply velocity smoothing filter & saturation clamps
-        prev_y = 0.0
-        prev_z = 0.0
+        raw_y_arr = np.clip(u_y_pred, -self.max_corr_m, self.max_corr_m)
+        raw_z_arr = np.clip(u_z_pred, -self.max_corr_m, self.max_corr_m)
+
+        prev_y = float(raw_y_arr[0])
+        prev_z = float(raw_z_arr[0])
         
         for i in range(N):
-            raw_y = np.clip(u_y_pred[i], -self.max_corr_m, self.max_corr_m)
-            raw_z = np.clip(u_z_pred[i], -self.max_corr_m, self.max_corr_m)
+            raw_y = raw_y_arr[i]
+            raw_z = raw_z_arr[i]
             
             filt_y = self.alpha * raw_y + (1.0 - self.alpha) * prev_y
             filt_z = self.alpha * raw_z + (1.0 - self.alpha) * prev_z

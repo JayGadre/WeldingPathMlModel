@@ -6,6 +6,7 @@ export interface SimulationConfig {
   thermal_expansion: float;
   seam_length: float;
   num_points: int;
+  thickness?: float;
 }
 
 export type float = number;

@@ -33,3 +33,15 @@ export const fetchPINNMetrics = async (): Promise<PINNEvalResponse> => {
   const res = await fetch(`${API_BASE}/pinn/metrics`);
   return res.json();
 };
+
+export const trainPINN = async (params?: object): Promise<any> => {
+  const res = await fetch(`${API_BASE}/pinn/train`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify(params ?? {}),
+  });
+  if (!res.ok) {
+    throw new Error(`PINN training failed: ${res.statusText}`);
+  }
+  return res.json();
+};
