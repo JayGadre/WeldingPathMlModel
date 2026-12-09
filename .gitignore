@@ -23,6 +23,11 @@ wheels/
 .pytest_cache/
 .venv/
 venv/
+data/mvp/
+models/mvp/
+output/mvp/
+.npm-cache/
+.npm-global/
 
 # Node / Web
 node_modules/

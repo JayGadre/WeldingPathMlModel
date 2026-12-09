@@ -1,4 +1,6 @@
-# Phase 1 Walkthrough: Welding Dataset Generation
+# Legacy Phase 1 Walkthrough: Welding Dataset Generation
+
+**Historical note:** This describes the earlier 3D Rosenthal CSV experiment. The current MVP uses `reduced_order.py`, `generate.py`, and the scientific contract in `PHYSICS_SPEC.md`. Do not train or evaluate the current PINN from the dataset described below.
 
 This document explains the architecture of the Phase 1 codebase, the physics implemented, and a data dictionary for the final PINN-ready dataset.
 

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adaptive welding — software-only MVP</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, system-ui, Arial, sans-serif; background:#09121e; color:#eef4fc; }
+    * { box-sizing:border-box; } body { margin:0; } main { max-width:1180px; margin:auto; padding:28px; }
+    h1 { margin:0 0 8px; font-size:clamp(26px,4vw,40px); letter-spacing:-.04em; }
+    h2 { font-size:18px; margin:0 0 16px; } p { line-height:1.55; color:#b4c5d8; }
+    .tag { display:inline-block; border:1px solid #35618a; color:#8ccaff; border-radius:100px; padding:5px 12px; font-size:12px; margin-bottom:18px; }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:20px; }
+    .card { background:#122237; border:1px solid #27415a; border-radius:16px; padding:20px; overflow:hidden; }
+    .wide { grid-column:1/-1; } .small { color:#92a9c2; font-size:13px; }
+    .control { display:flex; align-items:center; gap:14px; margin:18px 0; } input[type=range] { flex:1; accent-color:#46c2ec; }
+    svg { width:100%; background:#0b192a; border-radius:10px; } .legend { display:flex; flex-wrap:wrap; gap:16px; font-size:13px; color:#c9d9e8; }
+    .swatch { display:inline-block; width:24px; height:3px; vertical-align:middle; margin-right:6px; }
+    table { width:100%; border-collapse:collapse; font-size:14px; } th,td { text-align:left; padding:9px 7px; border-bottom:1px solid #29425a; } th { color:#90b2cf; font-weight:600; }
+    .metric { font-size:28px; font-weight:700; color:#75e1bf; margin:3px 0; } .camera { width:100%; image-rendering:auto; border:1px solid #35516c; border-radius:8px; }
+    .note { border-left:3px solid #e0ad62; padding-left:13px; }
+    @media(max-width:800px) { .grid { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body><main>
+  <span class="tag">Simulation + synthetic vision · no hardware</span>
+  <h1>Adaptive welding path demo</h1>
+  <p>Move through one held-out welding scenario. The camera image is rendered from the simulated seam; OpenCV extracts its lateral position. The corrected toolpath combines a learned prediction with visible camera measurements.</p>
+  <div class="grid">
+    <section class="card wide">
+      <div class="control"><label for="frame">Weld progress</label><input id="frame" type="range" min="0" max="6" value="3"><strong id="phase"></strong></div>
+      <div class="legend">
+        <span><i class="swatch" style="background:#ffd34a"></i>Planned path</span>
+        <span><i class="swatch" style="background:#fa6b70"></i>Actual simulated seam</span>
+        <span><i class="swatch" style="background:#56a8ff"></i>Model prediction</span>
+        <span><i class="swatch" style="background:#66e2ac"></i>Corrected toolpath</span>
+        <span>○ OpenCV observation</span>
+      </div>
+    </section>
+    <section class="card">
+      <h2>Lateral seam position (mm)</h2>
+      <svg id="lateral" viewBox="0 0 780 250" role="img" aria-label="Lateral seam paths"></svg>
+      <p class="small">An absent observation is left blank. The controller uses its model prediction there.</p>
+    </section>
+    <section class="card">
+      <h2>Vertical seam position (mm)</h2>
+      <svg id="vertical" viewBox="0 0 780 250" role="img" aria-label="Vertical seam paths"></svg>
+      <p class="small">A top-view camera cannot measure height. This correction uses model prediction only.</p>
+    </section>
+    <section class="card">
+      <h2>Synthetic top-view camera</h2>
+      <img id="camera" class="camera" alt="Noisy synthetic top-view image of the weld seam">
+      <p class="small">Image noise and a missing strip are introduced independently of noiseless simulation labels.</p>
+    </section>
+    <section class="card">
+      <h2>Held-out test results</h2>
+      <div class="small">Selected model</div><div id="model" class="metric"></div>
+      <div class="small">Mean path-error reduction, combined controller versus fixed path</div><div id="improvement" class="metric"></div>
+      <table><thead><tr><th>Path</th><th>Mean error</th><th>Worst point</th></tr></thead><tbody id="metrics"></tbody></table>
+    </section>
+    <section class="card wide">
+      <h2>Evaluation details</h2><p id="details"></p>
+      <table><thead><tr><th>Model</th><th>Temperature MAE</th><th>Seam MAE</th><th>Heat residual RMS</th></tr></thead><tbody id="comparison"></tbody></table>
+      <p class="small">The extended supervised and PINN models start from the same baseline checkpoint and receive equal extra training steps. The PINN adds heat-equation and boundary losses.</p>
+      <p class="note">This is an educational reduced-order heat model and an illustrative seam-displacement proxy. It does not validate real welding distortion, weld quality, robot safety, or industrial control.</p>
+    </section>
+  </div>
+</main>
+<script>
+const data = /*DATA_JSON*/;
+const frames = data.example.frames, m = data.metrics;
+const colors = {planned:'#ffd34a', actual:'#fa6b70', predicted:'#56a8ff', corrected:'#66e2ac'};
+function plot(svgId, frame, axis) {
+  const svg=document.getElementById(svgId), prefix=axis==='y'?'_y_mm':'_z_mm';
+  const actual=frame['actual'+prefix], predicted=frame['predicted'+prefix], corrected=frame['corrected'+prefix];
+  const observed=axis==='y'?frame.observed_y_mm:[];
+  const all=[...actual,...predicted,...corrected,0];
+  let lo=Math.min(...all)-0.2, hi=Math.max(...all)+0.2;
+  if(hi-lo<0.8){let mid=(hi+lo)/2;lo=mid-.4;hi=mid+.4;}
+  const px=i=>45+690*i/(actual.length-1), py=v=>215-170*(v-lo)/(hi-lo);
+  const line=(values,color,width=2)=>`<polyline fill="none" stroke="${color}" stroke-width="${width}" points="${values.map((v,i)=>px(i).toFixed(1)+','+py(v).toFixed(1)).join(' ')}"/>`;
+  let content=`<line x1="45" y1="215" x2="735" y2="215" stroke="#49617a"/><line x1="45" y1="35" x2="45" y2="215" stroke="#49617a"/>`;
+  content+=line(actual.map(()=>0),colors.planned,2)+line(actual,colors.actual,3)+line(predicted,colors.predicted,2)+line(corrected,colors.corrected,3);
+  if(axis==='y') observed.forEach((v,i)=>{if(v!==null && i%3===0)content+=`<circle cx="${px(i)}" cy="${py(v)}" r="2.2" fill="none" stroke="#e2f1ff"/>`;});
+  content+=`<text x="45" y="20" fill="#9bb5cd" font-size="12">${hi.toFixed(2)} mm</text><text x="45" y="240" fill="#9bb5cd" font-size="12">${lo.toFixed(2)} mm · x: 0–300 mm</text>`;
+  svg.innerHTML=content;
+}
+function update() {
+  const frame=frames[Number(document.getElementById('frame').value)];
+  document.getElementById('phase').textContent=`${(frame.phase*100).toFixed(0)}% · ${frame.t_s.toFixed(1)} s`;
+  document.getElementById('camera').src=frame.image;
+  plot('lateral',frame,'y'); plot('vertical',frame,'z');
+}
+document.getElementById('frame').max=frames.length-1;
+document.getElementById('frame').addEventListener('input',update);
+const modelNames={baseline:'Supervised',baseline_extended:'Supervised · extended',pinn:'PINN'};
+document.getElementById('model').textContent=modelNames[m.selected_model];
+document.getElementById('improvement').textContent=m.improvement_over_fixed_percent.toFixed(1)+'%';
+const names={fixed:'Fixed',prediction:'Prediction only',vision:'Vision only',prediction_vision:'Prediction + vision'};
+document.getElementById('metrics').innerHTML=Object.entries(m.paths).map(([k,v])=>`<tr><td>${names[k]}</td><td>${v.mean_mm.toFixed(3)} mm</td><td>${v.worst_mm.toFixed(3)} mm</td></tr>`).join('');
+document.getElementById('details').textContent=`${m.test_scenarios} unseen scenarios, ${m.frames_per_scenario} times each. Temperature MAE ${m.temperature_mae_c.toFixed(1)} °C; 2D seam displacement MAE ${m.displacement_mae_mm.toFixed(3)} mm; visible-point OpenCV MAE ${m.vision_mae_mm.toFixed(3)} mm; mean inference ${m.inference_ms_mean.toFixed(2)} ms. The model was selected using validation scenarios only.`;
+document.getElementById('comparison').innerHTML=Object.entries(m.model_comparison).map(([k,v])=>`<tr><td>${modelNames[k]}</td><td>${v.temperature_mae_c.toFixed(2)} °C</td><td>${v.displacement_mae_mm.toFixed(3)} mm</td><td>${v.heat_residual_rms_c_per_s.toFixed(2)} °C/s</td></tr>`).join('');
+update();
+</script></body></html>

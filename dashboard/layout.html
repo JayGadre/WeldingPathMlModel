@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#132d36">
+  <title>Weld Path Lab</title>
+  <style>/*__STYLES__*/</style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to workspace</a>
+  <header class="mast">
+    <div class="mast-inner">
+      <a href="#simulation" class="brand" aria-label="Weld Path Lab simulation">
+        <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#15373e"/><g fill="none" stroke-linecap="round" stroke-width="2.4"><path d="M8 28 15 21 21 23 31 12" stroke="#74ecd0"/><path d="M8 22 14 16 20 18 28 9" stroke="#ecfffa"/><path d="M11 33 17 27 23 29 32 20" stroke="#4c938f"/></g></svg>
+        <span>Weld Path <b>Lab</b></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#simulation" data-page="simulation">Simulation</a>
+        <a href="#results" data-page="results">Run results</a>
+        <a href="#calculations" data-page="calculations">Calculations</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <div id="fatal" role="alert" class="fatal" hidden></div>
+    <noscript>Enable JavaScript to run the welding simulation.</noscript>
+    <section id="simulation" class="page">
+      <div class="page-head">
+        <div><h1>Weld path comparison</h1><p>Compare two robots tracing the same seam as the plate heats and deforms.</p></div>
+        <button id="run" class="primary" type="button"><i data-icon="play"></i><span>Run simulation</span></button>
+      </div>
+      <section class="card controls" aria-labelledby="settings-title">
+        <div class="section-head"><h2 id="settings-title"><i data-icon="sliders"></i>Process settings</h2><button id="reset" class="text-button" type="button"><i data-icon="reset"></i>Reset settings</button></div>
+        <div class="parameter-grid">
+          <label class="parameter" for="speed"><span class="parameter-head"><span>Travel speed</span><output id="speed-out" for="speed"></output></span><input id="speed" aria-label="Travel speed" type="range" min="3" max="8" step="0.5" value="5"><span class="limits"><span>3 mm/s</span><span>8 mm/s</span></span></label>
+          <label class="parameter" for="voltage"><span class="parameter-head"><span>Arc voltage</span><output id="voltage-out" for="voltage"></output></span><input id="voltage" aria-label="Arc voltage" type="range" min="20" max="26" step="0.5" value="24"><span class="limits"><span>20 V</span><span>26 V</span></span></label>
+          <label class="parameter" for="current"><span class="parameter-head"><span>Arc current</span><output id="current-out" for="current"></output></span><input id="current" aria-label="Arc current" type="range" min="160" max="210" step="1" value="180"><span class="limits"><span>160 A</span><span>210 A</span></span></label>
+          <label class="parameter" for="asymmetry"><span class="parameter-head"><span>Fixture asymmetry</span><output id="asymmetry-out" for="asymmetry"></output></span><input id="asymmetry" aria-label="Fixture asymmetry" type="range" min="-1" max="1" step="0.5" value="1"><span class="limits"><span>−1 · side A</span><span>+1 · side B</span></span></label>
+        </div>
+      </section>
+      <div class="compare-head"><h2>Welding operations</h2><div class="legend"><span><b class="key target"></b>Target seam</span><span><b class="key fixed"></b>Fixed trace</span><span><b class="key adaptive"></b>Corrected trace</span></div></div>
+      <div class="view-toolbar" aria-label="Workcell display">
+        <div class="camera-options" role="group" aria-label="Shared camera">
+          <button type="button" data-camera="orbit" aria-pressed="true">Orbit 3D</button>
+          <button type="button" data-camera="top" aria-pressed="false">Top</button>
+          <button type="button" data-camera="side" aria-pressed="false">Side</button>
+          <button type="button" data-camera="end" aria-pressed="false">End</button>
+        </div>
+        <label class="scale-control">Offset display <select id="display-scale"><option value="1">1× · true scale</option><option value="16" selected>16× · magnified</option></select></label>
+      </div>
+      <div class="pair" id="scenes">
+        <article class="card operation">
+          <div class="op-head"><div class="op-icon fixed"><i data-icon="straight"></i></div><div><h3>Without correction</h3><p>Robot follows the programmed line</p></div></div>
+          <canvas id="fixed-scene" class="scene" role="img" tabindex="0" aria-label="3D workcell without correction. Amber is the tool trace." aria-describedby="camera-hint"></canvas>
+          <div class="op-foot"><span><b class="point fixed"></b>Tool-to-seam error</span><strong id="fixed-error"></strong></div>
+        </article>
+        <article class="card operation">
+          <div class="op-head"><div class="op-icon adaptive"><i data-icon="curve"></i></div><div><h3>With model correction</h3><p>Robot follows predicted seam offsets</p></div></div>
+          <canvas id="adaptive-scene" class="scene" role="img" tabindex="0" aria-label="3D workcell with model correction. Green is the tool trace." aria-describedby="camera-hint"></canvas>
+          <div class="op-foot"><span><b class="point adaptive"></b>Tool-to-seam error</span><strong id="adaptive-error"></strong></div>
+        </article>
+      </div>
+      <p id="camera-hint" class="camera-hint">Drag either workcell or use its arrow keys to rotate both cameras. Select Orbit 3D to restore the starting angle.</p>
+      <div class="playback card">
+        <button type="button" class="transport" id="transport" aria-label="Run simulation"><i data-icon="play"></i></button>
+        <div class="progress-block"><div class="time-line"><span id="state-label">Preview</span><span id="clock" class="mono"></span></div><input type="range" id="timeline" min="0" max="1000" step="1" value="580" aria-label="Weld progress"></div>
+        <label class="rate-label">Playback<select id="rate"><option value="1">1×</option><option value="5" selected>5×</option><option value="10">10×</option></select></label>
+      </div>
+      <section class="projections" aria-labelledby="projection-title">
+        <div class="section-head"><div><h2 id="projection-title">Three views of the seam</h2><p>Top and side show the path already travelled. End shows both tool positions and the target at the current travel distance.</p></div></div>
+        <div class="projection-grid">
+          <article class="card projection"><h3>Top view <span>X–Y</span></h3><p>Travel and lateral offset (mm)</p><canvas id="top-projection" role="img" aria-label="Top view of the target, fixed and corrected paths"></canvas></article>
+          <article class="card projection"><h3>Side view <span>X–Z</span></h3><p>Travel and height (mm)</p><canvas id="side-projection" role="img" aria-label="Side view of the target, fixed and corrected paths"></canvas></article>
+          <article class="card projection"><h3>End view <span>Y–Z</span></h3><p>Lateral offset and height (mm)</p><canvas id="end-projection" role="img" aria-label="End view with equal millimetre axes showing target and tool positions"></canvas></article>
+        </div>
+        <div class="projection-key"><span class="legend"><span><b class="marker target"></b>Target seam</span><span><b class="marker fixed"></b>Fixed tool</span><span><b class="marker adaptive"></b>Corrected tool</span></span><span id="section-position"></span></div>
+      </section>
+      <div class="instrument-grid">
+        <section class="card chart-card"><div class="section-head"><h2>Tracking error (mm)</h2><span class="subtle small">Over the travelled seam</span></div>
+          <canvas id="error-chart" role="img" aria-label="Fixed and corrected tool-to-seam error in millimetres over distance"></canvas></section>
+        <section class="card telemetry"><div class="section-head"><h2>Process readings</h2><i data-icon="pulse"></i></div>
+          <dl><div><dt>Deposited power</dt><dd id="power-read"></dd></div><div><dt>Heat input per length</dt><dd id="energy-read"></dd></div><div><dt>Seam temperature at tool</dt><dd id="temp-read"></dd></div><div><dt>Active predictor</dt><dd id="model-read"></dd></div></dl>
+        </section>
+      </div>
+      <p class="footnote">The dashed line ahead of the torch shows the heated seam now. Behind it, the line records the seam when the torch passed. The offset display controls only the 3D workcells. The plots and readings use physical millimetres.</p>
+    </section>
+    <section id="results" class="page" hidden>
+      <div class="page-head"><div><h1>Run results</h1><p>Target and traced positions at the instant the torch passed each of the 101 waypoints.</p></div><a class="secondary" href="#simulation"><i data-icon="sliders"></i>Simulation</a></div>
+      <div id="result-empty" class="card empty"><i data-icon="plot"></i><h2>Complete a weld pass</h2><p>The completed pass produces two path images and a comparison of tracking error.</p><a class="secondary" href="#simulation">Open simulation</a></div>
+      <div id="result-content" hidden>
+        <div class="result-stats" id="result-stats"></div>
+        <div class="result-settings" id="result-settings"></div>
+        <div class="pair">
+          <article class="card output-card"><div class="section-head"><h2>Without correction</h2><a id="fixed-download" class="text-button"><i data-icon="download"></i>Save PNG</a></div><p id="fixed-caption" class="trace-caption"></p><button class="expand-trace" id="fixed-expand" type="button" aria-label="Enlarge fixed path plot"><img id="fixed-image" alt="Final target and fixed robot path in top, side and end views"><span>Enlarge plot</span></button></article>
+          <article class="card output-card"><div class="section-head"><h2>With model correction</h2><a id="adaptive-download" class="text-button"><i data-icon="download"></i>Save PNG</a></div><p id="adaptive-caption" class="trace-caption"></p><button class="expand-trace" id="adaptive-expand" type="button" aria-label="Enlarge corrected path plot"><img id="adaptive-image" alt="Final target and model-corrected robot path in top, side and end views"><span>Enlarge plot</span></button></article>
+        </div>
+        <section class="card result-table-card"><div class="section-head"><h2>Pass measurements</h2><span class="subtle small">Lateral and vertical error combined</span></div><div class="table-scroll"><table><thead><tr><th>Operation</th><th>Mean error</th><th>Maximum error</th><th>Waypoints</th></tr></thead><tbody id="result-table"></tbody></table></div></section>
+        <p class="footnote">Both images use matching axes. Each target is sampled from the reduced-order simulation. The traced path assumes the robot reaches each commanded waypoint.</p>
+      </div>
+    </section>
+    <dialog id="trace-dialog" aria-labelledby="trace-title"><div class="dialog-head"><h2 id="trace-title">Path plot</h2><button type="button" id="close-trace" class="secondary">Close</button></div><img id="large-trace" alt=""></dialog>
+    <section id="calculations" class="page" hidden>
+      <div class="page-head"><div><h1>Path calculations</h1><p>Follow one waypoint from electrical input to the two robot commands and their measured errors.</p></div><a class="secondary" href="#simulation"><i data-icon="sliders"></i>Simulation</a></div>
+      <div class="method-layout">
+        <aside class="method-side card"><h2>Worked waypoint</h2><label for="sample">Position along the seam</label><output id="sample-label" for="sample"></output><input id="sample" type="range" min="0" max="100" step="1" value="50"><div class="limits"><span>0 mm</span><span>300 mm</span></div><dl id="sample-readings"></dl><div class="method-source"><span>Predictor</span><strong id="method-model"></strong></div></aside>
+        <div class="steps" id="steps"></div>
+      </div>
+    </section>
+    <div class="sr-only" role="status" id="announce"></div>
+  </main>
+  <!--__RUN_DATA__-->
+  <!--__MODULES__-->
+</body>
+</html>
